@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>__TITLE__</title>
+  <link rel="stylesheet" href="../player/player.css">
+  <script type="importmap">__IMPORTS__</script>
+</head>
+<body>
+  <header><a href="../">Все сцены</a><h1>__TITLE__</h1></header>
+  <main class="stage" data-profile="__PROFILE__" data-model="./scene.bin.gz" data-record="download">
+    <img src="still.png" alt="__TITLE__">
+    <canvas aria-label="__TITLE__"></canvas>
+  </main>
+  <footer><p class="note" role="status">Загрузка 3D-сцены…</p>__SOUND__</footer>
+  <script type="module" src="../player/live.mjs"></script>
+</body>
+</html>

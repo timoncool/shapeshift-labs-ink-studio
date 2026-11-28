@@ -4,6 +4,8 @@ A JavaScript toolkit for sculpting signed-distance solids, baking them into pixe
 
 The package includes geometry, materials, lighting, animation, character controls, particles, physics, procedural generation, and retained authoring. Write scenes in JavaScript or JSON, render images through the CPU-based Node and CLI tools, or draw into a canvas with the default WebGL 2 browser renderer. Browser hosts supply the editor UI and advance the scene.
 
+**Scene Kit in this fork.** [Tools, player and authoring skill](scene-kit/README.en.md) | [Interactive gallery](https://timoncool.github.io/shapeshift-labs-ink-studio/)
+
 ## Contents
 
 - [Install and run](#install-and-run)
