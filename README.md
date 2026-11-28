@@ -1,25 +1,50 @@
+<div align="center">
+
 # Ink Studio + Scene Kit
 
-Build animated pixel-art scenes from 3D geometry and Gaussian splats. This fork combines the Ink Studio toolkit and renderers, Scene Kit's reusable scenery and browser player, and voxel modelling tools available from the CLI and MCP.
+**Build interactive 3D pixel-art scenes and stream intros with Ink Studio.**
 
-## Play the demos
+[![License](https://img.shields.io/github/license/timoncool/shapeshift-labs-ink-studio?style=flat-square)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/timoncool/shapeshift-labs-ink-studio?style=flat-square)](https://github.com/timoncool/shapeshift-labs-ink-studio/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/timoncool/shapeshift-labs-ink-studio?style=flat-square)](https://github.com/timoncool/shapeshift-labs-ink-studio/commits/main/)
+[![Live demos](https://img.shields.io/badge/demo-live-brightgreen?style=flat-square)](https://timoncool.github.io/shapeshift-labs-ink-studio/)
 
-| [Airship Dock](https://timoncool.github.io/shapeshift-labs-ink-studio/airship-dock/) | [Dusk Train](https://timoncool.github.io/shapeshift-labs-ink-studio/dusk-train-long/) |
-| --- | --- |
-| [![Airship Dock at dusk, with a passenger airship above a cloud-covered valley](scene-kit/docs/previews/airship-dock.png)](https://timoncool.github.io/shapeshift-labs-ink-studio/airship-dock/) | [![Dusk Train with a neon sign and a cabin in the sunset landscape](scene-kit/docs/previews/dusk-train-long.png)](https://timoncool.github.io/shapeshift-labs-ink-studio/dusk-train-long/) |
-| 150-second loop with two airships, dock activity and spatial audio. | 120-second loop with a train, deer and a cabin at sunset. |
+**English** · **[Русский](README_RU.md)**
 
-Both browser demos require WebGPU and include pause, timeline scrubbing, automatic and manual cameras, and sound controls.
+<a href="https://timoncool.github.io/shapeshift-labs-ink-studio/airship-dock/"><img width="49%" alt="Airship Dock at dusk" src="scene-kit/docs/previews/airship-dock.png"></a>
+<a href="https://timoncool.github.io/shapeshift-labs-ink-studio/dusk-train-long/"><img width="49%" alt="Dusk Train and a cabin at sunset" src="scene-kit/docs/previews/dusk-train-long.png"></a>
 
-## Start here
+[Airship Dock](https://timoncool.github.io/shapeshift-labs-ink-studio/airship-dock/) · [Dusk Train](https://timoncool.github.io/shapeshift-labs-ink-studio/dusk-train-long/)
 
-| What you want to do | Where to start |
-| --- | --- |
-| Build your own animated loop | [Scene Kit](scene-kit/README.en.md) covers reusable scenery, the scene template, baking and the player. The [authoring skill](scene-kit/skills/ink-studio-scenes/SKILL.md) includes workflows for agents. |
-| Make an editable prop or terrain | [Run the modelling examples](docs/model-build.md) for letter grids, heightfields, sprite relief, tile plans and PLY clouds. The same build runs through `model_build` over MCP. |
-| Use the underlying toolkit | [Install and run](#install-and-run), explore the [Inkwell Rebirth examples](examples/inkwell-rebirth/README.md), or search the [CLI and API reference](docs/reference/index.md). |
+</div>
 
-Ink Studio scenes are written in JavaScript or JSON. The core runs in Node for headless rendering and provides a WebGL 2 renderer for browser hosts. The local game-runtime experiments use the same core and ship separately from the public Scene Kit workflow. See [the engine source and examples](https://github.com/scostavinicius/shapeshift-labs-ink-studio/tree/b942ab14e4602a29ea1383b6edaa7a999e7cfb6b/engine).
+Ink Studio is a JavaScript toolkit for sculpting 3D geometry, baking it into pixel-art Gaussian splats, and animating scenes. This fork adds reusable scenery, a browser player, and editable voxel modelling through the CLI and MCP. Use Node for building and headless rendering, or open the interactive demos in a browser with WebGPU.
+
+## Features
+
+- **Interactive stream intros** — play a 150-second airship loop and a 120-second train and deer loop with pause, scrubbing, automatic and manual cameras, and sound controls.
+- **Scene Kit** — start from a [scene template](scene-kit/scenes/_template.js) and reuse forest, garden, stone and water assets from the [scenery library](scene-kit/scenes/lib/).
+- **Voxel modelling** — build editable props, landscapes and sprite relief from letter grids, heightfields, PNGs, tile plans and PLY captures. Export the geometry as GLB.
+- **Lighting and animation** — compose materials, particles, cameras and procedural motion, and [control shadows by object and light](#control-shadows-by-object-and-light).
+- **Agent tools** — use the [scene authoring skill](scene-kit/skills/ink-studio-scenes/SKILL.md) and build models over MCP with the same engine as the CLI.
+
+## Quick start
+
+Requires Node 18 or later for the core. Use Node 22 or later to build the WebGPU Scene Kit player.
+
+```sh
+git clone https://github.com/timoncool/shapeshift-labs-ink-studio.git
+cd shapeshift-labs-ink-studio
+node cli/ink-studio.js render examples/scene.json --out studio/out/first-scene.png
+```
+
+## Documentation
+
+- [Scene Kit and local player](scene-kit/README.en.md)
+- [Five modelling recipes and MCP setup](docs/model-build.md)
+- [CLI and API reference](docs/reference/index.md)
+- [Inkwell Rebirth scene examples](examples/inkwell-rebirth/README.md)
+- [Experimental Ink Engine source and examples](https://github.com/scostavinicius/shapeshift-labs-ink-studio/tree/b942ab14e4602a29ea1383b6edaa7a999e7cfb6b/engine) for the separate local research checkout
 
 ## Contents
 
@@ -97,7 +122,7 @@ npm test
 Install from GitHub:
 
 ```sh
-npm install github:siliconjungle/shapeshift-labs-ink-studio
+npm install github:timoncool/shapeshift-labs-ink-studio
 npx ink-studio help
 ```
 
@@ -1339,6 +1364,26 @@ The package is currently version `0.1.0` and marked private.
 ## Music production
 
 The [native sound library](docs/native-sound-library.md) ships recorded reed, metal, and rhythm packs with editable performance studies and modeled instruments. Export a pack with `ink-studio music production sound-pack ID --out DIR`.
+
+## Other projects by [@timoncool](https://github.com/timoncool)
+
+| Project | Description |
+| --- | --- |
+| [ScreenSavy.com](https://www.screensavy.com) | Ambient scenes for screens |
+| [VideoSOS](https://github.com/timoncool/videosos) | AI video production in the browser |
+| [Bulka](https://github.com/timoncool/Bulka) | Browser music live coding |
+| [ACE-Step Studio](https://github.com/timoncool/ACE-Step-Studio) | AI music studio for songs, vocals and covers |
+| [Civitai MCP](https://github.com/timoncool/civitai-mcp-ultimate) | Civitai API for MCP clients |
+
+## Authors and credits
+
+- **Nerual Dreming** — [Telegram](https://t.me/nerual_dreming) · [neuro-cartel.com](https://neuro-cartel.com) · [ArtGeneration.me](https://artgeneration.me).
+- **siliconjungle** created [Ink Studio](https://github.com/siliconjungle/shapeshift-labs-ink-studio). The voxel modeller and MCP transport build on [l0westbob's work](https://github.com/l0westbob/shapeshift-labs-ink-studio/tree/feature/three-modeling).
+- Scene Kit's baker and player build on [Regents AI's splat-scenes](https://github.com/regents-ai/ash-template/tree/b0782255fa5f738af1b484f00c5f9602da88ace1/skills/splat-scenes). See the [upstream notices](scene-kit/licenses/).
+
+## Support the author
+
+If the project helps you make something, you can support its development. [All donation methods](https://github.com/timoncool/ACE-Step-Studio/blob/master/DONATE.md) · [DonationAlerts](https://dalink.to/nerual_dreming) · [Boosty](https://boosty.to/neuro_art).
 
 ## License
 

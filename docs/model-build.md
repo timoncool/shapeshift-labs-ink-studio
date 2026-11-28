@@ -1,5 +1,7 @@
 # Build editable voxel models
 
+[Русский](model-build.ru.md)
+
 `model-build` turns small models into Ink Studio scenes that you can render or edit. It also exports a GLB with one mesh per material, a raw mesh preview and a JSON report with each part's bounds. Run these examples from the repository root with Node 18 or later.
 
 | Engine | Input | Example |
@@ -26,6 +28,12 @@ In a letter grid, a dot or space leaves a cell empty. Slash-separated rows form 
 `scene.json` contains a `vox` solid. Change its grid or palette roles and run `ink-studio render` again to see the edit. After changing the **input recipe**, rerun the model build if you also need an updated GLB and preview.
 
 ## Use the same builder from MCP
+
+For Claude Code, you can paste this setup request into a chat.
+
+```text
+Install Ink Studio Scene Kit from https://github.com/timoncool/shapeshift-labs-ink-studio. Clone it into a local checkout. Copy scene-kit/skills/ink-studio-scenes into ~/.claude/skills/ with its references intact. In my project, register the Ink Studio stdio MCP server using node and the absolute path to agent/mcp-server.js, with --root pointing to the checkout. Verify that model_build is listed and builds examples/model-build/crate.json into studio/out/crate-from-mcp. Remind me to restart Claude Code to load the skill and server.
+```
 
 Configure your client to run `node /absolute/path/to/ink-studio/agent/mcp-server.js --root /absolute/path/to/ink-studio` over stdio. The root sets the base directory for relative paths. Call the `model_build` tool with this payload.
 

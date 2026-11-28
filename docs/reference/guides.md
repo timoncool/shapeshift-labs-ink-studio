@@ -265,6 +265,7 @@ All checked-in guides, indexed by title and section headings.
 - [Mixed-resolution compositing](../mixed-resolution.md)
 - [Mixing essentials](../mixing-essentials.md)
 - [Build editable voxel models](../model-build.md)
+- [Как собрать редактируемую воксельную модель](../model-build.ru.md)
 - [Reduced simulation models](../model-reduction.md)
 - [Modeling benchmarks](../modeling-benchmark.md)
 - [Moiré and gratings](../moire-gratings.md)
