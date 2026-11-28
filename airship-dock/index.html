@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Воздушный причал</title>
+  <link rel="stylesheet" href="../player/player.css">
+  <script type="importmap">{"imports":{"vgpu":"../player/deps/vgpu/dist/index.js","@vgpu/core":"../player/deps/@vgpu/core/dist/index.js","@vgpu/wgsl":"../player/deps/@vgpu/wgsl/dist/index.js","@vgpu/adapter-mock":"../player/deps/@vgpu/adapter-mock/dist/index.js","@vgpu/wgsl/prepare":"../player/deps/@vgpu/wgsl/dist/prepare.js"}}</script>
+</head>
+<body>
+  <header><a href="../">Все сцены</a><h1>Воздушный причал</h1></header>
+  <main class="stage" data-profile="airship" data-model="./scene.bin.gz" data-record="download">
+    <img src="still.png" alt="Воздушный причал">
+    <canvas aria-label="Воздушный причал"></canvas>
+  </main>
+  <footer><p class="note" role="status">Загрузка 3D-сцены…</p><button id="sound" type="button" data-spatial="true" disabled aria-pressed="false">Включить звук</button></footer>
+  <script type="module" src="../player/live.mjs"></script>
+</body>
+</html>
