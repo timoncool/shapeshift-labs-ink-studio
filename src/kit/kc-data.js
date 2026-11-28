@@ -172,7 +172,11 @@
     },
     stairs: { need: { at: 'vec3', dir: 'vec3', rise: 'pos' }, may: { width: 'pos', riser: 'pos', tread: 'pos' } },
     fence: { need: { a: 'vec3', b: 'vec3' }, may: { h: 'pos', bay: 'pos', pickets: 'num' } },
-    pipe: { need: { pts: 'pts' }, may: { r: 'pos', wall: 'pos', collar: 'pos' } }
+    pipe: { need: { pts: 'pts' }, may: { r: 'pos', wall: 'pos', collar: 'pos' } },
+    vox: {
+      need: { at: 'vec3', key: 'obj' },
+      may: { layers: 'list', front: 'list', cell: 'pos|vec3', mirror: ['x', 'xo'], hard: 'bool', round: 'num', yaw: 'num', anchor: ['base', 'centre'] }
+    }
   };
   const unaryKinds = ['fold', 'warp', 'shell', 'swell', 'rough', 'bubbles'];
   const modifierKinds = Object.fromEntries(unaryKinds.map(kind => {
@@ -1447,6 +1451,33 @@
             ? 'meshes: ' + Object.keys(assets).join(', ')
             : 'pass { assets: { "' + s.asset + '": mesh } } when building'
         );
+      if (s.kind === 'vox' && s.key && typeof s.key === 'object') {
+        for (const [letter, material] of Object.entries(s.key)) {
+          if ([...letter].length !== 1 || letter === '.' || letter === ' ')
+            bad(path + '.key.' + letter, 'use one letter per material key');
+          matOk(material, path + '.key.' + letter);
+        }
+        if (Array.isArray(s.cell) && !s.cell.every(cell => isNum(cell) && cell > 0))
+          bad(path + '.cell', 'every block size must be positive');
+        const plans = s.layers ?? s.front;
+        const validPlan = plan => {
+          const repeated = Array.isArray(plan) && typeof plan[1] === 'number';
+          if (repeated && (!Number.isInteger(plan[1]) || plan[1] < 1 || plan[1] > 4096)) return false;
+          const rows = repeated ? plan[0] : plan;
+          return typeof rows === 'string' || (Array.isArray(rows) && rows.every(row => typeof row === 'string'));
+        };
+        if ((s.layers === undefined) === (s.front === undefined))
+          bad(path, 'use either layers or front to describe voxel plans');
+        else if (!Array.isArray(plans) || !plans.length || !plans.every(validPlan))
+          bad(path, 'voxel plans need strings or arrays of rows, with optional repeat counts from 1 to 4096');
+        else {
+          try {
+            if (!K.vox.parse(s).grid.some(Boolean)) bad(path, 'the voxel plans contain no blocks');
+          } catch (error) {
+            bad(path, error.message.replace(/^vox: /, ''));
+          }
+        }
+      }
       if (s.kind === 'warp') {
         const { twist, bend, taper, stretch } = s;
         if ([twist, bend, taper, stretch].every(value => value === undefined))
@@ -2343,7 +2374,13 @@
           p = S.extrude(outline(s.outline), s.at, s.depth, m, Object.assign(s.round ? { rd: s.round } : {}, baseOptions));
         else if (k === 'revolve') p = S.revolve(outline(s.outline), s.at, m, baseOptions);
         else if (k === 'puff') p = S.puff(outline(s.outline), s.at, s.height, m, baseOptions);
-        else if (k === 'mesh') {
+        else if (k === 'vox') {
+          const key = Object.fromEntries(Object.entries(s.key).map(([letter, material]) => [letter, matOf(material)]));
+          const pieces = S.vox({ ...s, key }, { at: s.at, yaw: s.yaw, anchor: s.anchor, ...baseOptions });
+          p = pieces;
+          if (baseOptions.hold)
+            p = pieces.length === 1 ? pieces[0] : S.join('union', pieces[0], pieces.slice(1), { hold: true, r: 0, mat: m });
+        } else if (k === 'mesh') {
           const ml = meshLooks.get(s) || {
             mesh: K.mesh.fit(env.assets[s.asset], { size: s.size || 4, at: s.at, turn: s.spin, up: s.up })
           };

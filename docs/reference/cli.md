@@ -393,6 +393,7 @@ ink-studio <command> <diorama id | lab/file.js> [options]
   mesh-uv edit <mesh-or-scene.json> <request.json> [--object id] [--selection file] [--view file] [--preview dir] [--out file] [--report file]   flatten, scale, orient, normalize, snap or nudge UVs, set pivots, edit seams, unwrap connected faces, project from an approved view, pack connected charts, or budget texels
   scenery pack <scene.js> --out asset.inkscenery   pack indexed meshes and textures from a scenery hook
   scenery inspect <asset.inkscenery>   decode the pack and report its transfer sizes
+  model-build vox|terrain|depth|level|splat <source> --out directory [--size n] [--overwrite]   build an editable voxel scene, GLB and PNG
   export-glb <scene.js|.json|.obj|.gltf|.glb> --out model.glb   write UV-mapped geometry with materials, skins and clips
     --bake-dir <folder> [--paint-views <plan.json> | --capture-paint <cameras.json>]   export registered UV material maps
     --geometry-masks [settings.json|off]   bake slope, cavity, exposure and thickness into the registered atlas

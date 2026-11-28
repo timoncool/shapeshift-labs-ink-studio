@@ -763,6 +763,25 @@ A custom indexed mesh supplies `points` and triangle or quad `faces`. It may pro
 
 `ink-studio depth` converts a grayscale PNG or numeric depth map into Gaussian splats, a backed signed-distance field and an OBJ mesh. Add an aligned RGB or RGBA PNG with `--image` to project its colour onto the observed surface. `KIT.depth.fromMap()` gives scene authors the same conversion and accepts typed arrays directly. See the [depth import guide](docs/depth-maps.md) for camera calibration, output formats, and converting a signed field back into mesh geometry or splats.
 
+## Build editable voxel models
+
+Use `model-build` to turn a small model recipe into `scene.json`, a standard `model.glb`, and a `raw.png` preview. Open the scene in Ink Studio or use the GLB in another 3D tool.
+
+```json
+{"cell": 0.2, "colours": {"w": "#926845"}, "layers": ["www/www", "w.w/w.w"]}
+```
+
+```sh
+node cli/ink-studio.js model-build vox crate.json --out studio/out/crate
+node cli/ink-studio.js render studio/out/crate/scene.json --out studio/out/crate/render.png
+```
+
+Use `terrain` for a grayscale PNG or seeded heightfield, `depth` for a sprite and depth map, `level` for a tile plan or sectors, or `splat` for a PLY capture. The corresponding `cli/*-model.js` files describe each recipe format. Use `--size` to fit the model to a target size and `--overwrite` to rebuild an existing model folder.
+
+For MCP clients, run `node agent/mcp-server.js --root <project-directory>` as a stdio server and call `model_build` with `engine`, `source`, and `out`.
+
+Modelling tools adapted from [l0westbob’s modelling branch](https://github.com/l0westbob/shapeshift-labs-ink-studio/tree/4850b82b616376cfe399c5069f964c9877181393).
+
 ## Procedural worlds
 
 `KIT.procedural` runs in Node and in the plain-script browser bundle. Its tools work with signed fields, voxel grids, curves and placements. Feed those results into the sculptor, material pipeline or stage, or extract a mesh for preview or interchange. The [procedural API guide](docs/procedural.md) documents signatures, options and runnable examples.

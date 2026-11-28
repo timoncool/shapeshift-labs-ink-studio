@@ -257,7 +257,7 @@ function differences(directory, output) {
     changed: [...output].filter(([file, content]) => {
       const target = path.join(directory, file);
       const stat = fs.statSync(target, { throwIfNoEntry: false });
-      return !stat?.isFile() || fs.readFileSync(target, 'utf8') !== content;
+      return !stat?.isFile() || fs.readFileSync(target, 'utf8').replace(/\r\n/g, '\n') !== content;
     })
   };
 }

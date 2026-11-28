@@ -21,7 +21,7 @@ const argv = process.argv.slice(2),
   opt = {};
 const switches = cmd === 'catalog' ? ['all', 'json', 'full'] : cmd === 'help' || cmd === 'effect-recipe' || cmd === 'physical-reference' || cmd === 'color-management' ? ['json'] :
   cmd === 'tasks' ? ['resume', 'progress', 'wait'] :
-  cmd === 'materialx' ? ['strict'] :
+  cmd === 'materialx' ? ['strict'] : cmd === 'model-build' ? ['overwrite'] :
   cmd === 'modeling-benchmark' ? ['repairs-complete'] : cmd === 'mesh-topology' ? ['from-camera', 'detach-edge', 'coincident', 'replay'] : cmd === 'tileset' ? ['brush', 'clear', 'accept-external', 'snap-grid', 'paint-flip-x', 'paint-flip-y', 'brush-size'] : [];
 for (let i = 1; i < argv.length; i++) {
   const a = argv[i];
@@ -1626,6 +1626,7 @@ const CMD = {
         '  mesh-uv edit <mesh-or-scene.json> <request.json> [--object id] [--selection file] [--view file] [--preview dir] [--out file] [--report file]   flatten, scale, orient, normalize, snap or nudge UVs, set pivots, edit seams, unwrap connected faces, project from an approved view, pack connected charts, or budget texels',
         '  scenery pack <scene.js> --out asset.inkscenery   pack indexed meshes and textures from a scenery hook',
         '  scenery inspect <asset.inkscenery>   decode the pack and report its transfer sizes',
+        '  model-build vox|terrain|depth|level|splat <source> --out directory [--size n] [--overwrite]   build an editable voxel scene, GLB and PNG',
         '  export-glb <scene.js|.json|.obj|.gltf|.glb> --out model.glb   write UV-mapped geometry with materials, skins and clips',
         '    --bake-dir <folder> [--paint-views <plan.json> | --capture-paint <cameras.json>]   export registered UV material maps',
         '    --geometry-masks [settings.json|off]   bake slope, cavity, exposure and thickness into the registered atlas',
@@ -3253,6 +3254,18 @@ const CMD = {
       return console.log(opt.out);
     }
     die('Usage: ink-studio scenery pack <scene.js> --out <asset.inkscenery> | scenery inspect <asset.inkscenery>');
+  },
+  async 'model-build'() {
+    const [engine, source] = pos;
+    const models = require('./model-build.js');
+    if (!models.engines.includes(engine) || pos.length !== 2 ||
+        typeof opt.out !== 'string' || !opt.out.trim())
+      die('Usage: ink-studio model-build vox|terrain|depth|level|splat <source> --out directory [--size n] [--overwrite]');
+    if (opt.size === true) die('--size needs a positive number');
+    const { scene } = await models.build(engine, path.resolve(source), {
+      out: path.resolve(opt.out), size: num('size'), overwrite: opt.overwrite === true, kit: lib().KIT
+    });
+    console.log(scene);
   },
   'export-glb'() {
     const id = pos[0];

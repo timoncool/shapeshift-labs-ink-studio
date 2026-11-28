@@ -12,6 +12,7 @@
     "show-control.mjs",
     "src/",
     "cli/",
+    "agent/",
     "scripts/",
     "demos/",
     "lab/",

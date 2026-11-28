@@ -23,7 +23,7 @@ function parameterEnd(source, start) {
 }
 
 function signature(fn) {
-  const source = Function.prototype.toString.call(fn).trim();
+  const source = Function.prototype.toString.call(fn).replace(/\r\n/g, '\n').trim();
   if (source.includes('[native code]')) return null;
   const isClass = /^class\b/.test(source);
   const prefix = isClass ? source.match(/(?:^|[;{}\n])\s*constructor\s*(?=\()/) : null;
