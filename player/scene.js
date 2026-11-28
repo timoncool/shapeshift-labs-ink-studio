@@ -60,7 +60,9 @@ export function decodeScene(file) {
     header[name] = n === 1 ? values[0] : values;
     offset += n * (type === 'u32' ? 4 : 8);
   }
-  for (const [name, Type, per, entries] of BLOCKS) {
+  if(header.version!==1&&header.version!==2) throw new Error('Unsupported scene format version '+header.version);
+  for (const [name, NarrowType, per, entries] of BLOCKS) {
+    const Type=name==='style'&&header.version===2?Uint16Array:NarrowType;
     const length = per * entries(header);
     at[name] = offset / 4;
     blocks[name] = new Type(bytes.buffer, offset, length);

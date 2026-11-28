@@ -31,6 +31,7 @@ const ROTATION = ${at.rotation}u;
 const SCALE = ${at.scale}u;
 const COLOUR = ${at.colour}u;
 const STYLE = ${at.style}u;
+const WIDE_STYLE = ${h.version === 2};
 const CYCLES = ${at.cycles}u;
 const PHASE = ${at.phase}u;
 const MOTION = ${at.motion}u;
@@ -204,7 +205,9 @@ fn turns(cycles: f32, start: f32, rate: f32) -> f32 {
   var out: Dab;
   out.position = NOWHERE;
   let n = ids[instance];
-  let style = u8At(STYLE, n);
+  var style: u32;
+  if (WIDE_STYLE) { style = u16At(STYLE, n); }
+  else { style = u8At(STYLE, n); }
   let code = u8At(STYLE_CODE, style);
   let frame = u32(view.clock.y);
   var alpha = f32At(STYLE_DENSITY, style);

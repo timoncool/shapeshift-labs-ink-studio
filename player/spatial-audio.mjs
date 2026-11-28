@@ -1,5 +1,5 @@
 export async function decodeTrack(ctx, path) {
-  const response=await fetch(path);
+  const response=await fetch(path,{cache:'no-cache'});
   if(!response.ok) throw new Error('Не загружается '+path);
   return ctx.decodeAudioData(await response.arrayBuffer());
 }
@@ -28,7 +28,7 @@ function engineAt(frames,time) {
 
 export async function makeSpatialAudio(ctx,cycle,master) {
   const [score,bed,engineBank,foley]=await Promise.all([
-    fetch('./audio-scene.json').then(r=>{if(!r.ok) throw new Error('Не загружается партитура'); return r.json();}),
+    fetch('./audio-scene.json',{cache:'no-cache'}).then(r=>{if(!r.ok) throw new Error('Не загружается партитура'); return r.json();}),
     decodeTrack(ctx,'./audio-bed.wav'),
     decodeTrack(ctx,'./audio-engines.wav'),
     decodeTrack(ctx,'./audio-foley.wav'),
@@ -57,16 +57,19 @@ export async function makeSpatialAudio(ctx,cycle,master) {
     const source=ctx.createBufferSource();
     source.buffer=foley;
     const pan=emitter(ctx,12);
-    source.connect(pan).connect(master);
+    const volume=ctx.createGain();
+    volume.gain.value=cue.gain??1;
+    source.connect(volume).connect(pan).connect(master);
     const pos=cue.travel?cue.position.map((n,i)=>n+(cue.travel[i]-n)*seek/cue.length):cue.position;
     point(pan,pos,when);
     if(cue.travel)
       for(const [i,name] of ['positionX','positionY','positionZ'].entries())
         pan[name].linearRampToValueAtTime(cue.travel[i],when+cue.length-seek);
-    playingCues.set(source,pan);
+    playingCues.set(source,{volume,pan});
     source.onended=()=>{
       if (playingCues.delete(source)) {
         source.disconnect();
+        volume.disconnect();
         pan.disconnect();
       }
     };
@@ -85,10 +88,11 @@ export async function makeSpatialAudio(ctx,cycle,master) {
       pan.disconnect();
     }
     engines=[];
-    for(const [source,pan] of playingCues) {
+    for(const [source,{volume,pan}] of playingCues) {
       source.onended=null;
       source.stop();
       source.disconnect();
+      volume.disconnect();
       pan.disconnect();
     }
     playingCues.clear();
