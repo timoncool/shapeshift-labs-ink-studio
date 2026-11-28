@@ -6,6 +6,8 @@ Build procedural pixel-art scenes in JavaScript, bake them into Gaussian splats,
 
 The gallery includes **Airship Dock**, a 150-second scene with spatial audio, and **Dusk Train**, the original 120-second train and deer intro with its original camera motion and soundtrack. Three smaller examples round out the gallery.
 
+To install the skill in Codex, copy `skills/ink-studio-scenes` into `~/.codex/skills/`. Keep its `references/` directory beside `SKILL.md`.
+
 ## Try it locally
 
 From the `scene-kit` directory in this fork, with Node 22+ installed:
