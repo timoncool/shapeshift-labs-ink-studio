@@ -24,12 +24,12 @@
 
 ```sh
 npm ci --prefix player
-node scripts/bake-demo.mjs brain-on-air
+node scripts/bake-demo.mjs airship-dock
 node scripts/pages.mjs
 node player/serve.mjs
 ```
 
-Сервер откроет галерею на `http://127.0.0.1:4173/`. Чтобы собрать причал или поезд, передайте `airship-dock` или `dusk-train-long` вместо `brain-on-air`. Для синтеза звука подготовьте окружение, в котором доступны NumPy и SciPy, и передайте `--audio`.
+Сервер откроет галерею на `http://127.0.0.1:4173/`. Чтобы собрать поезд, передайте `dusk-train-long` вместо `airship-dock`. Для синтеза звука подготовьте окружение, в котором доступны NumPy и SciPy, и передайте `--audio`.
 
 ```sh
 node scripts/bake-demo.mjs airship-dock --audio
