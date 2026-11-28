@@ -1,0 +1,13 @@
+{
+  "tile": 1,
+  "block": 0.25,
+  "wall": 2.25,
+  "tiles": {
+    "#": {"wall": true, "colour": "#927761", "role": "wall"},
+    ".": {"floor": 0, "colour": "#6e5746", "role": "floor"},
+    "=": {"floor": 0.5, "colour": "#b18758", "role": "platform"},
+    "+": {"door": 1.5, "colour": "#927761", "floorColour": "#6e5746"}
+  },
+  "map": ["#######", "#===..#", "#.....#", "##+####"],
+  "camera": {"pitch": 0.95, "yaw": 0.75}
+}

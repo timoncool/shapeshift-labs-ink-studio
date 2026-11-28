@@ -4,7 +4,7 @@
 
 All checked-in guides, indexed by title and section headings.
 
-- [@shapeshift-labs/ink-studio](../../README.md)
+- [Ink Studio + Scene Kit](../../README.md)
 - [Acoustic ambience zones](../acoustic-ambience.md)
 - [Acoustic queries](../acoustic-queries.md)
 - [Action windows and contact outcomes](../action-windows.md)
@@ -264,6 +264,7 @@ All checked-in guides, indexed by title and section headings.
 - [UV inspection and editing](../mesh-uv.md)
 - [Mixed-resolution compositing](../mixed-resolution.md)
 - [Mixing essentials](../mixing-essentials.md)
+- [Build editable voxel models](../model-build.md)
 - [Reduced simulation models](../model-reduction.md)
 - [Modeling benchmarks](../modeling-benchmark.md)
 - [Moiré and gratings](../moire-gratings.md)

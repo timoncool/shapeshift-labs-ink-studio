@@ -1,0 +1,7 @@
+{
+  "height": {"noise": {"seed": 9, "size": [24, 22], "scale": 0.075, "island": 0.9}},
+  "levels": 12,
+  "cell": 0.16,
+  "water": 0.25,
+  "slope": {"above": 2, "colour": "#777269", "role": "rock"}
+}

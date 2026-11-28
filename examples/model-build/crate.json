@@ -1,0 +1,12 @@
+{
+  "cell": 0.18,
+  "colours": {
+    "w": {"colour": "#b38454", "role": "planks"},
+    "b": {"colour": "#76503b", "role": "battens"}
+  },
+  "layers": [
+    "bwwb/wwww/wwww/bwwb",
+    ["bwwb/w..w/w..w/bwwb", 3],
+    "bbbb/wwww/wwww/bbbb"
+  ]
+}

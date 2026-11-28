@@ -1,10 +1,25 @@
-# @shapeshift-labs/ink-studio
+# Ink Studio + Scene Kit
 
-A JavaScript toolkit for sculpting signed-distance solids, baking them into pixel-art Gaussian splats, and making them move, react, break, grow and remember what happened to them. Use it from Node, drive it through the `ink-studio` command, or embed the source bundle in an Inkwell or browser application.
+Build animated pixel-art scenes from 3D geometry and Gaussian splats. This fork combines the Ink Studio toolkit and renderers, Scene Kit's reusable scenery and browser player, and voxel modelling tools available from the CLI and MCP.
 
-The package includes geometry, materials, lighting, animation, character controls, particles, physics, procedural generation, and retained authoring. Write scenes in JavaScript or JSON, render images through the CPU-based Node and CLI tools, or draw into a canvas with the default WebGL 2 browser renderer. Browser hosts supply the editor UI and advance the scene.
+## Play the demos
 
-**Scene Kit in this fork.** [Tools, player and authoring skill](scene-kit/README.en.md) | [Interactive gallery](https://timoncool.github.io/shapeshift-labs-ink-studio/)
+| [Airship Dock](https://timoncool.github.io/shapeshift-labs-ink-studio/airship-dock/) | [Dusk Train](https://timoncool.github.io/shapeshift-labs-ink-studio/dusk-train-long/) |
+| --- | --- |
+| [![Airship Dock at dusk, with a passenger airship above a cloud-covered valley](scene-kit/docs/previews/airship-dock.png)](https://timoncool.github.io/shapeshift-labs-ink-studio/airship-dock/) | [![Dusk Train with a neon sign and a cabin in the sunset landscape](scene-kit/docs/previews/dusk-train-long.png)](https://timoncool.github.io/shapeshift-labs-ink-studio/dusk-train-long/) |
+| 150-second loop with two airships, dock activity and spatial audio. | 120-second loop with a train, deer and a cabin at sunset. |
+
+Both browser demos require WebGPU and include pause, timeline scrubbing, automatic and manual cameras, and sound controls.
+
+## Start here
+
+| What you want to do | Where to start |
+| --- | --- |
+| Build your own animated loop | [Scene Kit](scene-kit/README.en.md) covers reusable scenery, the scene template, baking and the player. The [authoring skill](scene-kit/skills/ink-studio-scenes/SKILL.md) includes workflows for agents. |
+| Make an editable prop or terrain | [Run the modelling examples](docs/model-build.md) for letter grids, heightfields, sprite relief, tile plans and PLY clouds. The same build runs through `model_build` over MCP. |
+| Use the underlying toolkit | [Install and run](#install-and-run), explore the [Inkwell Rebirth examples](examples/inkwell-rebirth/README.md), or search the [CLI and API reference](docs/reference/index.md). |
+
+Ink Studio scenes are written in JavaScript or JSON. The core runs in Node for headless rendering and provides a WebGL 2 renderer for browser hosts. The local game-runtime experiments use the same core and ship separately from the public Scene Kit workflow. See [the engine source and examples](https://github.com/scostavinicius/shapeshift-labs-ink-studio/tree/b942ab14e4602a29ea1383b6edaa7a999e7cfb6b/engine).
 
 ## Contents
 
@@ -20,6 +35,8 @@ The package includes geometry, materials, lighting, animation, character control
 - [Importing meshes](#importing-meshes)
 - [Exporting GLB models](#exporting-glb-models)
 - [Importing depth maps](#importing-depth-maps)
+- [Build editable voxel models](#build-editable-voxel-models)
+- [Control shadows by object and light](#control-shadows-by-object-and-light)
 - [Procedural worlds](#procedural-worlds)
 - [Retained authoring](#retained-authoring)
 - [Editable 3D drawing](#editable-3d-drawing)
@@ -765,22 +782,24 @@ A custom indexed mesh supplies `points` and triangle or quad `faces`. It may pro
 
 ## Build editable voxel models
 
-Use `model-build` to turn a small model recipe into `scene.json`, a standard `model.glb`, and a `raw.png` preview. Open the scene in Ink Studio or use the GLB in another 3D tool.
-
-```json
-{"cell": 0.2, "colours": {"w": "#926845"}, "layers": ["www/www", "w.w/w.w"]}
-```
+Run this from the repository root to build and render a cargo crate from its letter-grid recipe.
 
 ```sh
-node cli/ink-studio.js model-build vox crate.json --out studio/out/crate
+node cli/ink-studio.js model-build vox examples/model-build/crate.json --out studio/out/crate
 node cli/ink-studio.js render studio/out/crate/scene.json --out studio/out/crate/render.png
 ```
 
-Use `terrain` for a grayscale PNG or seeded heightfield, `depth` for a sprite and depth map, `level` for a tile plan or sectors, or `splat` for a PLY capture. The corresponding `cli/*-model.js` files describe each recipe format. Use `--size` to fit the model to a target size and `--overwrite` to rebuild an existing model folder.
+The builder produces an editable `scene.json`, a `model.glb` for other 3D tools, a `raw.png` mesh preview and a `model.json` part report. See the [modelling guide](docs/model-build.md) for all five recipes and the MCP client configuration.
 
-For MCP clients, run `node agent/mcp-server.js --root <project-directory>` as a stdio server and call `model_build` with `engine`, `source`, and `out`.
+## Control shadows by object and light
 
-Modelling tools adapted from [l0westbob’s modelling branch](https://github.com/l0westbob/shapeshift-labs-ink-studio/tree/4850b82b616376cfe399c5069f964c9877181393).
+The scene editor can set which objects cast or receive shadows and tune the directional light's shadow map. Build the courtyard comparison locally.
+
+```sh
+node examples/tileset-pick/object-shadows-demo.cjs studio/out/shadows
+```
+
+Open `studio/out/shadows/Courtyard-shadows.png` for the before-and-after panels. The [scene editor guide](docs/scene-editor.md) documents the CLI, SDK and settings.
 
 ## Procedural worlds
 

@@ -1,0 +1,8 @@
+{
+  "image": "door-colour.png",
+  "depth": "door-depth.png",
+  "back": "flat",
+  "layers": 4,
+  "cell": 0.1,
+  "roles": {"#9b684b": "frame", "#304954": "panels", "#e1b267": "handle"}
+}
