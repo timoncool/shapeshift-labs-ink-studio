@@ -19,7 +19,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.M.mul` | function | `(A, C)` | [guide](../curve-analysis.md#quaternion-rotations), [guide](../live-scene-hierarchy.md#nodes-and-affine-transforms), [source](../../src/kit/k0-math.js) |
 | `KIT.M.polar` | function | `(A)` | [guide](../curve-analysis.md#quaternion-rotations), [guide](../live-scene-hierarchy.md#nodes-and-affine-transforms), [source](../../src/kit/k0-math.js) |
 | `KIT.M.rot` | function | `(ax, a)` | [guide](../curve-analysis.md#quaternion-rotations), [guide](../live-scene-hierarchy.md#nodes-and-affine-transforms), [source](../../src/kit/k0-math.js) |
-| `KIT.M.stretch` | function | `(d, s, keep)` | [guide](../../README.md#frame-local-splat-effects), [guide](../curve-analysis.md#quaternion-rotations), [guide](../live-scene-hierarchy.md#nodes-and-affine-transforms), [source](../../src/kit/k0-math.js) |
+| `KIT.M.stretch` | function | `(d, s, keep)` | [guide](../curve-analysis.md#quaternion-rotations), [guide](../live-scene-hierarchy.md#nodes-and-affine-transforms), [source](../../src/kit/k0-math.js) |
 | `KIT.M.tr` | function | `(A)` | [guide](../curve-analysis.md#quaternion-rotations), [guide](../live-scene-hierarchy.md#nodes-and-affine-transforms), [source](../../src/kit/k0-math.js) |
 | `KIT.M.turnOf` | function | `(A, R, iters)` | [guide](../curve-analysis.md#quaternion-rotations), [guide](../live-scene-hierarchy.md#nodes-and-affine-transforms), [source](../../src/kit/k0-math.js) |
 
@@ -96,10 +96,10 @@ Members and callable signatures come from the public entry point. Guide links po
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
 | `KIT.look` | namespace |  |  |
-| `KIT.look.fur` | function | `(ramp, o)` | [guide](../../README.md#geometry-and-materials), [source](../../src/kit/ke-volume.js) |
-| `KIT.look.glass` | function | `(ramp, o)` | [guide](../../README.md#geometry-and-materials), [source](../../src/kit/ke-volume.js) |
-| `KIT.look.jelly` | function | `(ramp, o)` | [guide](../../README.md#geometry-and-materials), [source](../../src/kit/ke-volume.js) |
-| `KIT.look.wax` | function | `(ramp, o)` | [guide](../../README.md#geometry-and-materials), [source](../../src/kit/ke-volume.js) |
+| `KIT.look.fur` | function | `(ramp, o)` | [source](../../src/kit/ke-volume.js) |
+| `KIT.look.glass` | function | `(ramp, o)` | [source](../../src/kit/ke-volume.js) |
+| `KIT.look.jelly` | function | `(ramp, o)` | [source](../../src/kit/ke-volume.js) |
+| `KIT.look.wax` | function | `(ramp, o)` | [source](../../src/kit/ke-volume.js) |
 
 ## KIT.loopAuthoring
 
@@ -179,7 +179,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.mesh.box` | function | `(mesh)` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
 | `KIT.mesh.field` | function | `(mesh, o)` | [guide](../depth-maps.md#converting-a-signed-field-back-to-geometry), [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
 | `KIT.mesh.fieldFromData` | function | `({ lo, hi, h, n, open, thick, D, near })` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
-| `KIT.mesh.fit` | function | `(mesh, o)` | [guide](../../README.md#importing-meshes), [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
+| `KIT.mesh.fit` | function | `(mesh, o)` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
 | `KIT.mesh.glb` | function | `(bytes, options)` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
 | `KIT.mesh.glbParts` | function | `(bytes)` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
 | `KIT.mesh.gltf` | function | `(json, bins, { visitNode, visitPrimitive, attributes = false, uvSet = 0, allUVSets = false } = {})` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
@@ -188,7 +188,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.mesh.gltfTransforms.trs` | function | `(n)` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
 | `KIT.mesh.gridSampler` | function | `(lo, n, h, D)` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
 | `KIT.mesh.info` | function | `(mesh)` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
-| `KIT.mesh.look` | function | `(mesh, o)` | [guide](../../README.md#importing-meshes), [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
+| `KIT.mesh.look` | function | `(mesh, o)` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
 | `KIT.mesh.make` | function | `(pos, tri, vcol, tmat, mats)` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
 | `KIT.mesh.mtl` | function | `(text)` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
 | `KIT.mesh.obj` | function | `(text, mtlText, { attributes = false } = {})` | [guide](../field-fabrication.md#shells), [source](../../src/kit/kb-mesh.js) |
@@ -287,11 +287,11 @@ Members and callable signatures come from the public entry point. Guide links po
 | --- | --- | --- | --- |
 | `KIT.model` | namespace |  |  |
 | `KIT.model.cageSource` | function | `(sculpt, { palette } = {})` | [guide](../registered-material-bake.md#bake-a-detailed-source-through-a-cage), [source](../../src/kit/pz-export-model.js) |
-| `KIT.model.fromCreature` | function | `(mesh, creature, { clips = [], parents = {}, bones = {}, weightZones = [], seamPasses = 7, defaultPart } = {})` | [guide](../../README.md#exporting-glb-models), [source](../../src/kit/pz-export-model.js) |
+| `KIT.model.fromCreature` | function | `(mesh, creature, { clips = [], parents = {}, bones = {}, weightZones = [], seamPasses = 7, defaultPart } = {})` | [source](../../src/kit/pz-export-model.js) |
 | `KIT.model.fromMesh` | function | `(mesh, options = {})` | [guide](../field-fabrication.md), [source](../../src/kit/pz-export-model.js) |
-| `KIT.model.fromPuppet` | function | `(mesh, puppet, { clips = [], tags = {}, defaultPart } = {})` | [guide](../../README.md#exporting-glb-models), [source](../../src/kit/pz-export-model.js) |
-| `KIT.model.fromSculpt` | function | `(sculpt, { palette = PAL_HEX, bounds, resolution = 0.08, targetTriangles = 16000, guides = [], topology, simplifyTopology = false, fur = {}, ...options } = {})` | [guide](../../README.md#exporting-glb-models), [guide](../mesh-uv.md#reduce-an-authored-mesh), [guide](../registered-material-bake.md#rebake-changed-uv-charts), [source](../../src/kit/pz-export-model.js) |
-| `KIT.model.fromSdf` | function | `(field, { bounds, resolution = 0.08, maxCells = 500000, method = 'auto', ...options } = {})` | [guide](../../README.md#exporting-glb-models), [source](../../src/kit/pz-export-model.js) |
+| `KIT.model.fromPuppet` | function | `(mesh, puppet, { clips = [], tags = {}, defaultPart } = {})` | [source](../../src/kit/pz-export-model.js) |
+| `KIT.model.fromSculpt` | function | `(sculpt, { palette = PAL_HEX, bounds, resolution = 0.08, targetTriangles = 16000, guides = [], topology, simplifyTopology = false, fur = {}, ...options } = {})` | [guide](../mesh-uv.md#reduce-an-authored-mesh), [guide](../registered-material-bake.md#rebake-changed-uv-charts), [source](../../src/kit/pz-export-model.js) |
+| `KIT.model.fromSdf` | function | `(field, { bounds, resolution = 0.08, maxCells = 500000, method = 'auto', ...options } = {})` | [source](../../src/kit/pz-export-model.js) |
 | `KIT.model.fromTopology` | function | `(source, { name, materials, ...settings } = {})` | [guide](../registered-material-bake.md#rebake-a-topology-or-uv-revision), [source](../../src/kit/pz-export-model.js) |
 | `KIT.model.mapModelMeshes` | function | `(mesh, transform)` | [source](../../src/kit/pz-export-model.js) |
 | `KIT.model.sampleClips` | function | `(clips, sample)` | [source](../../src/kit/pz-export-model.js) |
@@ -300,7 +300,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.morph` | function | `(B, st, a0, b0, o)` | [guide](../../README.md#procedural-worlds), [guide](../geometry-morphs.md), [guide](../geometry-morphs.md#sampling-without-a-stage), [guide](../materialisation.md), [guide](../procedural.md#splat-transport), [source](../../src/kit/ku-motion.js) |
+| `KIT.morph` | function | `(B, st, a0, b0, o)` | [guide](../geometry-morphs.md), [guide](../geometry-morphs.md#sampling-without-a-stage), [guide](../materialisation.md), [guide](../procedural.md#splat-transport), [source](../../src/kit/ku-motion.js) |
 
 ## KIT.mosaic
 
@@ -324,7 +324,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.mpm` | function | `(st, o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/kd-mpm.js) |
+| `KIT.mpm` | function | `(st, o)` | [source](../../src/kit/kd-mpm.js) |
 
 ## KIT.music
 

@@ -8,7 +8,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `node.EXPORTS` | value | `string` | [guide](../../README.md#embedding-and-custom-scene-collections) |
+| `node.EXPORTS` | value | `string` |  |
 | `node.allocateSequencePalette` | function | `(shots, options = {})` | [guide](../palette-recipes.md#allocate-a-palette-across-a-sequence), [source](../../cli/sequence-palette.js) |
 | `node.approveRelief` | function | `(report,choices,{kit=require('..').load()}={})` | [guide](../render-suite.md#apply-a-reviewed-choice), [source](../../cli/relief-review.js) |
 | `node.approveShot` | function | `(world, { plan = world.shotApproval, view = {}, frame: focus, camera, pose, capture, kit = require('../index.js').load() } = {})` | [guide](../shot-approval.md#reproduce-a-finding), [guide](../shot-approval.md), [source](../../cli/shot-approval.js) |
@@ -16,7 +16,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `node.bakeCurves` | function | `(world, { object, part, width = 96, height = 96, directions = 8, yaw = world?.cam?.yaw ?? 0, pitches = [world?.cam?.pitch ?? 0], pivot, padding = 3, time = 0, normals = false, ribbon = true, cutoutMipmaps } = {})` | [guide](../curve-bake.md#use-the-ribbon-as-native-geometry), [guide](../curve-splats.md#group-unresolved-strands-and-hand-off-to-cards), [guide](../curve-bake.md), [source](../../cli/curve-bake.js) |
 | `node.bakeSplatFit` | function | `(world,asset=world.look?.splatFit)` | [source](../../cli/splat-fit-asset.js) |
 | `node.buildModelingBenchmarkReview` | function | `(...args)` | [source](../../index.js) |
-| `node.bundle` | function | `({ format = 'script', profile = 'development' } = {})` | [guide](../../README.md#embedding-and-custom-scene-collections), [guide](../build-profiles.md#bake-and-render-in-the-browser), [guide](../build-profiles.md#play-baked-frames), [guide](../simulation-workers.md#browser-integration), [source](../../index.js) |
+| `node.bundle` | function | `({ format = 'script', profile = 'development' } = {})` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [guide](../build-profiles.md#play-baked-frames), [guide](../simulation-workers.md#browser-integration), [source](../../index.js) |
 | `node.captureLightGroups` | function | `(world, { groups, view = {} } = {})` | [source](../../cli/light-groups.js) |
 | `node.captureMeshTopologyVisibility` | function | `(world, object, view = {}, { participation = false, region } = {})` | [source](../../cli/mesh-topology-visibility.js) |
 | `node.capturePixelScan` | function | `(world, { at, target, w = 96, h = 64, fov = .72, time = 0, sdfAssist } = {})` | [guide](../pixel-scanner.md), [source](../../cli/pixel-scan.js) |
@@ -53,7 +53,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `node.createTilesetCollection` | function | `(scene, request)` | [source](../../index.js) |
 | `node.decodeWav` | function | `(source, { metadata = false, preserveFloatRange = false } = {})` | [guide](../graph-media.md#wav-and-frame-analysis), [source](../../cli/wav.js) |
 | `node.demoFiles` | function | `()` | [source](../../index.js) |
-| `node.demos` | function | `()` | [guide](../../README.md#embedding-and-custom-scene-collections), [source](../../index.js) |
+| `node.demos` | function | `()` | [source](../../index.js) |
 | `node.describeGraphNode` | function | `(id, settings = {})` | [guide](../headless-authoring.md#discover-registered-nodes), [source](../../cli/graph-catalog.js) |
 | `node.describeMaterialBitmap` | function | `(document, id, settings)` | [guide](../bitmap-resources.md#edit-without-rewiring), [source](../../cli/material-bitmaps.js) |
 | `node.describeMaterialFont` | function | `(source, name, options)` | [source](../../cli/material-fonts.js) |
@@ -113,7 +113,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `node.lint.commentStart` | function | `(line, st)` | [source](../../scripts/lint.js) |
 | `node.listDeepEffects` | function | `(rows = registry())` | [source](../../cli/deep-shot-effects.js) |
 | `node.listGraphNodes` | function | `(settings = {})` | [guide](../headless-authoring.md#discover-registered-nodes), [source](../../cli/graph-catalog.js) |
-| `node.load` | function | `()` | [guide](../../README.md#using-the-library-in-node), [guide](../../README.md#importing-meshes), [guide](../animation-timeline.md#library), [guide](../art-passes.md#art-pixel-effects), [guide](../bounce-probes.md#use-bounce-in-a-palette-or-shot), [source](../../index.js) |
+| `node.load` | function | `()` | [guide](../animation-timeline.md#library), [guide](../art-passes.md#art-pixel-effects), [guide](../bounce-probes.md#use-bounce-in-a-palette-or-shot), [guide](../build-profiles.md#load-the-prebuilt-toolkit-in-node), [guide](../cluster-coherence.md#paint-an-exact-correction), [source](../../index.js) |
 | `node.loadSoundPack` | function | `(id)` | [source](../../cli/music-sound-library.js) |
 | `node.materialMigration` | function | `(input)` | [guide](../materialx-interchange.md), [source](../../cli/materialx-interchange.js) |
 | `node.measureQuantizationError` | function | `(capture, { passes, threshold = .06, heatmapMax = .20, regionLimit = 20 } = {})` | [guide](../palette-recipes.md#review-quantization-error), [source](../../cli/palette-error.js) |
@@ -161,7 +161,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `node.readGraphProject` | function | `(file, options={})` | [guide](../editable-material-graph.md#open-edit-and-save), [guide](../graph-clips.md#node-api), [guide](../headless-authoring.md#persistent-sessions), [guide](../material-base-settings.md#inherit-individual-settings), [source](../../cli/graph-project.js) |
 | `node.readHorizonBands` | function | `(file, dependency)` | [guide](../layered-horizon.md), [source](../../cli/horizon-bands.js) |
 | `node.readMaterialGraph` | function | `(file, options)` | [guide](../editable-material-graph.md#open-edit-and-save), [source](../../cli/material-graph.js) |
-| `node.readMesh` | function | `(file, { attributes = false, uvSet = 0, allUVSets = false, onFile, strictTextures = false } = {})` | [guide](../../README.md#importing-meshes), [source](../../index.js) |
+| `node.readMesh` | function | `(file, { attributes = false, uvSet = 0, allUVSets = false, onFile, strictTextures = false } = {})` | [source](../../index.js) |
 | `node.readProjectBundle` | function | `(file)` | [source](../../cli/project-bundle.js) |
 | `node.readRasterAsset` | function | `(file)` | [guide](../headless-authoring.md#materials-artwork-and-animation-signals), [source](../../index.js) |
 | `node.readReferencePalette` | function | `(file, options)` | [guide](../palette-recipes.md#extract-a-reference-palette), [source](../../index.js) |

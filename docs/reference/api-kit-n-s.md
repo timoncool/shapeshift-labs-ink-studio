@@ -137,7 +137,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.particles` | function | `(st, pool, o)` | [guide](../../README.md#particles-and-interaction), [guide](../../README.md#frame-local-splat-effects), [guide](../headless-authoring.md#hold-or-duplicate-instance-transforms), [guide](../materialisation.md), [guide](../secondary-emission.md#connect-live-splat-particles), [source](../../src/kit/k7-particles.js) |
+| `KIT.particles` | function | `(st, pool, o)` | [guide](../headless-authoring.md#hold-or-duplicate-instance-transforms), [guide](../materialisation.md), [guide](../secondary-emission.md#connect-live-splat-particles), [source](../../src/kit/k7-particles.js) |
 
 ## KIT.passQuality
 
@@ -184,62 +184,62 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.pixel` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.CELL` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.CELL.above` | value | `number = 0` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.CELL.below` | value | `number = 0` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.CELL.body` | value | `number = 0` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.CELL.left` | value | `number = 0` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.CLUMPS` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.CRACKS` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.LEAFM` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.NEEDLES` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.RIPPLES` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.TUFTS` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.H` | value | `number = 1` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.R` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.W` | value | `number = 1` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.asp` | value | `number = 1` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.e` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.fp` | value | `number = 0` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.oh` | value | `number = 1` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.on` | value | `boolean = false` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.ortho` | value | `boolean = false` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.t` | value | `number = 0` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.tp` | value | `number = 1` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.x` | value | `number = 0` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.VIEW.y` | value | `number = 0` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.anchorKeep` | function | `(W, fp)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpz-sprite.js) |
-| `KIT.pixel.anchors` | function | `(W)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpz-sprite.js) |
-| `KIT.pixel.edge` | function | `(mat, o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpz-sprite.js) |
-| `KIT.pixel.edgeTable` | function | `(W)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpz-sprite.js) |
-| `KIT.pixel.evaluators` | function | `(W)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.gpu` | function | `(W)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.grade` | function | `(pal, o = {})` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.lawn` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.leafSpec` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.leaves` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.masonry` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.needles` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.needlesSpec` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.nest` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.nest.LMIN` | value | `number = -2` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.pixel.nest.atom2` | function | `(cx, cz, L, seed)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.nest.atom3` | function | `(cx, cy, cz, L, seed)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.nest.nestL` | function | `(p)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.nest.shown2` | function | `(cx, cz, L, f, seed)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.nest.shown3` | function | `(cx, cy, cz, L, f, seed)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.plain` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpz-sprite.js) |
-| `KIT.pixel.planks` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.rock` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.thatch` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.tiles` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.turf` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.unfold` | function | `(a, b)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.water` | function | `(o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.withEdge` | function | `(spec, mp)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
-| `KIT.pixel.worley` | function | `(x, y, z, cell, seed)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel` | namespace |  |  |
+| `KIT.pixel.CELL` | namespace |  |  |
+| `KIT.pixel.CELL.above` | value | `number = 0` |  |
+| `KIT.pixel.CELL.below` | value | `number = 0` |  |
+| `KIT.pixel.CELL.body` | value | `number = 0` |  |
+| `KIT.pixel.CELL.left` | value | `number = 0` |  |
+| `KIT.pixel.CLUMPS` | value | `array` |  |
+| `KIT.pixel.CRACKS` | value | `array` |  |
+| `KIT.pixel.LEAFM` | value | `array` |  |
+| `KIT.pixel.NEEDLES` | value | `array` |  |
+| `KIT.pixel.RIPPLES` | value | `array` |  |
+| `KIT.pixel.TUFTS` | value | `array` |  |
+| `KIT.pixel.VIEW` | namespace |  |  |
+| `KIT.pixel.VIEW.H` | value | `number = 1` |  |
+| `KIT.pixel.VIEW.R` | value | `array` |  |
+| `KIT.pixel.VIEW.W` | value | `number = 1` |  |
+| `KIT.pixel.VIEW.asp` | value | `number = 1` |  |
+| `KIT.pixel.VIEW.e` | value | `array` |  |
+| `KIT.pixel.VIEW.fp` | value | `number = 0` |  |
+| `KIT.pixel.VIEW.oh` | value | `number = 1` |  |
+| `KIT.pixel.VIEW.on` | value | `boolean = false` |  |
+| `KIT.pixel.VIEW.ortho` | value | `boolean = false` |  |
+| `KIT.pixel.VIEW.t` | value | `number = 0` |  |
+| `KIT.pixel.VIEW.tp` | value | `number = 1` |  |
+| `KIT.pixel.VIEW.x` | value | `number = 0` |  |
+| `KIT.pixel.VIEW.y` | value | `number = 0` |  |
+| `KIT.pixel.anchorKeep` | function | `(W, fp)` | [source](../../src/kit/kpz-sprite.js) |
+| `KIT.pixel.anchors` | function | `(W)` | [source](../../src/kit/kpz-sprite.js) |
+| `KIT.pixel.edge` | function | `(mat, o)` | [source](../../src/kit/kpz-sprite.js) |
+| `KIT.pixel.edgeTable` | function | `(W)` | [source](../../src/kit/kpz-sprite.js) |
+| `KIT.pixel.evaluators` | function | `(W)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.gpu` | function | `(W)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.grade` | function | `(pal, o = {})` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.lawn` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.leafSpec` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.leaves` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.masonry` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.needles` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.needlesSpec` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.nest` | namespace |  |  |
+| `KIT.pixel.nest.LMIN` | value | `number = -2` |  |
+| `KIT.pixel.nest.atom2` | function | `(cx, cz, L, seed)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.nest.atom3` | function | `(cx, cy, cz, L, seed)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.nest.nestL` | function | `(p)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.nest.shown2` | function | `(cx, cz, L, f, seed)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.nest.shown3` | function | `(cx, cy, cz, L, f, seed)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.plain` | function | `(o)` | [source](../../src/kit/kpz-sprite.js) |
+| `KIT.pixel.planks` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.rock` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.thatch` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.tiles` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.turf` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.unfold` | function | `(a, b)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.water` | function | `(o)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.withEdge` | function | `(spec, mp)` | [source](../../src/kit/kpx-pixel.js) |
+| `KIT.pixel.worley` | function | `(x, y, z, cell, seed)` | [source](../../src/kit/kpx-pixel.js) |
 
 ## KIT.pixelAdjustments
 
@@ -549,7 +549,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.pool` | function | `(B, n, flags)` | [guide](../../README.md#particles-and-interaction), [source](../../src/kit/k1-stage.js) |
+| `KIT.pool` | function | `(B, n, flags)` | [source](../../src/kit/k1-stage.js) |
 
 ## KIT.poseCorrectives
 
@@ -599,109 +599,109 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.props` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.along` | function | `(S, path, o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.area` | function | `(S, o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.around` | function | `(S, o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.assign` | function | `(S, lib, places, M, o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.clutter` | function | `(S, lib, M, rules)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.library` | function | `(name, props)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.place` | function | `(S, lib, key, q, M)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.keys` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.name` | value | `string = "starter"` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.only` | function | `(...ks)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.bucket` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.bucket.make` | function | `(S, q, M)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.bucket.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.bucket.weight` | value | `number = 0.4` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.crate` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.crate.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.crate.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.crate.vary` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.crate.vary.k` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.crate.weight` | value | `number = 0.4` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.flowers` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.flowers.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.flowers.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.flowers.weight` | value | `number = 2` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.litter` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.litter.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.litter.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.litter.vary` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.litter.vary.w` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.litter.weight` | value | `number = 1.5` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.log` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.log.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.log.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.log.vary` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.log.vary.len` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.log.vary.r` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.log.weight` | value | `number = 0.6` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.mushroom` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.mushroom.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.mushroom.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.mushroom.vary` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.mushroom.vary.h` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.mushroom.vary.lean` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.mushroom.weight` | value | `number = 1.5` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.mushrooms` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.mushrooms.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.mushrooms.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.mushrooms.weight` | value | `number = 1` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.pebble` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.pebble.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.pebble.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.pebble.size` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.pebble.weight` | value | `number = 3` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.pot` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.pot.make` | function | `(S, q, M)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.pot.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.pot.weight` | value | `number = 0.4` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.sack` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.sack.make` | function | `(S, q, M)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.sack.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.sack.weight` | value | `number = 0.4` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.stones` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.stones.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.stones.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.stones.weight` | value | `number = 2` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.stump` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.stump.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.stump.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.stump.vary` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.stump.vary.h` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.stump.vary.r` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.stump.weight` | value | `number = 0.5` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.tuft` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.tuft.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.tuft.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.tuft.size` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.tuft.weight` | value | `number = 3` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.twig` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.twig.make` | function | `(S, q, M, v)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.starter.props.twig.needs` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.twig.vary` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.twig.vary.len` | value | `array` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.props.twig.weight` | value | `number = 1` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights` | namespace |  | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.bucket` | value | `number = 0.4` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.crate` | value | `number = 0.4` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.flowers` | value | `number = 2` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.litter` | value | `number = 1.5` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.log` | value | `number = 0.6` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.mushroom` | value | `number = 1.5` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.mushrooms` | value | `number = 1` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.pebble` | value | `number = 3` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.pot` | value | `number = 0.4` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.sack` | value | `number = 0.4` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.stones` | value | `number = 2` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.stump` | value | `number = 0.5` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.tuft` | value | `number = 3` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.weights.twig` | value | `number = 1` | [guide](../../README.md#rendering-and-command-reference) |
-| `KIT.props.starter.with` | function | `(more)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
-| `KIT.props.wallBase` | function | `(S, o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpy-props.js) |
+| `KIT.props` | namespace |  |  |
+| `KIT.props.along` | function | `(S, path, o)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.area` | function | `(S, o)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.around` | function | `(S, o)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.assign` | function | `(S, lib, places, M, o)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.clutter` | function | `(S, lib, M, rules)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.library` | function | `(name, props)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.place` | function | `(S, lib, key, q, M)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter` | namespace |  |  |
+| `KIT.props.starter.keys` | value | `array` |  |
+| `KIT.props.starter.name` | value | `string = "starter"` |  |
+| `KIT.props.starter.only` | function | `(...ks)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props` | namespace |  |  |
+| `KIT.props.starter.props.bucket` | namespace |  |  |
+| `KIT.props.starter.props.bucket.make` | function | `(S, q, M)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.bucket.needs` | value | `array` |  |
+| `KIT.props.starter.props.bucket.weight` | value | `number = 0.4` |  |
+| `KIT.props.starter.props.crate` | namespace |  |  |
+| `KIT.props.starter.props.crate.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.crate.needs` | value | `array` |  |
+| `KIT.props.starter.props.crate.vary` | namespace |  |  |
+| `KIT.props.starter.props.crate.vary.k` | value | `array` |  |
+| `KIT.props.starter.props.crate.weight` | value | `number = 0.4` |  |
+| `KIT.props.starter.props.flowers` | namespace |  |  |
+| `KIT.props.starter.props.flowers.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.flowers.needs` | value | `array` |  |
+| `KIT.props.starter.props.flowers.weight` | value | `number = 2` |  |
+| `KIT.props.starter.props.litter` | namespace |  |  |
+| `KIT.props.starter.props.litter.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.litter.needs` | value | `array` |  |
+| `KIT.props.starter.props.litter.vary` | namespace |  |  |
+| `KIT.props.starter.props.litter.vary.w` | value | `array` |  |
+| `KIT.props.starter.props.litter.weight` | value | `number = 1.5` |  |
+| `KIT.props.starter.props.log` | namespace |  |  |
+| `KIT.props.starter.props.log.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.log.needs` | value | `array` |  |
+| `KIT.props.starter.props.log.vary` | namespace |  |  |
+| `KIT.props.starter.props.log.vary.len` | value | `array` |  |
+| `KIT.props.starter.props.log.vary.r` | value | `array` |  |
+| `KIT.props.starter.props.log.weight` | value | `number = 0.6` |  |
+| `KIT.props.starter.props.mushroom` | namespace |  |  |
+| `KIT.props.starter.props.mushroom.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.mushroom.needs` | value | `array` |  |
+| `KIT.props.starter.props.mushroom.vary` | namespace |  |  |
+| `KIT.props.starter.props.mushroom.vary.h` | value | `array` |  |
+| `KIT.props.starter.props.mushroom.vary.lean` | value | `array` |  |
+| `KIT.props.starter.props.mushroom.weight` | value | `number = 1.5` |  |
+| `KIT.props.starter.props.mushrooms` | namespace |  |  |
+| `KIT.props.starter.props.mushrooms.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.mushrooms.needs` | value | `array` |  |
+| `KIT.props.starter.props.mushrooms.weight` | value | `number = 1` |  |
+| `KIT.props.starter.props.pebble` | namespace |  |  |
+| `KIT.props.starter.props.pebble.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.pebble.needs` | value | `array` |  |
+| `KIT.props.starter.props.pebble.size` | value | `array` |  |
+| `KIT.props.starter.props.pebble.weight` | value | `number = 3` |  |
+| `KIT.props.starter.props.pot` | namespace |  |  |
+| `KIT.props.starter.props.pot.make` | function | `(S, q, M)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.pot.needs` | value | `array` |  |
+| `KIT.props.starter.props.pot.weight` | value | `number = 0.4` |  |
+| `KIT.props.starter.props.sack` | namespace |  |  |
+| `KIT.props.starter.props.sack.make` | function | `(S, q, M)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.sack.needs` | value | `array` |  |
+| `KIT.props.starter.props.sack.weight` | value | `number = 0.4` |  |
+| `KIT.props.starter.props.stones` | namespace |  |  |
+| `KIT.props.starter.props.stones.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.stones.needs` | value | `array` |  |
+| `KIT.props.starter.props.stones.weight` | value | `number = 2` |  |
+| `KIT.props.starter.props.stump` | namespace |  |  |
+| `KIT.props.starter.props.stump.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.stump.needs` | value | `array` |  |
+| `KIT.props.starter.props.stump.vary` | namespace |  |  |
+| `KIT.props.starter.props.stump.vary.h` | value | `array` |  |
+| `KIT.props.starter.props.stump.vary.r` | value | `array` |  |
+| `KIT.props.starter.props.stump.weight` | value | `number = 0.5` |  |
+| `KIT.props.starter.props.tuft` | namespace |  |  |
+| `KIT.props.starter.props.tuft.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.tuft.needs` | value | `array` |  |
+| `KIT.props.starter.props.tuft.size` | value | `array` |  |
+| `KIT.props.starter.props.tuft.weight` | value | `number = 3` |  |
+| `KIT.props.starter.props.twig` | namespace |  |  |
+| `KIT.props.starter.props.twig.make` | function | `(S, q, M, v)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.starter.props.twig.needs` | value | `array` |  |
+| `KIT.props.starter.props.twig.vary` | namespace |  |  |
+| `KIT.props.starter.props.twig.vary.len` | value | `array` |  |
+| `KIT.props.starter.props.twig.weight` | value | `number = 1` |  |
+| `KIT.props.starter.weights` | namespace |  |  |
+| `KIT.props.starter.weights.bucket` | value | `number = 0.4` |  |
+| `KIT.props.starter.weights.crate` | value | `number = 0.4` |  |
+| `KIT.props.starter.weights.flowers` | value | `number = 2` |  |
+| `KIT.props.starter.weights.litter` | value | `number = 1.5` |  |
+| `KIT.props.starter.weights.log` | value | `number = 0.6` |  |
+| `KIT.props.starter.weights.mushroom` | value | `number = 1.5` |  |
+| `KIT.props.starter.weights.mushrooms` | value | `number = 1` |  |
+| `KIT.props.starter.weights.pebble` | value | `number = 3` |  |
+| `KIT.props.starter.weights.pot` | value | `number = 0.4` |  |
+| `KIT.props.starter.weights.sack` | value | `number = 0.4` |  |
+| `KIT.props.starter.weights.stones` | value | `number = 2` |  |
+| `KIT.props.starter.weights.stump` | value | `number = 0.5` |  |
+| `KIT.props.starter.weights.tuft` | value | `number = 3` |  |
+| `KIT.props.starter.weights.twig` | value | `number = 1` |  |
+| `KIT.props.starter.with` | function | `(more)` | [source](../../src/kit/kpy-props.js) |
+| `KIT.props.wallBase` | function | `(S, o)` | [source](../../src/kit/kpy-props.js) |
 
 ## KIT.protectedLOD
 
@@ -726,7 +726,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.puppet` | function | `(W, def)` | [guide](../../README.md#animation-and-puppets), [guide](../animation-timeline.md), [guide](../animation-timeline.md#library), [guide](../authored-contacts.md), [guide](../materialisation.md#bind-a-surface), [source](../../src/kit/ki-deform.js) |
+| `KIT.puppet` | function | `(W, def)` | [guide](../animation-timeline.md), [guide](../animation-timeline.md#library), [guide](../authored-contacts.md), [guide](../materialisation.md#bind-a-surface), [guide](../motion-fx.md), [source](../../src/kit/ki-deform.js) |
 
 ## KIT.quantities
 
@@ -780,24 +780,24 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.reflection` | namespace |  | [guide](../../README.md#reflections-ripples-and-atmosphere) |
-| `KIT.reflection.captureView` | function | `(matrix, plane, eye)` | [guide](../scene-optics.md#planar-reflections), [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-plane.js) |
-| `KIT.reflection.detail` | namespace |  | [guide](../../README.md#reflections-ripples-and-atmosphere) |
-| `KIT.reflection.detail.axis` | function | `(detail, normal, perturbed, tangent)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-detail.js) |
-| `KIT.reflection.detail.planar` | function | `(detail, {x,y,dx,dy,u,v,depth,blur,scale}, tap, block)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-detail.js) |
-| `KIT.reflection.detail.prepare` | function | `(value)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-detail.js) |
-| `KIT.reflection.detail.streak` | function | `(along, across, gain, tap)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-detail.js) |
-| `KIT.reflection.detail.weight` | function | `(detail, depth = 0)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-detail.js) |
-| `KIT.reflection.localMaterial` | function | `(base, probe, options)` | [guide](../scene-optics.md#local-reflection-probes), [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/kit/kn-scene-optics.js) |
-| `KIT.reflection.material` | function | `(base, plane, options)` | [guide](../scene-optics.md#planar-reflections), [guide](../scene-optics.md#choose-close-and-distant-reflection-sources), [guide](../scene-optics.md#reflection-detail-by-surface-and-distance), [guide](../shared-sky-reflections.md#choose-a-reflection-source), [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/kit/kn-scene-optics.js) |
-| `KIT.reflection.plane` | function | `({ id, at = [0, 0, 0], normal = [0, 1, 0], bias = 0.001, select, tags } = {})` | [guide](../scene-optics.md#interactive-water-captures), [guide](../scene-optics.md#planar-reflections), [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
-| `KIT.reflection.probe` | function | `(value)` | [guide](../scene-optics.md#local-reflection-probes), [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-probes.js) |
-| `KIT.reflection.proxy` | namespace |  | [guide](../../README.md#reflections-ripples-and-atmosphere) |
-| `KIT.reflection.proxy.keep` | function | `(value, pair)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-proxy.js) |
-| `KIT.reflection.proxy.planarWeight` | function | `(proxy,depth)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-proxy.js) |
-| `KIT.reflection.proxy.prepare` | function | `(value, roughness=0)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-proxy.js) |
-| `KIT.reflection.proxy.reflected` | function | `(toward,normal)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-proxy.js) |
-| `KIT.reflection.reflectedView` | function | `(matrix, { at, normal })` | [guide](../scene-optics.md#planar-reflections), [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/reflection-plane.js) |
+| `KIT.reflection` | namespace |  |  |
+| `KIT.reflection.captureView` | function | `(matrix, plane, eye)` | [guide](../scene-optics.md#planar-reflections), [source](../../src/reflection-plane.js) |
+| `KIT.reflection.detail` | namespace |  |  |
+| `KIT.reflection.detail.axis` | function | `(detail, normal, perturbed, tangent)` | [source](../../src/reflection-detail.js) |
+| `KIT.reflection.detail.planar` | function | `(detail, {x,y,dx,dy,u,v,depth,blur,scale}, tap, block)` | [source](../../src/reflection-detail.js) |
+| `KIT.reflection.detail.prepare` | function | `(value)` | [source](../../src/reflection-detail.js) |
+| `KIT.reflection.detail.streak` | function | `(along, across, gain, tap)` | [source](../../src/reflection-detail.js) |
+| `KIT.reflection.detail.weight` | function | `(detail, depth = 0)` | [source](../../src/reflection-detail.js) |
+| `KIT.reflection.localMaterial` | function | `(base, probe, options)` | [guide](../scene-optics.md#local-reflection-probes), [source](../../src/kit/kn-scene-optics.js) |
+| `KIT.reflection.material` | function | `(base, plane, options)` | [guide](../scene-optics.md#planar-reflections), [guide](../scene-optics.md#choose-close-and-distant-reflection-sources), [guide](../scene-optics.md#reflection-detail-by-surface-and-distance), [guide](../shared-sky-reflections.md#choose-a-reflection-source), [source](../../src/kit/kn-scene-optics.js) |
+| `KIT.reflection.plane` | function | `({ id, at = [0, 0, 0], normal = [0, 1, 0], bias = 0.001, select, tags } = {})` | [guide](../scene-optics.md#interactive-water-captures), [guide](../scene-optics.md#planar-reflections), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
+| `KIT.reflection.probe` | function | `(value)` | [guide](../scene-optics.md#local-reflection-probes), [source](../../src/reflection-probes.js) |
+| `KIT.reflection.proxy` | namespace |  |  |
+| `KIT.reflection.proxy.keep` | function | `(value, pair)` | [source](../../src/reflection-proxy.js) |
+| `KIT.reflection.proxy.planarWeight` | function | `(proxy,depth)` | [source](../../src/reflection-proxy.js) |
+| `KIT.reflection.proxy.prepare` | function | `(value, roughness=0)` | [source](../../src/reflection-proxy.js) |
+| `KIT.reflection.proxy.reflected` | function | `(toward,normal)` | [source](../../src/reflection-proxy.js) |
+| `KIT.reflection.reflectedView` | function | `(matrix, { at, normal })` | [guide](../scene-optics.md#planar-reflections), [source](../../src/reflection-plane.js) |
 
 ## KIT.renderContract
 
@@ -892,15 +892,15 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.rig` | function | `(B, S)` | [guide](../../README.md#animation-and-puppets), [guide](../live-sun.md#authored-proxy-shadows-for-moving-rigs), [guide](../typography.md#sdf-extrusion-and-materialisation), [source](../../src/kit/k1-stage.js) |
-| `KIT.rig.fromGroups` | function | `(stage, groups)` | [guide](../live-scene-hierarchy.md#geometry), [guide](../live-scene-hierarchy.md#import-existing-rigs-and-prefabs), [guide](../../README.md#animation-and-puppets), [guide](../live-sun.md#authored-proxy-shadows-for-moving-rigs), [guide](../typography.md#sdf-extrusion-and-materialisation), [source](../../src/kit/k1-stage.js) |
+| `KIT.rig` | function | `(B, S)` | [guide](../live-sun.md#authored-proxy-shadows-for-moving-rigs), [guide](../typography.md#sdf-extrusion-and-materialisation), [source](../../src/kit/k1-stage.js) |
+| `KIT.rig.fromGroups` | function | `(stage, groups)` | [guide](../live-scene-hierarchy.md#geometry), [guide](../live-scene-hierarchy.md#import-existing-rigs-and-prefabs), [guide](../live-sun.md#authored-proxy-shadows-for-moving-rigs), [guide](../typography.md#sdf-extrusion-and-materialisation), [source](../../src/kit/k1-stage.js) |
 
 ## KIT.ripple
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
 | `KIT.ripple` | namespace |  |  |
-| `KIT.ripple.field` | function | `({ axis, cross, amplitude = 0.3, scale = 0.3, speed = 1, width = scale * 2.5, damping = 0.3, drops = [], capacity = 64 } = {})` | [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../scene-optics.md#ripple-sources), [source](../../src/ripple-field.js) |
+| `KIT.ripple.field` | function | `({ axis, cross, amplitude = 0.3, scale = 0.3, speed = 1, width = scale * 2.5, damping = 0.3, drops = [], capacity = 64 } = {})` | [guide](../scene-optics.md#ripple-sources), [source](../../src/ripple-field.js) |
 | `KIT.ripple.glsl` | value | `string` | [guide](../scene-optics.md#ripple-sources) |
 | `KIT.ripple.sampleFrame` | function | `(frame, [x, y, z], footprint = 0, out = [0, 0, 0])` | [guide](../scene-optics.md#ripple-sources), [source](../../src/ripple-field.js) |
 
@@ -926,7 +926,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.rubble` | function | `(st, o)` | [guide](../../README.md#physics-and-persistent-effects), [guide](../destruction.md), [source](../../src/kit/k9-matter.js) |
+| `KIT.rubble` | function | `(st, o)` | [guide](../destruction.md), [source](../../src/kit/k9-matter.js) |
 
 ## KIT.ruleBoard
 
@@ -939,328 +939,328 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.sand` | function | `(st, pool, o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/k9-matter.js) |
+| `KIT.sand` | function | `(st, pool, o)` | [source](../../src/kit/k9-matter.js) |
 
 ## KIT.sandbox
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.sandbox` | function | `(spec)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/kq-sandbox.js) |
-| `KIT.sandbox.attach` | function | `(W, o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/kq-sandbox.js) |
-| `KIT.sandbox.grid` | function | `(o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/kq-sandbox.js) |
-| `KIT.sandbox.materials` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.boil` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.boil.at` | value | `number = 130` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.boil.to` | value | `string = "fumes"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.cap` | value | `number = 1.1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.cond` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.density` | value | `number = 1.1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.eats` | value | `number = 0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.flow` | value | `number = 4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.fumes` | value | `number = 0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.acid.state` | value | `string = "liquid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.air` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.air.cap` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.air.cond` | value | `number = 0.05` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.air.density` | value | `number = 0` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.air.state` | value | `string = "air"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ash` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ash.acid` | value | `number = 0.2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ash.cap` | value | `number = 0.6` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ash.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ash.cond` | value | `number = 0.1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ash.density` | value | `number = 0.5` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ash.slide` | value | `number = 0.35` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ash.state` | value | `string = "powder"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.acid` | value | `number = 0.04` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.breaks` | value | `string = "gravel"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.cap` | value | `number = 1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.cond` | value | `number = 0.22` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.density` | value | `number = 3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.hard` | value | `number = 1.1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.melt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.melt.at` | value | `number = 1250` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.melt.to` | value | `string = "lava"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.basalt.state` | value | `string = "solid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.cap` | value | `number = 0.6` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.cond` | value | `number = 0.008` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.density` | value | `number = 0.78` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.flames` | value | `number = 0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.flow` | value | `number = 3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.glow` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.hold` | value | `boolean = true` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.leaves` | value | `string = "smoke"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.life` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.state` | value | `string = "liquid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.blaze.temp` | value | `number = 780` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.acid` | value | `number = 0.03` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.breaks` | value | `string = "gravel"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.cap` | value | `number = 1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.cond` | value | `number = 0.16` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.density` | value | `number = 2.2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.hard` | value | `number = 1.5` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.melt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.melt.at` | value | `number = 1700` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.melt.to` | value | `string = "lava"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.brick.state` | value | `string = "solid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dirt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dirt.acid` | value | `number = 0.1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dirt.cap` | value | `number = 1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dirt.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dirt.cond` | value | `number = 0.15` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dirt.density` | value | `number = 1.8` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dirt.slide` | value | `number = 0.2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dirt.state` | value | `string = "powder"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dust` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dust.alpha` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dust.cap` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dust.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dust.cond` | value | `number = 0.06` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dust.density` | value | `number = -0.08` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dust.life` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.dust.state` | value | `string = "gas"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.cap` | value | `number = 0.8` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.cond` | value | `number = 0.2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.density` | value | `number = 0.7` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.flames` | value | `number = 0.22` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.glow` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.hold` | value | `boolean = true` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.leaves` | value | `string = "ash"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.life` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.state` | value | `string = "solid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ember.temp` | value | `number = 720` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire.cap` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire.cond` | value | `number = 0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire.density` | value | `number = -0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire.glow` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire.leaves` | value | `string = "smoke"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire.life` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire.smoke` | value | `number = 0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire.state` | value | `string = "fire"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fire.temp` | value | `number = 950` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fumes` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fumes.alpha` | value | `number = 0.42` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fumes.cap` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fumes.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fumes.cond` | value | `number = 0.06` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fumes.density` | value | `number = 0.35` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fumes.life` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.fumes.state` | value | `string = "gas"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.alpha` | value | `number = 0.7` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.breaks` | value | `string = "shards"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.brittle` | value | `boolean = true` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.cap` | value | `number = 0.8` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.cond` | value | `number = 0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.density` | value | `number = 2.5` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.hard` | value | `number = 0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.melt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.melt.at` | value | `number = 1400` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.melt.to` | value | `string = "lava"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.glass.state` | value | `string = "solid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel.acid` | value | `number = 0.07` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel.cap` | value | `number = 1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel.cond` | value | `number = 0.18` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel.density` | value | `number = 2.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel.melt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel.melt.at` | value | `number = 1250` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel.melt.to` | value | `string = "lava"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel.slide` | value | `number = 0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.gravel.state` | value | `string = "powder"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.acid` | value | `number = 0.1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.breaks` | value | `string = "snow"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.brittle` | value | `boolean = true` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.cap` | value | `number = 1.1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.cond` | value | `number = 0.5` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.density` | value | `number = 0.92` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.hard` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.melt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.melt.at` | value | `number = 1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.melt.to` | value | `string = "water"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.state` | value | `string = "solid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.ice.temp` | value | `number = -12` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.cap` | value | `number = 2.2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.cond` | value | `number = 0.24` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.density` | value | `number = 2.6` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.flow` | value | `number = 2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.freeze` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.freeze.below` | value | `number = 720` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.freeze.to` | value | `string = "basalt"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.glow` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.slow` | value | `number = 0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.state` | value | `string = "liquid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.lava.temp` | value | `number = 1150` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.metal` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.metal.acid` | value | `number = 0.02` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.metal.cap` | value | `number = 0.5` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.metal.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.metal.cond` | value | `number = 0.9` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.metal.density` | value | `number = 7` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.metal.melt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.metal.melt.at` | value | `number = 1400` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.metal.melt.to` | value | `string = "molten"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.metal.state` | value | `string = "solid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.cap` | value | `number = 0.7` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.cond` | value | `number = 0.7` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.density` | value | `number = 6.5` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.flow` | value | `number = 2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.freeze` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.freeze.below` | value | `number = 1300` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.freeze.to` | value | `string = "metal"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.glow` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.slow` | value | `number = 0.45` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.state` | value | `string = "liquid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.molten.temp` | value | `number = 1550` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil.acid` | value | `number = 0.02` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil.cap` | value | `number = 0.9` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil.cond` | value | `number = 0.12` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil.density` | value | `number = 0.8` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil.flow` | value | `number = 4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil.ignite` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil.ignite.at` | value | `number = 230` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil.ignite.to` | value | `string = "blaze"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.oil.state` | value | `string = "liquid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.poison` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.poison.alpha` | value | `number = 0.45` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.poison.cap` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.poison.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.poison.cond` | value | `number = 0.06` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.poison.density` | value | `number = 0.45` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.poison.life` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.poison.state` | value | `string = "gas"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder.acid` | value | `number = 0.1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder.cap` | value | `number = 0.8` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder.cond` | value | `number = 0.15` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder.density` | value | `number = 1.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder.ignite` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder.ignite.at` | value | `number = 170` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder.ignite.blast` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder.slide` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.powder.state` | value | `string = "powder"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand.acid` | value | `number = 0.08` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand.cap` | value | `number = 0.9` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand.cond` | value | `number = 0.18` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand.density` | value | `number = 2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand.melt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand.melt.at` | value | `number = 1450` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand.melt.to` | value | `string = "glass"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand.slide` | value | `number = 0.55` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.sand.state` | value | `string = "powder"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards.alpha` | value | `number = 0.8` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards.cap` | value | `number = 0.8` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards.cond` | value | `number = 0.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards.density` | value | `number = 2.5` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards.melt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards.melt.at` | value | `number = 1400` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards.melt.to` | value | `string = "lava"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards.slide` | value | `number = 0.25` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.shards.state` | value | `string = "powder"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.smoke` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.smoke.alpha` | value | `number = 0.45` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.smoke.cap` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.smoke.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.smoke.cond` | value | `number = 0.06` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.smoke.density` | value | `number = -0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.smoke.life` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.smoke.state` | value | `string = "gas"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.acid` | value | `number = 0.15` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.cap` | value | `number = 1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.cond` | value | `number = 0.2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.density` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.melt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.melt.at` | value | `number = 1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.melt.to` | value | `string = "water"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.slide` | value | `number = 0.12` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.state` | value | `string = "powder"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.snow.temp` | value | `number = -6` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.alpha` | value | `number = 0.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.cap` | value | `number = 0.5` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.cond` | value | `number = 0.12` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.condense` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.condense.below` | value | `number = 70` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.condense.chance` | value | `number = 0.02` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.condense.to` | value | `string = "water"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.density` | value | `number = -0.6` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.life` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.state` | value | `string = "gas"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.steam.temp` | value | `number = 108` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.acid` | value | `number = 0.05` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.breaks` | value | `string = "gravel"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.cap` | value | `number = 1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.cond` | value | `number = 0.22` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.density` | value | `number = 3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.hard` | value | `number = 1.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.melt` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.melt.at` | value | `number = 1250` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.melt.to` | value | `string = "lava"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.stone.state` | value | `string = "solid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wall` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wall.cap` | value | `number = 1.4` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wall.cond` | value | `number = 0.2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wall.density` | value | `number = 99` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wall.state` | value | `string = "wall"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.boil` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.boil.at` | value | `number = 100` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.boil.to` | value | `string = "steam"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.cap` | value | `number = 1.3` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.cond` | value | `number = 0.45` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.density` | value | `number = 1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.flow` | value | `number = 5` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.freeze` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.freeze.below` | value | `number = -1` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.freeze.to` | value | `string = "ice"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.water.state` | value | `string = "liquid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.acid` | value | `number = 0.12` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.breaks` | value | `string = "ash"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.cap` | value | `number = 1.2` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.cols` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.cond` | value | `number = 0.07` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.density` | value | `number = 0.7` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.hard` | value | `number = 0.7` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.ignite` | namespace |  | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.ignite.at` | value | `number = 280` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.ignite.to` | value | `string = "ember"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.materials.wood.state` | value | `string = "solid"` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.reactions` | value | `array` | [guide](../../README.md#physics-and-persistent-effects) |
-| `KIT.sandbox.serve` | function | `(port)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/kq-sandbox.js) |
+| `KIT.sandbox` | function | `(spec)` | [source](../../src/kit/kq-sandbox.js) |
+| `KIT.sandbox.attach` | function | `(W, o)` | [source](../../src/kit/kq-sandbox.js) |
+| `KIT.sandbox.grid` | function | `(o)` | [source](../../src/kit/kq-sandbox.js) |
+| `KIT.sandbox.materials` | namespace |  |  |
+| `KIT.sandbox.materials.acid` | namespace |  |  |
+| `KIT.sandbox.materials.acid.boil` | namespace |  |  |
+| `KIT.sandbox.materials.acid.boil.at` | value | `number = 130` |  |
+| `KIT.sandbox.materials.acid.boil.to` | value | `string = "fumes"` |  |
+| `KIT.sandbox.materials.acid.cap` | value | `number = 1.1` |  |
+| `KIT.sandbox.materials.acid.cols` | value | `array` |  |
+| `KIT.sandbox.materials.acid.cond` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.acid.density` | value | `number = 1.1` |  |
+| `KIT.sandbox.materials.acid.eats` | value | `number = 0.3` |  |
+| `KIT.sandbox.materials.acid.flow` | value | `number = 4` |  |
+| `KIT.sandbox.materials.acid.fumes` | value | `number = 0.3` |  |
+| `KIT.sandbox.materials.acid.state` | value | `string = "liquid"` |  |
+| `KIT.sandbox.materials.air` | namespace |  |  |
+| `KIT.sandbox.materials.air.cap` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.air.cond` | value | `number = 0.05` |  |
+| `KIT.sandbox.materials.air.density` | value | `number = 0` |  |
+| `KIT.sandbox.materials.air.state` | value | `string = "air"` |  |
+| `KIT.sandbox.materials.ash` | namespace |  |  |
+| `KIT.sandbox.materials.ash.acid` | value | `number = 0.2` |  |
+| `KIT.sandbox.materials.ash.cap` | value | `number = 0.6` |  |
+| `KIT.sandbox.materials.ash.cols` | value | `array` |  |
+| `KIT.sandbox.materials.ash.cond` | value | `number = 0.1` |  |
+| `KIT.sandbox.materials.ash.density` | value | `number = 0.5` |  |
+| `KIT.sandbox.materials.ash.slide` | value | `number = 0.35` |  |
+| `KIT.sandbox.materials.ash.state` | value | `string = "powder"` |  |
+| `KIT.sandbox.materials.basalt` | namespace |  |  |
+| `KIT.sandbox.materials.basalt.acid` | value | `number = 0.04` |  |
+| `KIT.sandbox.materials.basalt.breaks` | value | `string = "gravel"` |  |
+| `KIT.sandbox.materials.basalt.cap` | value | `number = 1` |  |
+| `KIT.sandbox.materials.basalt.cols` | value | `array` |  |
+| `KIT.sandbox.materials.basalt.cond` | value | `number = 0.22` |  |
+| `KIT.sandbox.materials.basalt.density` | value | `number = 3` |  |
+| `KIT.sandbox.materials.basalt.hard` | value | `number = 1.1` |  |
+| `KIT.sandbox.materials.basalt.melt` | namespace |  |  |
+| `KIT.sandbox.materials.basalt.melt.at` | value | `number = 1250` |  |
+| `KIT.sandbox.materials.basalt.melt.to` | value | `string = "lava"` |  |
+| `KIT.sandbox.materials.basalt.state` | value | `string = "solid"` |  |
+| `KIT.sandbox.materials.blaze` | namespace |  |  |
+| `KIT.sandbox.materials.blaze.cap` | value | `number = 0.6` |  |
+| `KIT.sandbox.materials.blaze.cols` | value | `array` |  |
+| `KIT.sandbox.materials.blaze.cond` | value | `number = 0.008` |  |
+| `KIT.sandbox.materials.blaze.density` | value | `number = 0.78` |  |
+| `KIT.sandbox.materials.blaze.flames` | value | `number = 0.3` |  |
+| `KIT.sandbox.materials.blaze.flow` | value | `number = 3` |  |
+| `KIT.sandbox.materials.blaze.glow` | value | `array` |  |
+| `KIT.sandbox.materials.blaze.hold` | value | `boolean = true` |  |
+| `KIT.sandbox.materials.blaze.leaves` | value | `string = "smoke"` |  |
+| `KIT.sandbox.materials.blaze.life` | value | `array` |  |
+| `KIT.sandbox.materials.blaze.state` | value | `string = "liquid"` |  |
+| `KIT.sandbox.materials.blaze.temp` | value | `number = 780` |  |
+| `KIT.sandbox.materials.brick` | namespace |  |  |
+| `KIT.sandbox.materials.brick.acid` | value | `number = 0.03` |  |
+| `KIT.sandbox.materials.brick.breaks` | value | `string = "gravel"` |  |
+| `KIT.sandbox.materials.brick.cap` | value | `number = 1` |  |
+| `KIT.sandbox.materials.brick.cols` | value | `array` |  |
+| `KIT.sandbox.materials.brick.cond` | value | `number = 0.16` |  |
+| `KIT.sandbox.materials.brick.density` | value | `number = 2.2` |  |
+| `KIT.sandbox.materials.brick.hard` | value | `number = 1.5` |  |
+| `KIT.sandbox.materials.brick.melt` | namespace |  |  |
+| `KIT.sandbox.materials.brick.melt.at` | value | `number = 1700` |  |
+| `KIT.sandbox.materials.brick.melt.to` | value | `string = "lava"` |  |
+| `KIT.sandbox.materials.brick.state` | value | `string = "solid"` |  |
+| `KIT.sandbox.materials.dirt` | namespace |  |  |
+| `KIT.sandbox.materials.dirt.acid` | value | `number = 0.1` |  |
+| `KIT.sandbox.materials.dirt.cap` | value | `number = 1` |  |
+| `KIT.sandbox.materials.dirt.cols` | value | `array` |  |
+| `KIT.sandbox.materials.dirt.cond` | value | `number = 0.15` |  |
+| `KIT.sandbox.materials.dirt.density` | value | `number = 1.8` |  |
+| `KIT.sandbox.materials.dirt.slide` | value | `number = 0.2` |  |
+| `KIT.sandbox.materials.dirt.state` | value | `string = "powder"` |  |
+| `KIT.sandbox.materials.dust` | namespace |  |  |
+| `KIT.sandbox.materials.dust.alpha` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.dust.cap` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.dust.cols` | value | `array` |  |
+| `KIT.sandbox.materials.dust.cond` | value | `number = 0.06` |  |
+| `KIT.sandbox.materials.dust.density` | value | `number = -0.08` |  |
+| `KIT.sandbox.materials.dust.life` | value | `array` |  |
+| `KIT.sandbox.materials.dust.state` | value | `string = "gas"` |  |
+| `KIT.sandbox.materials.ember` | namespace |  |  |
+| `KIT.sandbox.materials.ember.cap` | value | `number = 0.8` |  |
+| `KIT.sandbox.materials.ember.cols` | value | `array` |  |
+| `KIT.sandbox.materials.ember.cond` | value | `number = 0.2` |  |
+| `KIT.sandbox.materials.ember.density` | value | `number = 0.7` |  |
+| `KIT.sandbox.materials.ember.flames` | value | `number = 0.22` |  |
+| `KIT.sandbox.materials.ember.glow` | value | `array` |  |
+| `KIT.sandbox.materials.ember.hold` | value | `boolean = true` |  |
+| `KIT.sandbox.materials.ember.leaves` | value | `string = "ash"` |  |
+| `KIT.sandbox.materials.ember.life` | value | `array` |  |
+| `KIT.sandbox.materials.ember.state` | value | `string = "solid"` |  |
+| `KIT.sandbox.materials.ember.temp` | value | `number = 720` |  |
+| `KIT.sandbox.materials.fire` | namespace |  |  |
+| `KIT.sandbox.materials.fire.cap` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.fire.cols` | value | `array` |  |
+| `KIT.sandbox.materials.fire.cond` | value | `number = 0.3` |  |
+| `KIT.sandbox.materials.fire.density` | value | `number = -0.3` |  |
+| `KIT.sandbox.materials.fire.glow` | value | `array` |  |
+| `KIT.sandbox.materials.fire.leaves` | value | `string = "smoke"` |  |
+| `KIT.sandbox.materials.fire.life` | value | `array` |  |
+| `KIT.sandbox.materials.fire.smoke` | value | `number = 0.3` |  |
+| `KIT.sandbox.materials.fire.state` | value | `string = "fire"` |  |
+| `KIT.sandbox.materials.fire.temp` | value | `number = 950` |  |
+| `KIT.sandbox.materials.fumes` | namespace |  |  |
+| `KIT.sandbox.materials.fumes.alpha` | value | `number = 0.42` |  |
+| `KIT.sandbox.materials.fumes.cap` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.fumes.cols` | value | `array` |  |
+| `KIT.sandbox.materials.fumes.cond` | value | `number = 0.06` |  |
+| `KIT.sandbox.materials.fumes.density` | value | `number = 0.35` |  |
+| `KIT.sandbox.materials.fumes.life` | value | `array` |  |
+| `KIT.sandbox.materials.fumes.state` | value | `string = "gas"` |  |
+| `KIT.sandbox.materials.glass` | namespace |  |  |
+| `KIT.sandbox.materials.glass.alpha` | value | `number = 0.7` |  |
+| `KIT.sandbox.materials.glass.breaks` | value | `string = "shards"` |  |
+| `KIT.sandbox.materials.glass.brittle` | value | `boolean = true` |  |
+| `KIT.sandbox.materials.glass.cap` | value | `number = 0.8` |  |
+| `KIT.sandbox.materials.glass.cols` | value | `array` |  |
+| `KIT.sandbox.materials.glass.cond` | value | `number = 0.3` |  |
+| `KIT.sandbox.materials.glass.density` | value | `number = 2.5` |  |
+| `KIT.sandbox.materials.glass.hard` | value | `number = 0.3` |  |
+| `KIT.sandbox.materials.glass.melt` | namespace |  |  |
+| `KIT.sandbox.materials.glass.melt.at` | value | `number = 1400` |  |
+| `KIT.sandbox.materials.glass.melt.to` | value | `string = "lava"` |  |
+| `KIT.sandbox.materials.glass.state` | value | `string = "solid"` |  |
+| `KIT.sandbox.materials.gravel` | namespace |  |  |
+| `KIT.sandbox.materials.gravel.acid` | value | `number = 0.07` |  |
+| `KIT.sandbox.materials.gravel.cap` | value | `number = 1` |  |
+| `KIT.sandbox.materials.gravel.cols` | value | `array` |  |
+| `KIT.sandbox.materials.gravel.cond` | value | `number = 0.18` |  |
+| `KIT.sandbox.materials.gravel.density` | value | `number = 2.4` |  |
+| `KIT.sandbox.materials.gravel.melt` | namespace |  |  |
+| `KIT.sandbox.materials.gravel.melt.at` | value | `number = 1250` |  |
+| `KIT.sandbox.materials.gravel.melt.to` | value | `string = "lava"` |  |
+| `KIT.sandbox.materials.gravel.slide` | value | `number = 0.3` |  |
+| `KIT.sandbox.materials.gravel.state` | value | `string = "powder"` |  |
+| `KIT.sandbox.materials.ice` | namespace |  |  |
+| `KIT.sandbox.materials.ice.acid` | value | `number = 0.1` |  |
+| `KIT.sandbox.materials.ice.breaks` | value | `string = "snow"` |  |
+| `KIT.sandbox.materials.ice.brittle` | value | `boolean = true` |  |
+| `KIT.sandbox.materials.ice.cap` | value | `number = 1.1` |  |
+| `KIT.sandbox.materials.ice.cols` | value | `array` |  |
+| `KIT.sandbox.materials.ice.cond` | value | `number = 0.5` |  |
+| `KIT.sandbox.materials.ice.density` | value | `number = 0.92` |  |
+| `KIT.sandbox.materials.ice.hard` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.ice.melt` | namespace |  |  |
+| `KIT.sandbox.materials.ice.melt.at` | value | `number = 1` |  |
+| `KIT.sandbox.materials.ice.melt.to` | value | `string = "water"` |  |
+| `KIT.sandbox.materials.ice.state` | value | `string = "solid"` |  |
+| `KIT.sandbox.materials.ice.temp` | value | `number = -12` |  |
+| `KIT.sandbox.materials.lava` | namespace |  |  |
+| `KIT.sandbox.materials.lava.cap` | value | `number = 2.2` |  |
+| `KIT.sandbox.materials.lava.cols` | value | `array` |  |
+| `KIT.sandbox.materials.lava.cond` | value | `number = 0.24` |  |
+| `KIT.sandbox.materials.lava.density` | value | `number = 2.6` |  |
+| `KIT.sandbox.materials.lava.flow` | value | `number = 2` |  |
+| `KIT.sandbox.materials.lava.freeze` | namespace |  |  |
+| `KIT.sandbox.materials.lava.freeze.below` | value | `number = 720` |  |
+| `KIT.sandbox.materials.lava.freeze.to` | value | `string = "basalt"` |  |
+| `KIT.sandbox.materials.lava.glow` | value | `array` |  |
+| `KIT.sandbox.materials.lava.slow` | value | `number = 0.3` |  |
+| `KIT.sandbox.materials.lava.state` | value | `string = "liquid"` |  |
+| `KIT.sandbox.materials.lava.temp` | value | `number = 1150` |  |
+| `KIT.sandbox.materials.metal` | namespace |  |  |
+| `KIT.sandbox.materials.metal.acid` | value | `number = 0.02` |  |
+| `KIT.sandbox.materials.metal.cap` | value | `number = 0.5` |  |
+| `KIT.sandbox.materials.metal.cols` | value | `array` |  |
+| `KIT.sandbox.materials.metal.cond` | value | `number = 0.9` |  |
+| `KIT.sandbox.materials.metal.density` | value | `number = 7` |  |
+| `KIT.sandbox.materials.metal.melt` | namespace |  |  |
+| `KIT.sandbox.materials.metal.melt.at` | value | `number = 1400` |  |
+| `KIT.sandbox.materials.metal.melt.to` | value | `string = "molten"` |  |
+| `KIT.sandbox.materials.metal.state` | value | `string = "solid"` |  |
+| `KIT.sandbox.materials.molten` | namespace |  |  |
+| `KIT.sandbox.materials.molten.cap` | value | `number = 0.7` |  |
+| `KIT.sandbox.materials.molten.cols` | value | `array` |  |
+| `KIT.sandbox.materials.molten.cond` | value | `number = 0.7` |  |
+| `KIT.sandbox.materials.molten.density` | value | `number = 6.5` |  |
+| `KIT.sandbox.materials.molten.flow` | value | `number = 2` |  |
+| `KIT.sandbox.materials.molten.freeze` | namespace |  |  |
+| `KIT.sandbox.materials.molten.freeze.below` | value | `number = 1300` |  |
+| `KIT.sandbox.materials.molten.freeze.to` | value | `string = "metal"` |  |
+| `KIT.sandbox.materials.molten.glow` | value | `array` |  |
+| `KIT.sandbox.materials.molten.slow` | value | `number = 0.45` |  |
+| `KIT.sandbox.materials.molten.state` | value | `string = "liquid"` |  |
+| `KIT.sandbox.materials.molten.temp` | value | `number = 1550` |  |
+| `KIT.sandbox.materials.oil` | namespace |  |  |
+| `KIT.sandbox.materials.oil.acid` | value | `number = 0.02` |  |
+| `KIT.sandbox.materials.oil.cap` | value | `number = 0.9` |  |
+| `KIT.sandbox.materials.oil.cols` | value | `array` |  |
+| `KIT.sandbox.materials.oil.cond` | value | `number = 0.12` |  |
+| `KIT.sandbox.materials.oil.density` | value | `number = 0.8` |  |
+| `KIT.sandbox.materials.oil.flow` | value | `number = 4` |  |
+| `KIT.sandbox.materials.oil.ignite` | namespace |  |  |
+| `KIT.sandbox.materials.oil.ignite.at` | value | `number = 230` |  |
+| `KIT.sandbox.materials.oil.ignite.to` | value | `string = "blaze"` |  |
+| `KIT.sandbox.materials.oil.state` | value | `string = "liquid"` |  |
+| `KIT.sandbox.materials.poison` | namespace |  |  |
+| `KIT.sandbox.materials.poison.alpha` | value | `number = 0.45` |  |
+| `KIT.sandbox.materials.poison.cap` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.poison.cols` | value | `array` |  |
+| `KIT.sandbox.materials.poison.cond` | value | `number = 0.06` |  |
+| `KIT.sandbox.materials.poison.density` | value | `number = 0.45` |  |
+| `KIT.sandbox.materials.poison.life` | value | `array` |  |
+| `KIT.sandbox.materials.poison.state` | value | `string = "gas"` |  |
+| `KIT.sandbox.materials.powder` | namespace |  |  |
+| `KIT.sandbox.materials.powder.acid` | value | `number = 0.1` |  |
+| `KIT.sandbox.materials.powder.cap` | value | `number = 0.8` |  |
+| `KIT.sandbox.materials.powder.cols` | value | `array` |  |
+| `KIT.sandbox.materials.powder.cond` | value | `number = 0.15` |  |
+| `KIT.sandbox.materials.powder.density` | value | `number = 1.4` |  |
+| `KIT.sandbox.materials.powder.ignite` | namespace |  |  |
+| `KIT.sandbox.materials.powder.ignite.at` | value | `number = 170` |  |
+| `KIT.sandbox.materials.powder.ignite.blast` | value | `array` |  |
+| `KIT.sandbox.materials.powder.slide` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.powder.state` | value | `string = "powder"` |  |
+| `KIT.sandbox.materials.sand` | namespace |  |  |
+| `KIT.sandbox.materials.sand.acid` | value | `number = 0.08` |  |
+| `KIT.sandbox.materials.sand.cap` | value | `number = 0.9` |  |
+| `KIT.sandbox.materials.sand.cols` | value | `array` |  |
+| `KIT.sandbox.materials.sand.cond` | value | `number = 0.18` |  |
+| `KIT.sandbox.materials.sand.density` | value | `number = 2` |  |
+| `KIT.sandbox.materials.sand.melt` | namespace |  |  |
+| `KIT.sandbox.materials.sand.melt.at` | value | `number = 1450` |  |
+| `KIT.sandbox.materials.sand.melt.to` | value | `string = "glass"` |  |
+| `KIT.sandbox.materials.sand.slide` | value | `number = 0.55` |  |
+| `KIT.sandbox.materials.sand.state` | value | `string = "powder"` |  |
+| `KIT.sandbox.materials.shards` | namespace |  |  |
+| `KIT.sandbox.materials.shards.alpha` | value | `number = 0.8` |  |
+| `KIT.sandbox.materials.shards.cap` | value | `number = 0.8` |  |
+| `KIT.sandbox.materials.shards.cols` | value | `array` |  |
+| `KIT.sandbox.materials.shards.cond` | value | `number = 0.3` |  |
+| `KIT.sandbox.materials.shards.density` | value | `number = 2.5` |  |
+| `KIT.sandbox.materials.shards.melt` | namespace |  |  |
+| `KIT.sandbox.materials.shards.melt.at` | value | `number = 1400` |  |
+| `KIT.sandbox.materials.shards.melt.to` | value | `string = "lava"` |  |
+| `KIT.sandbox.materials.shards.slide` | value | `number = 0.25` |  |
+| `KIT.sandbox.materials.shards.state` | value | `string = "powder"` |  |
+| `KIT.sandbox.materials.smoke` | namespace |  |  |
+| `KIT.sandbox.materials.smoke.alpha` | value | `number = 0.45` |  |
+| `KIT.sandbox.materials.smoke.cap` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.smoke.cols` | value | `array` |  |
+| `KIT.sandbox.materials.smoke.cond` | value | `number = 0.06` |  |
+| `KIT.sandbox.materials.smoke.density` | value | `number = -0.4` |  |
+| `KIT.sandbox.materials.smoke.life` | value | `array` |  |
+| `KIT.sandbox.materials.smoke.state` | value | `string = "gas"` |  |
+| `KIT.sandbox.materials.snow` | namespace |  |  |
+| `KIT.sandbox.materials.snow.acid` | value | `number = 0.15` |  |
+| `KIT.sandbox.materials.snow.cap` | value | `number = 1` |  |
+| `KIT.sandbox.materials.snow.cols` | value | `array` |  |
+| `KIT.sandbox.materials.snow.cond` | value | `number = 0.2` |  |
+| `KIT.sandbox.materials.snow.density` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.snow.melt` | namespace |  |  |
+| `KIT.sandbox.materials.snow.melt.at` | value | `number = 1` |  |
+| `KIT.sandbox.materials.snow.melt.to` | value | `string = "water"` |  |
+| `KIT.sandbox.materials.snow.slide` | value | `number = 0.12` |  |
+| `KIT.sandbox.materials.snow.state` | value | `string = "powder"` |  |
+| `KIT.sandbox.materials.snow.temp` | value | `number = -6` |  |
+| `KIT.sandbox.materials.steam` | namespace |  |  |
+| `KIT.sandbox.materials.steam.alpha` | value | `number = 0.4` |  |
+| `KIT.sandbox.materials.steam.cap` | value | `number = 0.5` |  |
+| `KIT.sandbox.materials.steam.cols` | value | `array` |  |
+| `KIT.sandbox.materials.steam.cond` | value | `number = 0.12` |  |
+| `KIT.sandbox.materials.steam.condense` | namespace |  |  |
+| `KIT.sandbox.materials.steam.condense.below` | value | `number = 70` |  |
+| `KIT.sandbox.materials.steam.condense.chance` | value | `number = 0.02` |  |
+| `KIT.sandbox.materials.steam.condense.to` | value | `string = "water"` |  |
+| `KIT.sandbox.materials.steam.density` | value | `number = -0.6` |  |
+| `KIT.sandbox.materials.steam.life` | value | `array` |  |
+| `KIT.sandbox.materials.steam.state` | value | `string = "gas"` |  |
+| `KIT.sandbox.materials.steam.temp` | value | `number = 108` |  |
+| `KIT.sandbox.materials.stone` | namespace |  |  |
+| `KIT.sandbox.materials.stone.acid` | value | `number = 0.05` |  |
+| `KIT.sandbox.materials.stone.breaks` | value | `string = "gravel"` |  |
+| `KIT.sandbox.materials.stone.cap` | value | `number = 1` |  |
+| `KIT.sandbox.materials.stone.cols` | value | `array` |  |
+| `KIT.sandbox.materials.stone.cond` | value | `number = 0.22` |  |
+| `KIT.sandbox.materials.stone.density` | value | `number = 3` |  |
+| `KIT.sandbox.materials.stone.hard` | value | `number = 1.3` |  |
+| `KIT.sandbox.materials.stone.melt` | namespace |  |  |
+| `KIT.sandbox.materials.stone.melt.at` | value | `number = 1250` |  |
+| `KIT.sandbox.materials.stone.melt.to` | value | `string = "lava"` |  |
+| `KIT.sandbox.materials.stone.state` | value | `string = "solid"` |  |
+| `KIT.sandbox.materials.wall` | namespace |  |  |
+| `KIT.sandbox.materials.wall.cap` | value | `number = 1.4` |  |
+| `KIT.sandbox.materials.wall.cond` | value | `number = 0.2` |  |
+| `KIT.sandbox.materials.wall.density` | value | `number = 99` |  |
+| `KIT.sandbox.materials.wall.state` | value | `string = "wall"` |  |
+| `KIT.sandbox.materials.water` | namespace |  |  |
+| `KIT.sandbox.materials.water.boil` | namespace |  |  |
+| `KIT.sandbox.materials.water.boil.at` | value | `number = 100` |  |
+| `KIT.sandbox.materials.water.boil.to` | value | `string = "steam"` |  |
+| `KIT.sandbox.materials.water.cap` | value | `number = 1.3` |  |
+| `KIT.sandbox.materials.water.cols` | value | `array` |  |
+| `KIT.sandbox.materials.water.cond` | value | `number = 0.45` |  |
+| `KIT.sandbox.materials.water.density` | value | `number = 1` |  |
+| `KIT.sandbox.materials.water.flow` | value | `number = 5` |  |
+| `KIT.sandbox.materials.water.freeze` | namespace |  |  |
+| `KIT.sandbox.materials.water.freeze.below` | value | `number = -1` |  |
+| `KIT.sandbox.materials.water.freeze.to` | value | `string = "ice"` |  |
+| `KIT.sandbox.materials.water.state` | value | `string = "liquid"` |  |
+| `KIT.sandbox.materials.wood` | namespace |  |  |
+| `KIT.sandbox.materials.wood.acid` | value | `number = 0.12` |  |
+| `KIT.sandbox.materials.wood.breaks` | value | `string = "ash"` |  |
+| `KIT.sandbox.materials.wood.cap` | value | `number = 1.2` |  |
+| `KIT.sandbox.materials.wood.cols` | value | `array` |  |
+| `KIT.sandbox.materials.wood.cond` | value | `number = 0.07` |  |
+| `KIT.sandbox.materials.wood.density` | value | `number = 0.7` |  |
+| `KIT.sandbox.materials.wood.hard` | value | `number = 0.7` |  |
+| `KIT.sandbox.materials.wood.ignite` | namespace |  |  |
+| `KIT.sandbox.materials.wood.ignite.at` | value | `number = 280` |  |
+| `KIT.sandbox.materials.wood.ignite.to` | value | `string = "ember"` |  |
+| `KIT.sandbox.materials.wood.state` | value | `string = "solid"` |  |
+| `KIT.sandbox.reactions` | value | `array` |  |
+| `KIT.sandbox.serve` | function | `(port)` | [source](../../src/kit/kq-sandbox.js) |
 
 ## KIT.sceneGraph
 
@@ -1354,7 +1354,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.sculpt` | function | `(S0)` | [guide](../../README.md#first-sculpted-scene), [guide](../../README.md#using-the-library-in-node), [guide](../../README.md#geometry-and-materials), [guide](../../README.md#animation-and-puppets), [guide](../../README.md#particles-and-interaction), [source](../../src/kit/p59-sculptural-fields.js) |
+| `KIT.sculpt` | function | `(S0)` | [guide](../../README.md#first-sculpted-scene), [guide](../../README.md#procedural-worlds-and-editable-scenes), [guide](../build-profiles.md#bake-and-render-in-the-browser), [guide](../engraving.md#scene-and-material-authoring), [guide](../palette-recipes.md#start-with-two-colors-and-named-roles), [source](../../src/kit/p59-sculptural-fields.js) |
 
 ## KIT.sdf
 
@@ -1380,9 +1380,9 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.sdf.JOIN.stairs` | function | `(a, b, r, n)` | [source](../../src/kit/k3-shapes.js) |
 | `KIT.sdf.JOIN.tongue` | function | `(a, b, r, n)` | [source](../../src/kit/k3-shapes.js) |
 | `KIT.sdf.JOIN.union` | function | `(a, b)` | [source](../../src/kit/k3-shapes.js) |
-| `KIT.sdf.solid` | function | `(S, field, material, options = {})` | [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../depth-maps.md#converting-a-signed-field-back-to-geometry), [source](../../src/kit/p29-sdf-conversion.js) |
-| `KIT.sdf.toMesh` | function | `(field, options = {})` | [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../depth-maps.md#converting-a-signed-field-back-to-geometry), [source](../../src/kit/p29-sdf-conversion.js) |
-| `KIT.sdf.toSplats` | function | `(field, options = {})` | [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../depth-maps.md#converting-a-signed-field-back-to-geometry), [source](../../src/kit/p29-sdf-conversion.js) |
+| `KIT.sdf.solid` | function | `(S, field, material, options = {})` | [guide](../depth-maps.md#converting-a-signed-field-back-to-geometry), [source](../../src/kit/p29-sdf-conversion.js) |
+| `KIT.sdf.toMesh` | function | `(field, options = {})` | [guide](../depth-maps.md#converting-a-signed-field-back-to-geometry), [source](../../src/kit/p29-sdf-conversion.js) |
+| `KIT.sdf.toSplats` | function | `(field, options = {})` | [guide](../depth-maps.md#converting-a-signed-field-back-to-geometry), [source](../../src/kit/p29-sdf-conversion.js) |
 
 ## KIT.sdfgrid
 
@@ -1632,7 +1632,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.sprite` | namespace |  |  |
 | `KIT.sprite.MAXH` | value | `number = 6` |  |
 | `KIT.sprite.MAXW` | value | `number = 7` |  |
-| `KIT.sprite.art` | function | `(text, o)` | [guide](../../README.md#rendering-and-command-reference), [source](../../src/kit/kpz-sprite.js) |
+| `KIT.sprite.art` | function | `(text, o)` | [source](../../src/kit/kpz-sprite.js) |
 | `KIT.sprite.atlas` | function | `(source)` | [guide](../impostor-atlases.md), [guide](../sprite-reconstruction.md#bind-a-reusable-asset), [source](../../src/atlas-sprites.js) |
 | `KIT.sprite.celPreview` | namespace |  |  |
 | `KIT.sprite.celPreview.create` | function | `({ atlas, width = 128, height = 128, origin = [width/2,height/2], fps = 12, start = 0, count = 48, mode = 'impostor', yaw = 0, pitch = 0, playback = 'once', viewAt, silhouette } = {})` | [guide](../impostor-atlases.md#native-size-cel-preview), [guide](../silhouette-tracks.md#inspection-and-demo), [source](../../src/kit/kpzz-sprite-preview.js) |
@@ -1699,7 +1699,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.stage` | function | `(W)` | [guide](../../README.md#scene-lifecycle-and-splat-data), [guide](../../README.md#particles-and-interaction), [guide](../../README.md#frame-local-splat-effects), [guide](../../README.md#physics-and-persistent-effects), [guide](../art-direction.md#motion-cadence-by-effect), [source](../../src/kit/k1-stage.js) |
+| `KIT.stage` | function | `(W)` | [guide](../art-direction.md#motion-cadence-by-effect), [guide](../contour-ribbons.md#peel-into-particles), [guide](../destruction.md), [guide](../destruction.md#breakable-groups-from-authored-parts), [guide](../ecology.md), [source](../../src/kit/k1-stage.js) |
 
 ## KIT.stipple
 
@@ -1723,42 +1723,42 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.surface` | namespace |  | [guide](../../README.md#view-dependent-surface-materials) |
-| `KIT.surface.STRIDE` | value | `number = 8` | [guide](../../README.md#view-dependent-surface-materials) |
-| `KIT.surface.basePaint` | function | `(layer)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
-| `KIT.surface.facingColors` | namespace |  | [guide](../../README.md#view-dependent-surface-materials) |
-| `KIT.surface.facingColors.indexedGLSL` | value | `string` | [guide](../../README.md#view-dependent-surface-materials) |
-| `KIT.surface.facingColors.isDirectionalLayer` | function | `(layer)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/facing-colors.js) |
-| `KIT.surface.facingColors.pose` | function | `(binding, world, time, frames)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/facing-colors.js) |
-| `KIT.surface.facingColors.prepare` | function | `(value, palette, { inheritedRamp, resolveColor, validateOnly = false } = {})` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/facing-colors.js) |
-| `KIT.surface.facingColors.prepareDirection` | function | `(layers, resolveColor)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/facing-colors.js) |
-| `KIT.surface.facingColors.shade` | function | `(profile, base, normal, view, output = base)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/facing-colors.js) |
-| `KIT.surface.facingColors.shadeDirection` | function | `(profile, color, view)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/facing-colors.js) |
-| `KIT.surface.facingColors.splatFragmentGLSL` | value | `string` | [guide](../../README.md#view-dependent-surface-materials) |
-| `KIT.surface.facingColors.splatVertexGLSL` | value | `string` | [guide](../../README.md#view-dependent-surface-materials) |
-| `KIT.surface.facingColors.table` | function | `(world, prepareSurface, prepareDirection)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/facing-colors.js) |
-| `KIT.surface.facingColors.width` | value | `number = 512` | [guide](../../README.md#view-dependent-surface-materials) |
-| `KIT.surface.hasBevel` | function | `(settings)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
-| `KIT.surface.lightRamps` | function | `(definition)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
+| `KIT.surface` | namespace |  |  |
+| `KIT.surface.STRIDE` | value | `number = 8` |  |
+| `KIT.surface.basePaint` | function | `(layer)` | [source](../../src/surface-look.js) |
+| `KIT.surface.facingColors` | namespace |  |  |
+| `KIT.surface.facingColors.indexedGLSL` | value | `string` |  |
+| `KIT.surface.facingColors.isDirectionalLayer` | function | `(layer)` | [source](../../src/facing-colors.js) |
+| `KIT.surface.facingColors.pose` | function | `(binding, world, time, frames)` | [source](../../src/facing-colors.js) |
+| `KIT.surface.facingColors.prepare` | function | `(value, palette, { inheritedRamp, resolveColor, validateOnly = false } = {})` | [source](../../src/facing-colors.js) |
+| `KIT.surface.facingColors.prepareDirection` | function | `(layers, resolveColor)` | [source](../../src/facing-colors.js) |
+| `KIT.surface.facingColors.shade` | function | `(profile, base, normal, view, output = base)` | [source](../../src/facing-colors.js) |
+| `KIT.surface.facingColors.shadeDirection` | function | `(profile, color, view)` | [source](../../src/facing-colors.js) |
+| `KIT.surface.facingColors.splatFragmentGLSL` | value | `string` |  |
+| `KIT.surface.facingColors.splatVertexGLSL` | value | `string` |  |
+| `KIT.surface.facingColors.table` | function | `(world, prepareSurface, prepareDirection)` | [source](../../src/facing-colors.js) |
+| `KIT.surface.facingColors.width` | value | `number = 512` |  |
+| `KIT.surface.hasBevel` | function | `(settings)` | [source](../../src/surface-look.js) |
+| `KIT.surface.lightRamps` | function | `(definition)` | [source](../../src/surface-look.js) |
 | `KIT.surface.material` | function | `(base, settings)` | [guide](../headless-authoring.md#project-on-3d-surfaces), [guide](../material-histories.md), [guide](../palette-recipes.md#bind-a-surface-effect-to-named-roles), [guide](../rain-impacts.md), [guide](../retained-weather.md#put-it-on-a-material), [source](../../src/surface-look.js) |
-| `KIT.surface.merge` | function | `(base, changes)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
-| `KIT.surface.needsDistance` | function | `(settings)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
-| `KIT.surface.prepare` | function | `(settings, palette = [], lightDirection = [-0.55, 0.72, 0.43], context = {}, { colorCurves = true, colorLut = true, colorStack = true, paletteConstraints = true, paletteRoles, blueNoise, onPaletteClip, transmission = true, detailKits = true, diffuseRamps = true, paintShadowBands = true, shadeNormals = true, validateOnly = false, skipMasks = false, ditherSpaceOverride, facingRamp, facingColors = true, directionalColors = true } = {})` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
-| `KIT.surface.prepareDirection` | function | `(settings, palette, paletteRoles)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
-| `KIT.surface.prepareFacing` | function | `(settings, palette, paletteRoles, inheritedRamp, validateOnly)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
-| `KIT.surface.prepareLightTrack` | function | `(keys)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
-| `KIT.surface.prepareLightingRamp` | function | `(definition, palette, roles, id, type)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
-| `KIT.surface.preset` | function | `(name, base = {}, overrides)` | [guide](../scene-optics.md#ripple-sources), [guide](../shared-sky-reflections.md#choose-a-reflection-source), [guide](../surface-materials.md#start-with-a-preset), [guide](../../README.md#view-dependent-surface-materials), [source](../../src/kit/kq-surface-presets.js) |
-| `KIT.surface.presets` | value | `array` | [guide](../surface-materials.md#presets), [guide](../../README.md#view-dependent-surface-materials) |
-| `KIT.surface.shade` | function | `(prepared, sample, base, output = [0, 0, 0, 1, 0], trace, visit, onClip, reflected, paint)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
-| `KIT.surface.shadowBandPaint` | namespace |  | [guide](../../README.md#view-dependent-surface-materials) |
-| `KIT.surface.shadowBandPaint.level` | function | `(incidence, visibility, bias = 0)` | [guide](../../README.md#view-dependent-surface-materials), [guide](../shadow-band-paint.md), [source](../../src/shadow-band-paint.js) |
-| `KIT.surface.shadowBandPaint.normals` | namespace |  | [guide](../../README.md#view-dependent-surface-materials) |
-| `KIT.surface.shadowBandPaint.normals.prepare` | function | `(strokes)` | [guide](../../README.md#view-dependent-surface-materials), [guide](../shadow-band-paint.md), [source](../../src/shadow-band-paint.js) |
-| `KIT.surface.shadowBandPaint.normals.stroke` | function | `(spec)` | [guide](../../README.md#view-dependent-surface-materials), [guide](../shadow-band-paint.md), [source](../../src/shadow-band-paint.js) |
-| `KIT.surface.shadowBandPaint.prepare` | function | `(strokes)` | [guide](../shadow-band-paint.md#paint-a-material), [guide](../../README.md#view-dependent-surface-materials), [guide](../shadow-band-paint.md), [source](../../src/shadow-band-paint.js) |
-| `KIT.surface.shadowBandPaint.stroke` | function | `(spec)` | [guide](../../README.md#view-dependent-surface-materials), [guide](../shadow-band-paint.md), [source](../../src/shadow-band-paint.js) |
-| `KIT.surface.withLightRamps` | function | `(settings, ramps)` | [guide](../../README.md#view-dependent-surface-materials), [source](../../src/surface-look.js) |
+| `KIT.surface.merge` | function | `(base, changes)` | [source](../../src/surface-look.js) |
+| `KIT.surface.needsDistance` | function | `(settings)` | [source](../../src/surface-look.js) |
+| `KIT.surface.prepare` | function | `(settings, palette = [], lightDirection = [-0.55, 0.72, 0.43], context = {}, { colorCurves = true, colorLut = true, colorStack = true, paletteConstraints = true, paletteRoles, blueNoise, onPaletteClip, transmission = true, detailKits = true, diffuseRamps = true, paintShadowBands = true, shadeNormals = true, validateOnly = false, skipMasks = false, ditherSpaceOverride, facingRamp, facingColors = true, directionalColors = true } = {})` | [source](../../src/surface-look.js) |
+| `KIT.surface.prepareDirection` | function | `(settings, palette, paletteRoles)` | [source](../../src/surface-look.js) |
+| `KIT.surface.prepareFacing` | function | `(settings, palette, paletteRoles, inheritedRamp, validateOnly)` | [source](../../src/surface-look.js) |
+| `KIT.surface.prepareLightTrack` | function | `(keys)` | [source](../../src/surface-look.js) |
+| `KIT.surface.prepareLightingRamp` | function | `(definition, palette, roles, id, type)` | [source](../../src/surface-look.js) |
+| `KIT.surface.preset` | function | `(name, base = {}, overrides)` | [guide](../scene-optics.md#ripple-sources), [guide](../shared-sky-reflections.md#choose-a-reflection-source), [guide](../surface-materials.md#start-with-a-preset), [source](../../src/kit/kq-surface-presets.js) |
+| `KIT.surface.presets` | value | `array` | [guide](../surface-materials.md#presets) |
+| `KIT.surface.shade` | function | `(prepared, sample, base, output = [0, 0, 0, 1, 0], trace, visit, onClip, reflected, paint)` | [source](../../src/surface-look.js) |
+| `KIT.surface.shadowBandPaint` | namespace |  |  |
+| `KIT.surface.shadowBandPaint.level` | function | `(incidence, visibility, bias = 0)` | [guide](../shadow-band-paint.md), [source](../../src/shadow-band-paint.js) |
+| `KIT.surface.shadowBandPaint.normals` | namespace |  |  |
+| `KIT.surface.shadowBandPaint.normals.prepare` | function | `(strokes)` | [guide](../shadow-band-paint.md), [source](../../src/shadow-band-paint.js) |
+| `KIT.surface.shadowBandPaint.normals.stroke` | function | `(spec)` | [guide](../shadow-band-paint.md), [source](../../src/shadow-band-paint.js) |
+| `KIT.surface.shadowBandPaint.prepare` | function | `(strokes)` | [guide](../shadow-band-paint.md#paint-a-material), [guide](../shadow-band-paint.md), [source](../../src/shadow-band-paint.js) |
+| `KIT.surface.shadowBandPaint.stroke` | function | `(spec)` | [guide](../shadow-band-paint.md), [source](../../src/shadow-band-paint.js) |
+| `KIT.surface.withLightRamps` | function | `(settings, ramps)` | [source](../../src/surface-look.js) |
 
 ## KIT.surfaceBrush
 
@@ -1815,7 +1815,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.sweep` | function | `(S, pts, pf, mat, o)` | [guide](../../README.md#procedural-worlds), [guide](../curve-analysis.md#adaptive-sampling), [guide](../curve-families.md), [guide](../curve-families.md#definitions), [source](../../src/kit/kp-curve.js) |
-| `KIT.sweep.leaf` | function | `(wide, base)` | [guide](../../README.md#procedural-worlds), [guide](../curve-analysis.md#adaptive-sampling), [guide](../curve-families.md), [guide](../curve-families.md#definitions), [source](../../src/kit/kp-curve.js) |
-| `KIT.sweep.mesh` | function | `(path, profile={}, options={})` | [guide](../procedural.md#editable-meshes-from-sweeps-lofts-and-revolves), [guide](../../README.md#procedural-worlds), [guide](../curve-analysis.md#adaptive-sampling), [guide](../curve-families.md), [guide](../curve-families.md#definitions), [source](../../src/kit/p59a-section-meshes.js) |
-| `KIT.sweep.outline` | function | `({ w, h, shape = 'flat', fold = 0, cup = 0, round = .3 }, angle)` | [guide](../../README.md#procedural-worlds), [guide](../curve-analysis.md#adaptive-sampling), [guide](../curve-families.md), [guide](../curve-families.md#definitions), [source](../../src/kit/kp-curve.js) |
+| `KIT.sweep` | function | `(S, pts, pf, mat, o)` | [guide](../curve-analysis.md#adaptive-sampling), [guide](../curve-families.md), [guide](../curve-families.md#definitions), [source](../../src/kit/kp-curve.js) |
+| `KIT.sweep.leaf` | function | `(wide, base)` | [guide](../curve-analysis.md#adaptive-sampling), [guide](../curve-families.md), [guide](../curve-families.md#definitions), [source](../../src/kit/kp-curve.js) |
+| `KIT.sweep.mesh` | function | `(path, profile={}, options={})` | [guide](../procedural.md#editable-meshes-from-sweeps-lofts-and-revolves), [guide](../curve-analysis.md#adaptive-sampling), [guide](../curve-families.md), [guide](../curve-families.md#definitions), [source](../../src/kit/p59a-section-meshes.js) |
+| `KIT.sweep.outline` | function | `({ w, h, shape = 'flat', fold = 0, cup = 0, round = .3 }, angle)` | [guide](../curve-analysis.md#adaptive-sampling), [guide](../curve-families.md), [guide](../curve-families.md#definitions), [source](../../src/kit/kp-curve.js) |

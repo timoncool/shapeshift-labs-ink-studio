@@ -332,20 +332,20 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.procedural.chunks` | namespace |  | [guide](../../README.md#retained-authoring) |
-| `KIT.procedural.chunks.create` | function | `(options = {})` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p26-procedural-chunks.js) |
-| `KIT.procedural.chunks.createSceneStream` | function | `({ budgetBytes, maxSplats, startsPerFrame = 2, concurrency = 2, maxPortals = 1, maxCandidates = 4096, query, load, release, sizeOf, splatsOf, projectedError, layers = {}, guardPixels = 0 } = {})` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p27-scene-stream.js) |
-| `KIT.procedural.chunks.createScheduler` | function | `({ budgetBytes, concurrency = 2, describe, load, release, sizeOf, startsPerFrame } = {})` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p26-streaming-chunks.js) |
-| `KIT.procedural.chunks.grid` | function | `({ size = 16, dimensions = 3, origin = Array(dimensions === 2 ? 2 : 3).fill(0) } = {})` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p26-streaming-chunks.js) |
-| `KIT.procedural.chunks.visibility` | namespace |  | [guide](../../README.md#retained-authoring) |
-| `KIT.procedural.chunks.visibility.aperture` | function | `(camera, opening)` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p27-scene-visibility.js) |
-| `KIT.procedural.chunks.visibility.bounds` | function | `(value)` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p27-scene-visibility.js) |
-| `KIT.procedural.chunks.visibility.camera` | function | `({ eye, right, up, back, tangent, aspect, ortho = false, near = .4, far = 400, observer = eye, pixelHeight } = {})` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p27-scene-visibility.js) |
-| `KIT.procedural.chunks.visibility.distance` | function | `({ min, max }, point)` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p27-scene-visibility.js) |
-| `KIT.procedural.chunks.visibility.frustum` | function | `(camera, window = screen, entrance)` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p27-scene-visibility.js) |
-| `KIT.procedural.chunks.visibility.projected` | function | `(box, camera, window)` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p27-scene-visibility.js) |
-| `KIT.procedural.chunks.visibility.screen` | value | `array` | [guide](../../README.md#retained-authoring) |
-| `KIT.procedural.chunks.visibility.visible` | function | `({ min, max }, planes)` | [guide](../../README.md#retained-authoring), [source](../../src/kit/p27-scene-visibility.js) |
+| `KIT.procedural.chunks` | namespace |  |  |
+| `KIT.procedural.chunks.create` | function | `(options = {})` | [source](../../src/kit/p26-procedural-chunks.js) |
+| `KIT.procedural.chunks.createSceneStream` | function | `({ budgetBytes, maxSplats, startsPerFrame = 2, concurrency = 2, maxPortals = 1, maxCandidates = 4096, query, load, release, sizeOf, splatsOf, projectedError, layers = {}, guardPixels = 0 } = {})` | [source](../../src/kit/p27-scene-stream.js) |
+| `KIT.procedural.chunks.createScheduler` | function | `({ budgetBytes, concurrency = 2, describe, load, release, sizeOf, startsPerFrame } = {})` | [source](../../src/kit/p26-streaming-chunks.js) |
+| `KIT.procedural.chunks.grid` | function | `({ size = 16, dimensions = 3, origin = Array(dimensions === 2 ? 2 : 3).fill(0) } = {})` | [source](../../src/kit/p26-streaming-chunks.js) |
+| `KIT.procedural.chunks.visibility` | namespace |  |  |
+| `KIT.procedural.chunks.visibility.aperture` | function | `(camera, opening)` | [source](../../src/kit/p27-scene-visibility.js) |
+| `KIT.procedural.chunks.visibility.bounds` | function | `(value)` | [source](../../src/kit/p27-scene-visibility.js) |
+| `KIT.procedural.chunks.visibility.camera` | function | `({ eye, right, up, back, tangent, aspect, ortho = false, near = .4, far = 400, observer = eye, pixelHeight } = {})` | [source](../../src/kit/p27-scene-visibility.js) |
+| `KIT.procedural.chunks.visibility.distance` | function | `({ min, max }, point)` | [source](../../src/kit/p27-scene-visibility.js) |
+| `KIT.procedural.chunks.visibility.frustum` | function | `(camera, window = screen, entrance)` | [source](../../src/kit/p27-scene-visibility.js) |
+| `KIT.procedural.chunks.visibility.projected` | function | `(box, camera, window)` | [source](../../src/kit/p27-scene-visibility.js) |
+| `KIT.procedural.chunks.visibility.screen` | value | `array` |  |
+| `KIT.procedural.chunks.visibility.visible` | function | `({ min, max }, planes)` | [source](../../src/kit/p27-scene-visibility.js) |
 
 ## KIT.procedural.clearance
 

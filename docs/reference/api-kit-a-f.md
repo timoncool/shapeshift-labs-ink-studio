@@ -8,159 +8,159 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.acts` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.contact` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.contact.chop` | value | `number = 0.515` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.contact.fight` | value | `number = 0.515` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.contact.harvest` | value | `number = 0.55` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.contact.mine` | value | `number = 0.515` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.contact.shoot` | value | `number = 0.58` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.contact.till` | value | `number = 0.52` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.contact.work` | value | `number = 0.515` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.duration` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.duration.chop` | value | `number = 2.5` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.duration.fight` | value | `number = 1.7` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.duration.harvest` | value | `number = 2.6` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.duration.mine` | value | `number = 2.7` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.duration.shoot` | value | `number = 2.4` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.duration.till` | value | `number = 2.4` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.duration.work` | value | `number = 3.4` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.effort` | value | `number = 0.39` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.ACTION.hitStop` | value | `number = 0.045` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.CLOUDS` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.death` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.death.duration` | value | `number = 2.6` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.death.icon` | value | `string = "heartbroken"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.death.priority` | value | `number = 4` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.dodge` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.dodge.duration` | value | `number = 1.1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.dodge.icon` | value | `string = "surprise"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.dodge.priority` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.hit` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.hit.duration` | value | `number = 1.3` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.hit.icon` | value | `string = "proud"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.hit.priority` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.hurt` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.hurt.duration` | value | `number = 1.15` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.hurt.icon` | value | `string = "dizzy"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.hurt.priority` | value | `number = 3` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.low` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.low.duration` | value | `number = 1.3` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.low.icon` | value | `string = "disappointed"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.low.priority` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.miss` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.miss.duration` | value | `number = 1.2` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.miss.icon` | value | `string = "grumpy"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.miss.priority` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.perfect` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.perfect.duration` | value | `number = 1.4` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.perfect.icon` | value | `string = "delight"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.perfect.priority` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.ready` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.ready.duration` | value | `number = 1.2` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.ready.icon` | value | `string = "determined"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.ready.priority` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.skip` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.skip.duration` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.skip.icon` | value | `string = "confused"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.skip.priority` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.victory` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.victory.delay` | value | `number = 0.28` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.victory.duration` | value | `number = 2.4` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.victory.icon` | value | `string = "delight"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.COMBAT.victory.priority` | value | `number = 4` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR.attack` | value | `number = 0.62` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR.defeat` | value | `number = 0.55` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR.denied` | value | `number = 0.3` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR.dodge` | value | `number = 0.5` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR["heart-hurt"]` | value | `number = 0.68` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR["heart-recover"]` | value | `number = 0.42` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR.hurt` | value | `number = 0.55` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR.press` | value | `number = 0.28` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR.victory` | value | `number = 0.9` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.DUR.windup` | value | `number = 0.6` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.FEEL` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.FEEL.appear` | value | `number = 0.18` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.FEEL.decay` | value | `number = 2` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.FEEL.exit` | value | `number = 0.35` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.FEEL.overshoot` | value | `number = 0.17` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.FEEL.overshootTime` | value | `number = 0.45` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.FEEL.rise` | value | `number = 0.07` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.FEEL.shrink` | value | `number = 0.12` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.KINDS` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.follow` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.follow.chop` | value | `number = 0.82` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.follow.decay` | value | `number = 24` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.follow.delay` | value | `number = 0.012` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.follow.fight` | value | `number = 0.55` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.follow.mine` | value | `number = 0.58` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.follow.work` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.gait` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.gait.lift` | value | `number = 24` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.gait.loadedLift` | value | `number = 0.65` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.gait.loadedStride` | value | `number = 0.78` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.gait.stride` | value | `number = 34` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.gait.swingFraction` | value | `number = 0.44` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.gestures` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.gestures.strength` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.smear` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.smear.headWeight` | value | `number = 1.6` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.smear.maxLength` | value | `number = 48` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.smear.threshold` | value | `number = 850` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tools` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tools.chop` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tools.chop.raiseX` | value | `number = -12` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tools.chop.raiseY` | value | `number = 18` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tools.mine` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tools.mine.raiseX` | value | `number = 22` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tools.mine.raiseY` | value | `number = 42` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tools.work` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tools.work.raiseX` | value | `number = 0` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tools.work.raiseY` | value | `number = 0` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tree` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tree.amplitude` | value | `number = 0.085` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tree.decay` | value | `number = 7.5` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tree.frequency` | value | `number = 19` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.PERFORMANCE.tree.lag` | value | `number = 0.085` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.POSES` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.REACTIONS` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.SEQUENCES` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.SEQUENCES.attack` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.SEQUENCES.defeat` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.SEQUENCES.dodge` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.SEQUENCES.hurt` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.SEQUENCES.victory` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.SEQUENCES.windup` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.acts.accent` | function | `(ev)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.bird` | function | `(f, time)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.breathe` | function | `(t, o)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.butterflies` | function | `(patch, age, n, visit)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.clip` | function | `(kind, o)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.clock` | function | `(kind, phase)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.cloud` | function | `(c, time, rate)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.emotes` | function | `()` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.envelope` | function | `(age, duration)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.fell` | function | `(age, direction)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.frames` | function | `(kind, d)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.gait` | function | `(cycle, leg)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.harvestLift` | function | `(p)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.hit` | function | `(age, kind, direction)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.hitFlash` | function | `(time, hitAt)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.kick` | function | `(age, strength, duration)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.leaf` | function | `(leaf, t, floor)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.newLeaf` | function | `(origin, direction, seed)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.poseAt` | function | `(sequence, progress)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.reaction` | function | `(id)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.reactions` | function | `()` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.smear` | function | `(p, head, duration)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.spin` | function | `(o)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.swingFollow` | function | `(p, kind)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.tracks` | function | `(kind, o)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
-| `KIT.acts.treeFollow` | function | `(age, direction)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kj-acts.js) |
+| `KIT.acts` | namespace |  |  |
+| `KIT.acts.ACTION` | namespace |  |  |
+| `KIT.acts.ACTION.contact` | namespace |  |  |
+| `KIT.acts.ACTION.contact.chop` | value | `number = 0.515` |  |
+| `KIT.acts.ACTION.contact.fight` | value | `number = 0.515` |  |
+| `KIT.acts.ACTION.contact.harvest` | value | `number = 0.55` |  |
+| `KIT.acts.ACTION.contact.mine` | value | `number = 0.515` |  |
+| `KIT.acts.ACTION.contact.shoot` | value | `number = 0.58` |  |
+| `KIT.acts.ACTION.contact.till` | value | `number = 0.52` |  |
+| `KIT.acts.ACTION.contact.work` | value | `number = 0.515` |  |
+| `KIT.acts.ACTION.duration` | namespace |  |  |
+| `KIT.acts.ACTION.duration.chop` | value | `number = 2.5` |  |
+| `KIT.acts.ACTION.duration.fight` | value | `number = 1.7` |  |
+| `KIT.acts.ACTION.duration.harvest` | value | `number = 2.6` |  |
+| `KIT.acts.ACTION.duration.mine` | value | `number = 2.7` |  |
+| `KIT.acts.ACTION.duration.shoot` | value | `number = 2.4` |  |
+| `KIT.acts.ACTION.duration.till` | value | `number = 2.4` |  |
+| `KIT.acts.ACTION.duration.work` | value | `number = 3.4` |  |
+| `KIT.acts.ACTION.effort` | value | `number = 0.39` |  |
+| `KIT.acts.ACTION.hitStop` | value | `number = 0.045` |  |
+| `KIT.acts.CLOUDS` | value | `array` |  |
+| `KIT.acts.COMBAT` | namespace |  |  |
+| `KIT.acts.COMBAT.death` | namespace |  |  |
+| `KIT.acts.COMBAT.death.duration` | value | `number = 2.6` |  |
+| `KIT.acts.COMBAT.death.icon` | value | `string = "heartbroken"` |  |
+| `KIT.acts.COMBAT.death.priority` | value | `number = 4` |  |
+| `KIT.acts.COMBAT.dodge` | namespace |  |  |
+| `KIT.acts.COMBAT.dodge.duration` | value | `number = 1.1` |  |
+| `KIT.acts.COMBAT.dodge.icon` | value | `string = "surprise"` |  |
+| `KIT.acts.COMBAT.dodge.priority` | value | `number = 1` |  |
+| `KIT.acts.COMBAT.hit` | namespace |  |  |
+| `KIT.acts.COMBAT.hit.duration` | value | `number = 1.3` |  |
+| `KIT.acts.COMBAT.hit.icon` | value | `string = "proud"` |  |
+| `KIT.acts.COMBAT.hit.priority` | value | `number = 1` |  |
+| `KIT.acts.COMBAT.hurt` | namespace |  |  |
+| `KIT.acts.COMBAT.hurt.duration` | value | `number = 1.15` |  |
+| `KIT.acts.COMBAT.hurt.icon` | value | `string = "dizzy"` |  |
+| `KIT.acts.COMBAT.hurt.priority` | value | `number = 3` |  |
+| `KIT.acts.COMBAT.low` | namespace |  |  |
+| `KIT.acts.COMBAT.low.duration` | value | `number = 1.3` |  |
+| `KIT.acts.COMBAT.low.icon` | value | `string = "disappointed"` |  |
+| `KIT.acts.COMBAT.low.priority` | value | `number = 1` |  |
+| `KIT.acts.COMBAT.miss` | namespace |  |  |
+| `KIT.acts.COMBAT.miss.duration` | value | `number = 1.2` |  |
+| `KIT.acts.COMBAT.miss.icon` | value | `string = "grumpy"` |  |
+| `KIT.acts.COMBAT.miss.priority` | value | `number = 1` |  |
+| `KIT.acts.COMBAT.perfect` | namespace |  |  |
+| `KIT.acts.COMBAT.perfect.duration` | value | `number = 1.4` |  |
+| `KIT.acts.COMBAT.perfect.icon` | value | `string = "delight"` |  |
+| `KIT.acts.COMBAT.perfect.priority` | value | `number = 1` |  |
+| `KIT.acts.COMBAT.ready` | namespace |  |  |
+| `KIT.acts.COMBAT.ready.duration` | value | `number = 1.2` |  |
+| `KIT.acts.COMBAT.ready.icon` | value | `string = "determined"` |  |
+| `KIT.acts.COMBAT.ready.priority` | value | `number = 1` |  |
+| `KIT.acts.COMBAT.skip` | namespace |  |  |
+| `KIT.acts.COMBAT.skip.duration` | value | `number = 1` |  |
+| `KIT.acts.COMBAT.skip.icon` | value | `string = "confused"` |  |
+| `KIT.acts.COMBAT.skip.priority` | value | `number = 1` |  |
+| `KIT.acts.COMBAT.victory` | namespace |  |  |
+| `KIT.acts.COMBAT.victory.delay` | value | `number = 0.28` |  |
+| `KIT.acts.COMBAT.victory.duration` | value | `number = 2.4` |  |
+| `KIT.acts.COMBAT.victory.icon` | value | `string = "delight"` |  |
+| `KIT.acts.COMBAT.victory.priority` | value | `number = 4` |  |
+| `KIT.acts.DUR` | namespace |  |  |
+| `KIT.acts.DUR.attack` | value | `number = 0.62` |  |
+| `KIT.acts.DUR.defeat` | value | `number = 0.55` |  |
+| `KIT.acts.DUR.denied` | value | `number = 0.3` |  |
+| `KIT.acts.DUR.dodge` | value | `number = 0.5` |  |
+| `KIT.acts.DUR["heart-hurt"]` | value | `number = 0.68` |  |
+| `KIT.acts.DUR["heart-recover"]` | value | `number = 0.42` |  |
+| `KIT.acts.DUR.hurt` | value | `number = 0.55` |  |
+| `KIT.acts.DUR.press` | value | `number = 0.28` |  |
+| `KIT.acts.DUR.victory` | value | `number = 0.9` |  |
+| `KIT.acts.DUR.windup` | value | `number = 0.6` |  |
+| `KIT.acts.FEEL` | namespace |  |  |
+| `KIT.acts.FEEL.appear` | value | `number = 0.18` |  |
+| `KIT.acts.FEEL.decay` | value | `number = 2` |  |
+| `KIT.acts.FEEL.exit` | value | `number = 0.35` |  |
+| `KIT.acts.FEEL.overshoot` | value | `number = 0.17` |  |
+| `KIT.acts.FEEL.overshootTime` | value | `number = 0.45` |  |
+| `KIT.acts.FEEL.rise` | value | `number = 0.07` |  |
+| `KIT.acts.FEEL.shrink` | value | `number = 0.12` |  |
+| `KIT.acts.KINDS` | value | `array` |  |
+| `KIT.acts.PERFORMANCE` | namespace |  |  |
+| `KIT.acts.PERFORMANCE.follow` | namespace |  |  |
+| `KIT.acts.PERFORMANCE.follow.chop` | value | `number = 0.82` |  |
+| `KIT.acts.PERFORMANCE.follow.decay` | value | `number = 24` |  |
+| `KIT.acts.PERFORMANCE.follow.delay` | value | `number = 0.012` |  |
+| `KIT.acts.PERFORMANCE.follow.fight` | value | `number = 0.55` |  |
+| `KIT.acts.PERFORMANCE.follow.mine` | value | `number = 0.58` |  |
+| `KIT.acts.PERFORMANCE.follow.work` | value | `number = 1` |  |
+| `KIT.acts.PERFORMANCE.gait` | namespace |  |  |
+| `KIT.acts.PERFORMANCE.gait.lift` | value | `number = 24` |  |
+| `KIT.acts.PERFORMANCE.gait.loadedLift` | value | `number = 0.65` |  |
+| `KIT.acts.PERFORMANCE.gait.loadedStride` | value | `number = 0.78` |  |
+| `KIT.acts.PERFORMANCE.gait.stride` | value | `number = 34` |  |
+| `KIT.acts.PERFORMANCE.gait.swingFraction` | value | `number = 0.44` |  |
+| `KIT.acts.PERFORMANCE.gestures` | namespace |  |  |
+| `KIT.acts.PERFORMANCE.gestures.strength` | value | `number = 1` |  |
+| `KIT.acts.PERFORMANCE.smear` | namespace |  |  |
+| `KIT.acts.PERFORMANCE.smear.headWeight` | value | `number = 1.6` |  |
+| `KIT.acts.PERFORMANCE.smear.maxLength` | value | `number = 48` |  |
+| `KIT.acts.PERFORMANCE.smear.threshold` | value | `number = 850` |  |
+| `KIT.acts.PERFORMANCE.tools` | namespace |  |  |
+| `KIT.acts.PERFORMANCE.tools.chop` | namespace |  |  |
+| `KIT.acts.PERFORMANCE.tools.chop.raiseX` | value | `number = -12` |  |
+| `KIT.acts.PERFORMANCE.tools.chop.raiseY` | value | `number = 18` |  |
+| `KIT.acts.PERFORMANCE.tools.mine` | namespace |  |  |
+| `KIT.acts.PERFORMANCE.tools.mine.raiseX` | value | `number = 22` |  |
+| `KIT.acts.PERFORMANCE.tools.mine.raiseY` | value | `number = 42` |  |
+| `KIT.acts.PERFORMANCE.tools.work` | namespace |  |  |
+| `KIT.acts.PERFORMANCE.tools.work.raiseX` | value | `number = 0` |  |
+| `KIT.acts.PERFORMANCE.tools.work.raiseY` | value | `number = 0` |  |
+| `KIT.acts.PERFORMANCE.tree` | namespace |  |  |
+| `KIT.acts.PERFORMANCE.tree.amplitude` | value | `number = 0.085` |  |
+| `KIT.acts.PERFORMANCE.tree.decay` | value | `number = 7.5` |  |
+| `KIT.acts.PERFORMANCE.tree.frequency` | value | `number = 19` |  |
+| `KIT.acts.PERFORMANCE.tree.lag` | value | `number = 0.085` |  |
+| `KIT.acts.POSES` | value | `array` |  |
+| `KIT.acts.REACTIONS` | value | `array` |  |
+| `KIT.acts.SEQUENCES` | namespace |  |  |
+| `KIT.acts.SEQUENCES.attack` | value | `array` |  |
+| `KIT.acts.SEQUENCES.defeat` | value | `array` |  |
+| `KIT.acts.SEQUENCES.dodge` | value | `array` |  |
+| `KIT.acts.SEQUENCES.hurt` | value | `array` |  |
+| `KIT.acts.SEQUENCES.victory` | value | `array` |  |
+| `KIT.acts.SEQUENCES.windup` | value | `array` |  |
+| `KIT.acts.accent` | function | `(ev)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.bird` | function | `(f, time)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.breathe` | function | `(t, o)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.butterflies` | function | `(patch, age, n, visit)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.clip` | function | `(kind, o)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.clock` | function | `(kind, phase)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.cloud` | function | `(c, time, rate)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.emotes` | function | `()` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.envelope` | function | `(age, duration)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.fell` | function | `(age, direction)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.frames` | function | `(kind, d)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.gait` | function | `(cycle, leg)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.harvestLift` | function | `(p)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.hit` | function | `(age, kind, direction)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.hitFlash` | function | `(time, hitAt)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.kick` | function | `(age, strength, duration)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.leaf` | function | `(leaf, t, floor)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.newLeaf` | function | `(origin, direction, seed)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.poseAt` | function | `(sequence, progress)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.reaction` | function | `(id)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.reactions` | function | `()` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.smear` | function | `(p, head, duration)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.spin` | function | `(o)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.swingFollow` | function | `(p, kind)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.tracks` | function | `(kind, o)` | [source](../../src/kit/kj-acts.js) |
+| `KIT.acts.treeFollow` | function | `(age, direction)` | [source](../../src/kit/kj-acts.js) |
 
 ## KIT.afterimages
 
@@ -175,403 +175,403 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.anim` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.fade` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.fade.amount` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.fade.duration` | value | `number = 0.5` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.flash` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.flash.amount` | value | `number = 0.65` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.flash.duration` | value | `number = 0.18` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.freeze` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.freeze.amount` | value | `number = 0` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.freeze.duration` | value | `number = 0.045` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.impact` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.impact.amount` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.impact.duration` | value | `number = 0.04` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.letterbox` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.letterbox.amount` | value | `number = 0.12` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.letterbox.duration` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.pan` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.pan.amount` | value | `number = 40` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.pan.duration` | value | `number = 0.4` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.shake` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.shake.amount` | value | `number = 8` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.shake.duration` | value | `number = 0.22` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.slow` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.slow.amount` | value | `number = 0.25` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.slow.duration` | value | `number = 0.35` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.sound` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.sound.amount` | value | `number = 1` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.sound.duration` | value | `number = 0.5` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES["sprite-flash"]` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES["sprite-flash"].amount` | value | `number = 0.85` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES["sprite-flash"].duration` | value | `number = 0.18` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.zoom` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.zoom.amount` | value | `number = 0.12` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.CUES.zoom.duration` | value | `number = 0.25` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.EASES` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.FOLLOW` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.FOLLOW.loose` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.FOLLOW.loose.lagFrames` | value | `number = 5` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.FOLLOW.loose.strength` | value | `number = 0.9` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.FOLLOW.natural` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.FOLLOW.natural.lagFrames` | value | `number = 3` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.FOLLOW.natural.strength` | value | `number = 0.65` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.FOLLOW.subtle` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.FOLLOW.subtle.lagFrames` | value | `number = 2` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.FOLLOW.subtle.strength` | value | `number = 0.35` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.add` | function | `(pose, more, w)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.animTime` | function | `(clip, time)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.animationEvents` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.animationEvents.between` | function | `(clip, from, to, options)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pav-animation-events.js) |
-| `KIT.anim.animationEvents.bind` | function | `(machine, required, { world, puppet, contacts = {}, sockets, onEvent, onSound, presentation } = {})` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pav-animation-events.js) |
-| `KIT.anim.animationEvents.budget` | value | `number = 10000` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.animationEvents.due` | function | `(time, now)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pav-animation-events.js) |
-| `KIT.anim.animationEvents.nameOK` | function | `(value)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pav-animation-events.js) |
-| `KIT.anim.animationEvents.prepare` | function | `(input, duration)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pav-animation-events.js) |
-| `KIT.anim.animationEvents.responses` | function | `(value = {})` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pav-animation-events.js) |
-| `KIT.anim.animationEvents.track` | function | `(clip, { playback = 'clip', speed = 1 } = {})` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pav-animation-events.js) |
-| `KIT.anim.animationGraph` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.animationGraph.create` | function | `(input)` | [guide](../animation-events.md#author-the-graph), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pav-animation-events.js) |
-| `KIT.anim.bezier` | function | `(t, x1, y1, x2, y2)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.blend` | function | `(a, b, w, out)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.blink` | function | `(time, forcedAt, d)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.blinkPulse` | function | `(t, d)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.camera` | function | `(def)` | [guide](../camera-impulses.md#emit-and-bind), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.clip` | function | `(def)` | [guide](../../README.md#animation-and-puppets), [guide](../clip-sequence.md), [guide](../contact-marks.md#connect-an-animation-or-material-contact), [guide](../motion-layers.md#author-a-stack), [guide](../motion-retarget.md#retarget-and-bake), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.contactSurfaces` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.contactSurfaces.assist` | function | `(puppet, request, target, weight, budget, locked)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phd-anchor-surfaces.js) |
-| `KIT.anim.contactSurfaces.direction` | function | `(v)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phd-anchor-surfaces.js) |
-| `KIT.anim.contactSurfaces.normalAt` | function | `(puppet, id, point, local)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phd-anchor-surfaces.js) |
-| `KIT.anim.contactSurfaces.project` | function | `(index, { origin, direction: ray = [0, -1, 0], distance, label } = {})` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phd-anchor-surfaces.js) |
-| `KIT.anim.contactSurfaces.seat` | function | `(puppet, request, goal, normal, strength, basis)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phd-anchor-surfaces.js) |
-| `KIT.anim.contacts` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.contacts.create` | function | `({ duration, puppet, sample, sockets = {}, contacts = [], prop, height = 1 } = {})` | [guide](../authored-contacts.md), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phd-authored-contacts.js) |
-| `KIT.anim.contacts.project` | function | `(index, { origin, direction: ray = [0, -1, 0], distance, label } = {})` | [guide](../authored-contacts.md#seat-on-a-scene-surface), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phd-anchor-surfaces.js) |
-| `KIT.anim.copy` | function | `(pose, c, w)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.cue` | function | `(id, type, time, more)` | [guide](../contact-marks.md#connect-an-animation-or-material-contact), [guide](../lightning.md), [guide](../shared-time-domains.md#freeze-and-slow-cues), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.driver` | function | `(d, pose)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.dynamic` | function | `(m, time)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.ease` | function | `(t, name, bz)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.expr` | function | `(e)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.face` | function | `(def)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.faceControl` | function | `(eye, face, events, part, time)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.faceDefaults` | function | `()` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.force` | function | `(fields, position, time)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.get` | function | `(pose, part, ch, fallback)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.influence` | function | `(item, time, dur)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.joystick` | function | `(def)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.keyframeTrack` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.keyframeTrack.create` | function | `(schema, input = [])` | [guide](../curve-analysis.md#quaternion-rotations), [guide](../procedural.md#keyframe-tracks), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/p87-keyframe-track.js) |
-| `KIT.anim.keyframeTrack.eases` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.keyframeTrack.orientation` | function | `(value)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/p87-keyframe-track.js) |
-| `KIT.anim.keys` | function | `(keys, t, fallback)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.layers` | function | `(pose, layers, time, dur, phase)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.machine` | function | `(def)` | [guide](../../README.md#animation-and-puppets), [guide](../animation-events.md#author-the-graph), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.motionFx` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.motionFx.create` | function | `(builder, { duration, effects = [], capacity = 4096, trailLimit = 512 } = {})` | [guide](../motion-fx.md), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phe-motion-fx.js) |
-| `KIT.anim.motionFx.kinds` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.motionLayers` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.motionLayers.create` | function | `({ duration, sources = {}, layers = [], parts } = {})` | [guide](../motion-layers.md#author-a-stack), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phi-motion-layers.js) |
-| `KIT.anim.motionLayers.mix` | function | `(pose, layer, time, weight, duration)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phi-motion-layers.js) |
-| `KIT.anim.motionReview` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.motionReview.create` | function | `({ clip, puppet, probes, height, fps = 24, loop = clip?.loop, ground = () => 0, loopSource, applyFixes } = {})` | [guide](../motion-review.md), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phb-motion-review.js) |
-| `KIT.anim.multiplies` | function | `(ch)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.param` | function | `(value, t, fallback)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.path` | function | `(points, o)` | [guide](../../README.md#animation-and-puppets), [guide](../geometry-shaped-atmosphere.md#a-river-of-mist-along-a-path), [guide](../route-followers.md), [guide](../route-followers.md#path-and-frame-contract), [guide](../textured-surfaces.md#path-profiles), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.poseAt` | function | `(time, keys)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.poseBlocking` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.poseBlocking.create` | function | `(store, { keys, duration, fps = 30 } = {})` | [guide](../pose-blocking.md), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pha-pose-blocking.js) |
-| `KIT.anim.poseBlocking.heldClip` | function | `(clip)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pha-pose-blocking.js) |
-| `KIT.anim.poseShelf` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.poseShelf.create` | function | `({ poses = [], pairs = [] } = {})` | [guide](../pose-blocking.md), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pha-pose-blocking.js) |
-| `KIT.anim.present` | function | `(clip, time)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.preset` | function | `(name, time)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.put` | function | `(pose, part, ch, v)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.response` | function | `(fields, position, time, receiver)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.retarget` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.create` | function | `({ clip, source, target, profile: definition = 'biped', travel = 'scaled' } = {})` | [guide](../motion-retarget.md#retarget-and-bake), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phh-motion-retarget.js) |
-| `KIT.anim.retarget.profiles` | namespace |  | [guide](../motion-retarget.md#profiles-and-rig-maps), [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.id` | value | `string = "avian"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.body` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.body.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.body.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.head` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.head.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.head.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftFoot` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftFoot.aim` | value | `string = "leftSole"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftFoot.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftFoot.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftShin` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftShin.aim` | value | `string = "leftFoot"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftShin.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftShin.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftSole` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftSole.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftSole.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftThigh` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftThigh.aim` | value | `string = "leftShin"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftThigh.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftThigh.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWing` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWing.aim` | value | `string = "leftWingFore"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWing.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWing.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWingFore` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWingFore.aim` | value | `string = "leftWingTip"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWingFore.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWingFore.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWingTip` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWingTip.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.leftWingTip.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.neck` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.neck.aim` | value | `string = "head"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.neck.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.neck.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightFoot` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightFoot.aim` | value | `string = "rightSole"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightFoot.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightFoot.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightShin` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightShin.aim` | value | `string = "rightFoot"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightShin.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightShin.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightSole` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightSole.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightSole.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightThigh` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightThigh.aim` | value | `string = "rightShin"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightThigh.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightThigh.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWing` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWing.aim` | value | `string = "rightWingFore"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWing.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWing.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWingFore` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWingFore.aim` | value | `string = "rightWingTip"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWingFore.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWingFore.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWingTip` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWingTip.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.rightWingTip.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.tail` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.tail.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.roles.tail.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.root` | value | `string = "body"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.avian.scaleChains` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.id` | value | `string = "biped"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.head` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.head.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.head.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.hips` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.hips.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.hips.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftFoot` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftFoot.aim` | value | `string = "leftSole"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftFoot.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftFoot.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftForearm` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftForearm.aim` | value | `string = "leftWrist"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftForearm.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftForearm.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftPalm` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftPalm.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftPalm.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftShin` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftShin.aim` | value | `string = "leftFoot"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftShin.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftShin.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftSole` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftSole.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftSole.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftThigh` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftThigh.aim` | value | `string = "leftShin"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftThigh.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftThigh.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftUpperArm` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftUpperArm.aim` | value | `string = "leftForearm"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftUpperArm.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftUpperArm.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftWrist` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftWrist.aim` | value | `string = "leftPalm"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftWrist.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.leftWrist.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightFoot` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightFoot.aim` | value | `string = "rightSole"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightFoot.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightFoot.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightForearm` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightForearm.aim` | value | `string = "rightWrist"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightForearm.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightForearm.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightPalm` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightPalm.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightPalm.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightShin` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightShin.aim` | value | `string = "rightFoot"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightShin.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightShin.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightSole` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightSole.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightSole.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightThigh` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightThigh.aim` | value | `string = "rightShin"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightThigh.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightThigh.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightUpperArm` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightUpperArm.aim` | value | `string = "rightForearm"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightUpperArm.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightUpperArm.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightWrist` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightWrist.aim` | value | `string = "rightPalm"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightWrist.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.rightWrist.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.spine` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.spine.aim` | value | `string = "head"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.spine.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.roles.spine.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.root` | value | `string = "hips"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.biped.scaleChains` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.id` | value | `string = "quadruped"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.chest` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.chest.aim` | value | `string = "neck"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.chest.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.chest.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.head` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.head.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.head.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.hips` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.hips.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.hips.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForeLower` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForeLower.aim` | value | `string = "leftForePaw"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForeLower.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForeLower.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForePad` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForePad.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForePad.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForePaw` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForePaw.aim` | value | `string = "leftForePad"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForePaw.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForePaw.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForeUpper` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForeUpper.aim` | value | `string = "leftForeLower"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForeUpper.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftForeUpper.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindLower` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindLower.aim` | value | `string = "leftHindPaw"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindLower.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindLower.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPad` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPad.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPad.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPaw` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPaw.aim` | value | `string = "leftHindPad"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPaw.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPaw.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindUpper` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindUpper.aim` | value | `string = "leftHindLower"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindUpper.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.leftHindUpper.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.neck` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.neck.aim` | value | `string = "head"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.neck.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.neck.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForeLower` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForeLower.aim` | value | `string = "rightForePaw"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForeLower.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForeLower.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForePad` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForePad.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForePad.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForePaw` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForePaw.aim` | value | `string = "rightForePad"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForePaw.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForePaw.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForeUpper` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForeUpper.aim` | value | `string = "rightForeLower"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForeUpper.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightForeUpper.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindLower` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindLower.aim` | value | `string = "rightHindPaw"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindLower.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindLower.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPad` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPad.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPad.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPaw` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPaw.aim` | value | `string = "rightHindPad"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPaw.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPaw.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindUpper` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindUpper.aim` | value | `string = "rightHindLower"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindUpper.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.rightHindUpper.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.tail` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.tail.aim` | value | `string = "tailTip"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.tail.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.tail.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.tailTip` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.tailTip.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.roles.tailTip.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.root` | value | `string = "hips"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.quadruped.scaleChains` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.id` | value | `string = "serpentine"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.body` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.body.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.body.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.head` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.head.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.head.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.neck` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.neck.aim` | value | `string = "head"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.neck.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.neck.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.spine` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.spine.aim` | value | `string = "tail"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.spine.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.spine.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.tail` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.tail.aim` | value | `string = "tailTip"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.tail.marker` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.tail.required` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.tailTip` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.tailTip.marker` | value | `boolean = true` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.roles.tailTip.required` | value | `boolean = false` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.root` | value | `string = "body"` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.retarget.profiles.serpentine.scaleChains` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.route` | function | `(path,options={})` | [guide](../../README.md#animation-and-puppets), [guide](../curve-analysis.md#interpolated-paths-and-closed-seams), [guide](../curve-families.md), [guide](../route-followers.md), [guide](../traversal-links.md#entry-motion-and-exit), [source](../../src/kit/kr-route-followers.js) |
-| `KIT.anim.run` | function | `(e, vars)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.sequence` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.sequence.create` | function | `({ clips, steps, root, alignment = 'source', puppet, feet = [], height = 1, fps = 24, ground = () => 0 } = {})` | [guide](../clip-sequence.md), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phc-clip-sequence.js) |
-| `KIT.anim.sequence.eases` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.sequence.modes` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.shortAngle` | function | `(a, b)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.show` | function | `(anim, s, pal, o)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.solo` | function | `(group, keys, time)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.soloPose` | function | `(group, keys, time, pose)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.spring` | function | `(value, velocity, target, dt, frequency, ratio)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.stateGraph` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.stateGraph.create` | function | `(spec)` | [guide](../headless-authoring.md#materials-artwork-and-animation-signals), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/pas-animation-states.js) |
-| `KIT.anim.steer` | function | `(m, state, at, forward, target, dt)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.support` | function | `(contacts, o, state, dt)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.talk` | function | `(time, spans, o)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.timeline` | namespace |  | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.timeline.create` | function | `({ world, puppet, clip, blocking, sequence, motionLayers, contacts, fx, cloth = [], review, sprite = {} } = {})` | [guide](../animation-timeline.md), [guide](../animation-timeline.md#library), [guide](../motion-layers.md#author-a-stack), [guide](../motion-retarget.md#retarget-and-bake), [guide](../../README.md#animation-and-puppets), [source](../../src/kit/phg-animation-timeline.js) |
-| `KIT.anim.timeline.stages` | value | `array` | [guide](../../README.md#animation-and-puppets) |
-| `KIT.anim.track` | function | `(o, state, dir, dt)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.wallTime` | function | `(clip, sourceTime)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
-| `KIT.anim.wave` | function | `(age, dur, speed, damp)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kh-animate.js) |
+| `KIT.anim` | namespace |  |  |
+| `KIT.anim.CUES` | namespace |  |  |
+| `KIT.anim.CUES.fade` | namespace |  |  |
+| `KIT.anim.CUES.fade.amount` | value | `number = 1` |  |
+| `KIT.anim.CUES.fade.duration` | value | `number = 0.5` |  |
+| `KIT.anim.CUES.flash` | namespace |  |  |
+| `KIT.anim.CUES.flash.amount` | value | `number = 0.65` |  |
+| `KIT.anim.CUES.flash.duration` | value | `number = 0.18` |  |
+| `KIT.anim.CUES.freeze` | namespace |  |  |
+| `KIT.anim.CUES.freeze.amount` | value | `number = 0` |  |
+| `KIT.anim.CUES.freeze.duration` | value | `number = 0.045` |  |
+| `KIT.anim.CUES.impact` | namespace |  |  |
+| `KIT.anim.CUES.impact.amount` | value | `number = 1` |  |
+| `KIT.anim.CUES.impact.duration` | value | `number = 0.04` |  |
+| `KIT.anim.CUES.letterbox` | namespace |  |  |
+| `KIT.anim.CUES.letterbox.amount` | value | `number = 0.12` |  |
+| `KIT.anim.CUES.letterbox.duration` | value | `number = 1` |  |
+| `KIT.anim.CUES.pan` | namespace |  |  |
+| `KIT.anim.CUES.pan.amount` | value | `number = 40` |  |
+| `KIT.anim.CUES.pan.duration` | value | `number = 0.4` |  |
+| `KIT.anim.CUES.shake` | namespace |  |  |
+| `KIT.anim.CUES.shake.amount` | value | `number = 8` |  |
+| `KIT.anim.CUES.shake.duration` | value | `number = 0.22` |  |
+| `KIT.anim.CUES.slow` | namespace |  |  |
+| `KIT.anim.CUES.slow.amount` | value | `number = 0.25` |  |
+| `KIT.anim.CUES.slow.duration` | value | `number = 0.35` |  |
+| `KIT.anim.CUES.sound` | namespace |  |  |
+| `KIT.anim.CUES.sound.amount` | value | `number = 1` |  |
+| `KIT.anim.CUES.sound.duration` | value | `number = 0.5` |  |
+| `KIT.anim.CUES["sprite-flash"]` | namespace |  |  |
+| `KIT.anim.CUES["sprite-flash"].amount` | value | `number = 0.85` |  |
+| `KIT.anim.CUES["sprite-flash"].duration` | value | `number = 0.18` |  |
+| `KIT.anim.CUES.zoom` | namespace |  |  |
+| `KIT.anim.CUES.zoom.amount` | value | `number = 0.12` |  |
+| `KIT.anim.CUES.zoom.duration` | value | `number = 0.25` |  |
+| `KIT.anim.EASES` | value | `array` |  |
+| `KIT.anim.FOLLOW` | namespace |  |  |
+| `KIT.anim.FOLLOW.loose` | namespace |  |  |
+| `KIT.anim.FOLLOW.loose.lagFrames` | value | `number = 5` |  |
+| `KIT.anim.FOLLOW.loose.strength` | value | `number = 0.9` |  |
+| `KIT.anim.FOLLOW.natural` | namespace |  |  |
+| `KIT.anim.FOLLOW.natural.lagFrames` | value | `number = 3` |  |
+| `KIT.anim.FOLLOW.natural.strength` | value | `number = 0.65` |  |
+| `KIT.anim.FOLLOW.subtle` | namespace |  |  |
+| `KIT.anim.FOLLOW.subtle.lagFrames` | value | `number = 2` |  |
+| `KIT.anim.FOLLOW.subtle.strength` | value | `number = 0.35` |  |
+| `KIT.anim.add` | function | `(pose, more, w)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.animTime` | function | `(clip, time)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.animationEvents` | namespace |  |  |
+| `KIT.anim.animationEvents.between` | function | `(clip, from, to, options)` | [source](../../src/kit/pav-animation-events.js) |
+| `KIT.anim.animationEvents.bind` | function | `(machine, required, { world, puppet, contacts = {}, sockets, onEvent, onSound, presentation } = {})` | [source](../../src/kit/pav-animation-events.js) |
+| `KIT.anim.animationEvents.budget` | value | `number = 10000` |  |
+| `KIT.anim.animationEvents.due` | function | `(time, now)` | [source](../../src/kit/pav-animation-events.js) |
+| `KIT.anim.animationEvents.nameOK` | function | `(value)` | [source](../../src/kit/pav-animation-events.js) |
+| `KIT.anim.animationEvents.prepare` | function | `(input, duration)` | [source](../../src/kit/pav-animation-events.js) |
+| `KIT.anim.animationEvents.responses` | function | `(value = {})` | [source](../../src/kit/pav-animation-events.js) |
+| `KIT.anim.animationEvents.track` | function | `(clip, { playback = 'clip', speed = 1 } = {})` | [source](../../src/kit/pav-animation-events.js) |
+| `KIT.anim.animationGraph` | namespace |  |  |
+| `KIT.anim.animationGraph.create` | function | `(input)` | [guide](../animation-events.md#author-the-graph), [source](../../src/kit/pav-animation-events.js) |
+| `KIT.anim.bezier` | function | `(t, x1, y1, x2, y2)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.blend` | function | `(a, b, w, out)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.blink` | function | `(time, forcedAt, d)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.blinkPulse` | function | `(t, d)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.camera` | function | `(def)` | [guide](../camera-impulses.md#emit-and-bind), [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.clip` | function | `(def)` | [guide](../clip-sequence.md), [guide](../contact-marks.md#connect-an-animation-or-material-contact), [guide](../motion-layers.md#author-a-stack), [guide](../motion-retarget.md#retarget-and-bake), [guide](../pose-blocking.md), [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.contactSurfaces` | namespace |  |  |
+| `KIT.anim.contactSurfaces.assist` | function | `(puppet, request, target, weight, budget, locked)` | [source](../../src/kit/phd-anchor-surfaces.js) |
+| `KIT.anim.contactSurfaces.direction` | function | `(v)` | [source](../../src/kit/phd-anchor-surfaces.js) |
+| `KIT.anim.contactSurfaces.normalAt` | function | `(puppet, id, point, local)` | [source](../../src/kit/phd-anchor-surfaces.js) |
+| `KIT.anim.contactSurfaces.project` | function | `(index, { origin, direction: ray = [0, -1, 0], distance, label } = {})` | [source](../../src/kit/phd-anchor-surfaces.js) |
+| `KIT.anim.contactSurfaces.seat` | function | `(puppet, request, goal, normal, strength, basis)` | [source](../../src/kit/phd-anchor-surfaces.js) |
+| `KIT.anim.contacts` | namespace |  |  |
+| `KIT.anim.contacts.create` | function | `({ duration, puppet, sample, sockets = {}, contacts = [], prop, height = 1 } = {})` | [guide](../authored-contacts.md), [source](../../src/kit/phd-authored-contacts.js) |
+| `KIT.anim.contacts.project` | function | `(index, { origin, direction: ray = [0, -1, 0], distance, label } = {})` | [guide](../authored-contacts.md#seat-on-a-scene-surface), [source](../../src/kit/phd-anchor-surfaces.js) |
+| `KIT.anim.copy` | function | `(pose, c, w)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.cue` | function | `(id, type, time, more)` | [guide](../contact-marks.md#connect-an-animation-or-material-contact), [guide](../lightning.md), [guide](../shared-time-domains.md#freeze-and-slow-cues), [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.driver` | function | `(d, pose)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.dynamic` | function | `(m, time)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.ease` | function | `(t, name, bz)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.expr` | function | `(e)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.face` | function | `(def)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.faceControl` | function | `(eye, face, events, part, time)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.faceDefaults` | function | `()` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.force` | function | `(fields, position, time)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.get` | function | `(pose, part, ch, fallback)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.influence` | function | `(item, time, dur)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.joystick` | function | `(def)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.keyframeTrack` | namespace |  |  |
+| `KIT.anim.keyframeTrack.create` | function | `(schema, input = [])` | [guide](../curve-analysis.md#quaternion-rotations), [guide](../procedural.md#keyframe-tracks), [source](../../src/kit/p87-keyframe-track.js) |
+| `KIT.anim.keyframeTrack.eases` | value | `array` |  |
+| `KIT.anim.keyframeTrack.orientation` | function | `(value)` | [source](../../src/kit/p87-keyframe-track.js) |
+| `KIT.anim.keys` | function | `(keys, t, fallback)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.layers` | function | `(pose, layers, time, dur, phase)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.machine` | function | `(def)` | [guide](../animation-events.md#author-the-graph), [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.motionFx` | namespace |  |  |
+| `KIT.anim.motionFx.create` | function | `(builder, { duration, effects = [], capacity = 4096, trailLimit = 512 } = {})` | [guide](../motion-fx.md), [source](../../src/kit/phe-motion-fx.js) |
+| `KIT.anim.motionFx.kinds` | value | `array` |  |
+| `KIT.anim.motionLayers` | namespace |  |  |
+| `KIT.anim.motionLayers.create` | function | `({ duration, sources = {}, layers = [], parts } = {})` | [guide](../motion-layers.md#author-a-stack), [source](../../src/kit/phi-motion-layers.js) |
+| `KIT.anim.motionLayers.mix` | function | `(pose, layer, time, weight, duration)` | [source](../../src/kit/phi-motion-layers.js) |
+| `KIT.anim.motionReview` | namespace |  |  |
+| `KIT.anim.motionReview.create` | function | `({ clip, puppet, probes, height, fps = 24, loop = clip?.loop, ground = () => 0, loopSource, applyFixes } = {})` | [guide](../motion-review.md), [source](../../src/kit/phb-motion-review.js) |
+| `KIT.anim.multiplies` | function | `(ch)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.param` | function | `(value, t, fallback)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.path` | function | `(points, o)` | [guide](../geometry-shaped-atmosphere.md#a-river-of-mist-along-a-path), [guide](../route-followers.md), [guide](../route-followers.md#path-and-frame-contract), [guide](../textured-surfaces.md#path-profiles), [guide](../volume-cutouts.md), [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.poseAt` | function | `(time, keys)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.poseBlocking` | namespace |  |  |
+| `KIT.anim.poseBlocking.create` | function | `(store, { keys, duration, fps = 30 } = {})` | [guide](../pose-blocking.md), [source](../../src/kit/pha-pose-blocking.js) |
+| `KIT.anim.poseBlocking.heldClip` | function | `(clip)` | [source](../../src/kit/pha-pose-blocking.js) |
+| `KIT.anim.poseShelf` | namespace |  |  |
+| `KIT.anim.poseShelf.create` | function | `({ poses = [], pairs = [] } = {})` | [guide](../pose-blocking.md), [source](../../src/kit/pha-pose-blocking.js) |
+| `KIT.anim.present` | function | `(clip, time)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.preset` | function | `(name, time)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.put` | function | `(pose, part, ch, v)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.response` | function | `(fields, position, time, receiver)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.retarget` | namespace |  |  |
+| `KIT.anim.retarget.create` | function | `({ clip, source, target, profile: definition = 'biped', travel = 'scaled' } = {})` | [guide](../motion-retarget.md#retarget-and-bake), [source](../../src/kit/phh-motion-retarget.js) |
+| `KIT.anim.retarget.profiles` | namespace |  | [guide](../motion-retarget.md#profiles-and-rig-maps) |
+| `KIT.anim.retarget.profiles.avian` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.id` | value | `string = "avian"` |  |
+| `KIT.anim.retarget.profiles.avian.roles` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.body` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.body.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.body.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.avian.roles.head` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.head.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.head.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftFoot` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftFoot.aim` | value | `string = "leftSole"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftFoot.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftFoot.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftShin` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftShin.aim` | value | `string = "leftFoot"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftShin.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftShin.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftSole` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftSole.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftSole.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftThigh` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftThigh.aim` | value | `string = "leftShin"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftThigh.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftThigh.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWing` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWing.aim` | value | `string = "leftWingFore"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWing.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWing.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWingFore` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWingFore.aim` | value | `string = "leftWingTip"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWingFore.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWingFore.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWingTip` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWingTip.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.avian.roles.leftWingTip.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.neck` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.neck.aim` | value | `string = "head"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.neck.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.neck.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightFoot` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightFoot.aim` | value | `string = "rightSole"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightFoot.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightFoot.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightShin` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightShin.aim` | value | `string = "rightFoot"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightShin.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightShin.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightSole` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightSole.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightSole.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightThigh` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightThigh.aim` | value | `string = "rightShin"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightThigh.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightThigh.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWing` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWing.aim` | value | `string = "rightWingFore"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWing.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWing.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWingFore` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWingFore.aim` | value | `string = "rightWingTip"` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWingFore.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWingFore.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWingTip` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWingTip.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.avian.roles.rightWingTip.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.tail` | namespace |  |  |
+| `KIT.anim.retarget.profiles.avian.roles.tail.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.roles.tail.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.avian.root` | value | `string = "body"` |  |
+| `KIT.anim.retarget.profiles.avian.scaleChains` | value | `array` |  |
+| `KIT.anim.retarget.profiles.biped` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.id` | value | `string = "biped"` |  |
+| `KIT.anim.retarget.profiles.biped.roles` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.head` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.head.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.head.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.hips` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.hips.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.hips.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftFoot` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftFoot.aim` | value | `string = "leftSole"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftFoot.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftFoot.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftForearm` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftForearm.aim` | value | `string = "leftWrist"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftForearm.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftForearm.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftPalm` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftPalm.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftPalm.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftShin` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftShin.aim` | value | `string = "leftFoot"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftShin.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftShin.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftSole` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftSole.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftSole.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftThigh` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftThigh.aim` | value | `string = "leftShin"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftThigh.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftThigh.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftUpperArm` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftUpperArm.aim` | value | `string = "leftForearm"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftUpperArm.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftUpperArm.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftWrist` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftWrist.aim` | value | `string = "leftPalm"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftWrist.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.leftWrist.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightFoot` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightFoot.aim` | value | `string = "rightSole"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightFoot.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightFoot.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightForearm` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightForearm.aim` | value | `string = "rightWrist"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightForearm.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightForearm.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightPalm` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightPalm.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightPalm.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightShin` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightShin.aim` | value | `string = "rightFoot"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightShin.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightShin.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightSole` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightSole.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightSole.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightThigh` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightThigh.aim` | value | `string = "rightShin"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightThigh.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightThigh.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightUpperArm` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightUpperArm.aim` | value | `string = "rightForearm"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightUpperArm.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightUpperArm.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightWrist` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightWrist.aim` | value | `string = "rightPalm"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightWrist.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.rightWrist.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.spine` | namespace |  |  |
+| `KIT.anim.retarget.profiles.biped.roles.spine.aim` | value | `string = "head"` |  |
+| `KIT.anim.retarget.profiles.biped.roles.spine.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.roles.spine.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.biped.root` | value | `string = "hips"` |  |
+| `KIT.anim.retarget.profiles.biped.scaleChains` | value | `array` |  |
+| `KIT.anim.retarget.profiles.quadruped` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.id` | value | `string = "quadruped"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.chest` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.chest.aim` | value | `string = "neck"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.chest.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.chest.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.head` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.head.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.head.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.hips` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.hips.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.hips.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForeLower` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForeLower.aim` | value | `string = "leftForePaw"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForeLower.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForeLower.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForePad` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForePad.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForePad.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForePaw` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForePaw.aim` | value | `string = "leftForePad"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForePaw.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForePaw.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForeUpper` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForeUpper.aim` | value | `string = "leftForeLower"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForeUpper.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftForeUpper.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindLower` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindLower.aim` | value | `string = "leftHindPaw"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindLower.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindLower.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPad` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPad.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPad.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPaw` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPaw.aim` | value | `string = "leftHindPad"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPaw.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindPaw.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindUpper` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindUpper.aim` | value | `string = "leftHindLower"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindUpper.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.leftHindUpper.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.neck` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.neck.aim` | value | `string = "head"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.neck.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.neck.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForeLower` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForeLower.aim` | value | `string = "rightForePaw"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForeLower.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForeLower.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForePad` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForePad.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForePad.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForePaw` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForePaw.aim` | value | `string = "rightForePad"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForePaw.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForePaw.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForeUpper` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForeUpper.aim` | value | `string = "rightForeLower"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForeUpper.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightForeUpper.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindLower` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindLower.aim` | value | `string = "rightHindPaw"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindLower.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindLower.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPad` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPad.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPad.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPaw` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPaw.aim` | value | `string = "rightHindPad"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPaw.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindPaw.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindUpper` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindUpper.aim` | value | `string = "rightHindLower"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindUpper.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.rightHindUpper.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.tail` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.tail.aim` | value | `string = "tailTip"` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.tail.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.tail.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.tailTip` | namespace |  |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.tailTip.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.quadruped.roles.tailTip.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.quadruped.root` | value | `string = "hips"` |  |
+| `KIT.anim.retarget.profiles.quadruped.scaleChains` | value | `array` |  |
+| `KIT.anim.retarget.profiles.serpentine` | namespace |  |  |
+| `KIT.anim.retarget.profiles.serpentine.id` | value | `string = "serpentine"` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles` | namespace |  |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.body` | namespace |  |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.body.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.body.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.head` | namespace |  |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.head.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.head.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.neck` | namespace |  |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.neck.aim` | value | `string = "head"` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.neck.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.neck.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.spine` | namespace |  |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.spine.aim` | value | `string = "tail"` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.spine.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.spine.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.tail` | namespace |  |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.tail.aim` | value | `string = "tailTip"` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.tail.marker` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.tail.required` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.tailTip` | namespace |  |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.tailTip.marker` | value | `boolean = true` |  |
+| `KIT.anim.retarget.profiles.serpentine.roles.tailTip.required` | value | `boolean = false` |  |
+| `KIT.anim.retarget.profiles.serpentine.root` | value | `string = "body"` |  |
+| `KIT.anim.retarget.profiles.serpentine.scaleChains` | value | `array` |  |
+| `KIT.anim.route` | function | `(path,options={})` | [guide](../curve-analysis.md#interpolated-paths-and-closed-seams), [guide](../curve-families.md), [guide](../route-followers.md), [guide](../traversal-links.md#entry-motion-and-exit), [source](../../src/kit/kr-route-followers.js) |
+| `KIT.anim.run` | function | `(e, vars)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.sequence` | namespace |  |  |
+| `KIT.anim.sequence.create` | function | `({ clips, steps, root, alignment = 'source', puppet, feet = [], height = 1, fps = 24, ground = () => 0 } = {})` | [guide](../clip-sequence.md), [source](../../src/kit/phc-clip-sequence.js) |
+| `KIT.anim.sequence.eases` | value | `array` |  |
+| `KIT.anim.sequence.modes` | value | `array` |  |
+| `KIT.anim.shortAngle` | function | `(a, b)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.show` | function | `(anim, s, pal, o)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.solo` | function | `(group, keys, time)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.soloPose` | function | `(group, keys, time, pose)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.spring` | function | `(value, velocity, target, dt, frequency, ratio)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.stateGraph` | namespace |  |  |
+| `KIT.anim.stateGraph.create` | function | `(spec)` | [guide](../headless-authoring.md#materials-artwork-and-animation-signals), [source](../../src/kit/pas-animation-states.js) |
+| `KIT.anim.steer` | function | `(m, state, at, forward, target, dt)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.support` | function | `(contacts, o, state, dt)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.talk` | function | `(time, spans, o)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.timeline` | namespace |  |  |
+| `KIT.anim.timeline.create` | function | `({ world, puppet, clip, blocking, sequence, motionLayers, contacts, fx, cloth = [], review, sprite = {} } = {})` | [guide](../animation-timeline.md), [guide](../animation-timeline.md#library), [guide](../motion-layers.md#author-a-stack), [guide](../motion-retarget.md#retarget-and-bake), [source](../../src/kit/phg-animation-timeline.js) |
+| `KIT.anim.timeline.stages` | value | `array` |  |
+| `KIT.anim.track` | function | `(o, state, dir, dt)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.wallTime` | function | `(clip, sourceTime)` | [source](../../src/kit/kh-animate.js) |
+| `KIT.anim.wave` | function | `(age, dur, speed, damp)` | [source](../../src/kit/kh-animate.js) |
 
 ## KIT.annotations
 
@@ -657,28 +657,28 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.atmosphere` | namespace |  | [guide](../../README.md#reflections-ripples-and-atmosphere) |
-| `KIT.atmosphere.box` | function | `(options)` | [guide](../light-emitters.md#light-catching-fog), [guide](../scene-optics.md#atmosphere), [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
-| `KIT.atmosphere.cutouts` | function | `(source)` | [guide](../volume-cutouts.md), [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/volume-cutouts.js) |
-| `KIT.atmosphere.depthBands` | namespace |  | [guide](../../README.md#reflections-ripples-and-atmosphere) |
-| `KIT.atmosphere.depthBands.frame` | function | `(bands,camera,{time=0,seed=0}={})` | [guide](../scene-optics.md#atmosphere-depth-bands), [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/kit/kn-scene-optics.js) |
-| `KIT.atmosphere.depthBands.settings` | function | `(authored,override,palette)` | [guide](../scene-optics.md#atmosphere-depth-bands), [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/atmosphere-depth-bands.js) |
-| `KIT.atmosphere.emitters` | namespace |  | [guide](../atmosphere-emitters.md), [guide](../../README.md#reflections-ripples-and-atmosphere) |
-| `KIT.atmosphere.emitters.compile` | function | `(source)` | [guide](../atmosphere-emitters.md#authoring-an-emitter), [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/kit/pam-atmosphere-emitters.js) |
-| `KIT.atmosphere.emitters.entityPose` | function | `(query, target)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/kit/pam-atmosphere-emitters.js) |
-| `KIT.atmosphere.emitters.history` | function | `(targets, lifetime)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/kit/pam-atmosphere-emitters.js) |
-| `KIT.atmosphere.emitters.presets` | value | `array` | [guide](../../README.md#reflections-ripples-and-atmosphere) |
-| `KIT.atmosphere.emitters.settings` | function | `(authored, override)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/kit/pam-atmosphere-emitters.js) |
+| `KIT.atmosphere` | namespace |  |  |
+| `KIT.atmosphere.box` | function | `(options)` | [guide](../light-emitters.md#light-catching-fog), [guide](../scene-optics.md#atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
+| `KIT.atmosphere.cutouts` | function | `(source)` | [guide](../volume-cutouts.md), [source](../../src/volume-cutouts.js) |
+| `KIT.atmosphere.depthBands` | namespace |  |  |
+| `KIT.atmosphere.depthBands.frame` | function | `(bands,camera,{time=0,seed=0}={})` | [guide](../scene-optics.md#atmosphere-depth-bands), [source](../../src/kit/kn-scene-optics.js) |
+| `KIT.atmosphere.depthBands.settings` | function | `(authored,override,palette)` | [guide](../scene-optics.md#atmosphere-depth-bands), [source](../../src/atmosphere-depth-bands.js) |
+| `KIT.atmosphere.emitters` | namespace |  | [guide](../atmosphere-emitters.md) |
+| `KIT.atmosphere.emitters.compile` | function | `(source)` | [guide](../atmosphere-emitters.md#authoring-an-emitter), [source](../../src/kit/pam-atmosphere-emitters.js) |
+| `KIT.atmosphere.emitters.entityPose` | function | `(query, target)` | [source](../../src/kit/pam-atmosphere-emitters.js) |
+| `KIT.atmosphere.emitters.history` | function | `(targets, lifetime)` | [source](../../src/kit/pam-atmosphere-emitters.js) |
+| `KIT.atmosphere.emitters.presets` | value | `array` |  |
+| `KIT.atmosphere.emitters.settings` | function | `(authored, override)` | [source](../../src/kit/pam-atmosphere-emitters.js) |
 | `KIT.atmosphere.field` | function | `(options = {})` | [guide](../iterated-function-systems.md#author-a-system), [guide](../orbit-attractors.md), [guide](../projected-effects.md#banded-pigment), [guide](../scene-optics.md#bounded-density-and-lit-volumes), [guide](../shared-field-outputs.md), [source](../../src/scene-optics.js) |
-| `KIT.atmosphere.fog` | function | `(options = {})` | [guide](../scene-optics.md#atmosphere), [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
-| `KIT.atmosphere.history` | function | `({ weight = .55, depthTolerance = .08, maxGap = .14 } = {})` | [guide](../scene-optics.md#bounded-density-and-lit-volumes), [guide](../scene-optics.md#trial-stochastic-fog-scattering), [guide](../../README.md#reflections-ripples-and-atmosphere), [source](../../src/volume-light.js) |
-| `KIT.atmosphere.lighting` | function | `(settings, palette, options)` | [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
+| `KIT.atmosphere.fog` | function | `(options = {})` | [guide](../scene-optics.md#atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
+| `KIT.atmosphere.history` | function | `({ weight = .55, depthTolerance = .08, maxGap = .14 } = {})` | [guide](../scene-optics.md#bounded-density-and-lit-volumes), [guide](../scene-optics.md#trial-stochastic-fog-scattering), [source](../../src/volume-light.js) |
+| `KIT.atmosphere.lighting` | function | `(settings, palette, options)` | [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
 | `KIT.atmosphere.occluder` | function | `(field, { bias = .025, step = .035, steps = 24, safety = .75 } = {})` | [guide](../fog-lighting.md), [guide](../light-emitters.md#rendering-shadows-and-caches), [guide](../scene-optics.md#bounded-density-and-lit-volumes), [guide](../wind-field.md), [guide](../world-precipitation.md), [source](../../src/volume-light.js) |
-| `KIT.atmosphere.prepare` | function | `(list, palette = [], colorFor, densityGain, time = 0)` | [guide](../scene-optics.md#atmosphere), [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
-| `KIT.atmosphere.shaft` | function | `(options)` | [guide](../scene-optics.md#atmosphere), [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
-| `KIT.atmosphere.shaped` | function | `(options)` | [guide](../geometry-shaped-atmosphere.md#a-river-of-mist-along-a-path), [guide](../geometry-shaped-atmosphere.md#a-sculpted-smoke-plume), [guide](../geometry-shaped-atmosphere.md#fog-trapped-in-a-ravine), [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
-| `KIT.atmosphere.sphere` | function | `(options)` | [guide](../scene-optics.md#atmosphere), [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
-| `KIT.atmosphere.trace` | function | `(volumes, origin, direction, stop, result = [0, 0, 0, 1], options)` | [guide](../scene-optics.md#atmosphere), [guide](../../README.md#reflections-ripples-and-atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
+| `KIT.atmosphere.prepare` | function | `(list, palette = [], colorFor, densityGain, time = 0)` | [guide](../scene-optics.md#atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
+| `KIT.atmosphere.shaft` | function | `(options)` | [guide](../scene-optics.md#atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
+| `KIT.atmosphere.shaped` | function | `(options)` | [guide](../geometry-shaped-atmosphere.md#a-river-of-mist-along-a-path), [guide](../geometry-shaped-atmosphere.md#a-sculpted-smoke-plume), [guide](../geometry-shaped-atmosphere.md#fog-trapped-in-a-ravine), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
+| `KIT.atmosphere.sphere` | function | `(options)` | [guide](../scene-optics.md#atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
+| `KIT.atmosphere.trace` | function | `(volumes, origin, direction, stop, result = [0, 0, 0, 1], options)` | [guide](../scene-optics.md#atmosphere), [guide](../scene-optics.md), [source](../../src/scene-optics.js) |
 
 ## KIT.authoring
 
@@ -779,7 +779,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.authoring.constructionPlane.snapOrigin` | function | `(scene, request, options, env)` | [source](../../src/kit/p23-construction-plane.js) |
 | `KIT.authoring.constructionPlane.snapTo` | function | `(scene, snap, {detachEdge = false} = {})` | [source](../../src/kit/p23-construction-plane.js) |
 | `KIT.authoring.constructionPlane.tilt` | function | `(scene, options)` | [guide](../mesh-topology.md#tilt-a-plane-from-an-existing-edge), [source](../../src/kit/p23-construction-plane.js) |
-| `KIT.authoring.context` | function | `(doc, options)` | [guide](../../README.md#retained-authoring), [guide](../procedural.md#optional-retained-authoring), [source](../../src/kit/p24-authoring-context.js) |
+| `KIT.authoring.context` | function | `(doc, options)` | [guide](../procedural.md#optional-retained-authoring), [source](../../src/kit/p24-authoring-context.js) |
 | `KIT.authoring.customProperties` | namespace |  |  |
 | `KIT.authoring.customProperties.combine` | function | `(links)` | [source](../../src/kit/p23-custom-properties.js) |
 | `KIT.authoring.customProperties.patchMap` | function | `(before, changes)` | [source](../../src/kit/p23-custom-properties.js) |
@@ -809,7 +809,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.authoring.directionalUV.compass` | value | `array` |  |
 | `KIT.authoring.directionalUV.fromAtlas` | function | `(atlas, request)` | [source](../../src/kit/p23-directional-uv.js) |
 | `KIT.authoring.directionalUV.prepare` | function | `(rule, document, materials, tilesets, tileWraps, makeMesh)` | [source](../../src/kit/p23-directional-uv.js) |
-| `KIT.authoring.document` | function | `(initial, options)` | [guide](../../README.md#retained-authoring), [guide](../procedural.md#optional-retained-authoring), [guide](../procedural.md#named-scene-library), [source](../../src/kit/p23-authoring-document.js) |
+| `KIT.authoring.document` | function | `(initial, options)` | [guide](../../README.md#procedural-worlds-and-editable-scenes), [guide](../procedural.md#optional-retained-authoring), [guide](../procedural.md#named-scene-library), [source](../../src/kit/p23-authoring-document.js) |
 | `KIT.authoring.environmentProfiles` | namespace |  |  |
 | `KIT.authoring.environmentProfiles.create` | function | `({ key, profiles, defaultId, defaults = {}, validate = () => {} })` | [guide](../procedural.md#retained-environment-profiles), [source](../../src/kit/p93-environment-profiles.js) |
 | `KIT.authoring.environments` | namespace |  |  |
@@ -827,7 +827,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.authoring.gltfAssets` | namespace |  | [guide](../gaussian-gltf.md#api) |
 | `KIT.authoring.gltfAssets.create` | function | `(source)` | [guide](../asset-interchange.md#gltf-and-glb), [source](../../src/kit/p91-gltf-interchange.js) |
 | `KIT.authoring.gltfAssets.is` | function | `(value)` | [source](../../src/kit/p91-gltf-interchange.js) |
-| `KIT.authoring.groups` | namespace |  | [guide](../../README.md#retained-authoring) |
+| `KIT.authoring.groups` | namespace |  |  |
 | `KIT.authoring.groups.apply` | function | `(doc, plan, change, {write=uprightPatch,label='Transform group'} = {})` | [source](../../src/kit/p77-retained-groups.js) |
 | `KIT.authoring.groups.bookmarks` | function | `(source)` | [source](../../src/kit/p77-retained-groups.js) |
 | `KIT.authoring.groups.capture` | function | `(source, ids, { frame: resolve, pivot } = {})` | [source](../../src/kit/p77-retained-groups.js) |
@@ -1107,18 +1107,18 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.breaker` | function | `(st, o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/k9-matter.js) |
+| `KIT.breaker` | function | `(st, o)` | [source](../../src/kit/k9-matter.js) |
 
 ## KIT.build
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.build` | namespace |  | [guide](../../README.md#procedural-worlds) |
-| `KIT.build.arch` | function | `(S, c, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ka-build.js) |
-| `KIT.build.fence` | function | `(S, a, b, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ka-build.js) |
-| `KIT.build.pillar` | function | `(S, base, height, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ka-build.js) |
-| `KIT.build.pipe` | function | `(S, pts, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ka-build.js) |
-| `KIT.build.stairs` | function | `(S, foot, dir, rise, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ka-build.js) |
+| `KIT.build` | namespace |  |  |
+| `KIT.build.arch` | function | `(S, c, o)` | [source](../../src/kit/ka-build.js) |
+| `KIT.build.fence` | function | `(S, a, b, o)` | [source](../../src/kit/ka-build.js) |
+| `KIT.build.pillar` | function | `(S, base, height, o)` | [source](../../src/kit/ka-build.js) |
+| `KIT.build.pipe` | function | `(S, pts, o)` | [source](../../src/kit/ka-build.js) |
+| `KIT.build.stairs` | function | `(S, foot, dir, rise, o)` | [source](../../src/kit/ka-build.js) |
 
 ## KIT.cameraAtlas
 
@@ -1257,7 +1257,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.character` | function | `(B, spec, LANE0)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kk-character.js) |
+| `KIT.character` | function | `(B, spec, LANE0)` | [source](../../src/kit/kk-character.js) |
 
 ## KIT.clamp
 
@@ -1275,11 +1275,11 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.cloth` | function | `(B, o)` | [guide](../../README.md#physics-and-persistent-effects), [guide](../art-direction.md#motion-cadence-by-effect), [guide](../cloth-review.md), [guide](../cloth-review.md#author-regions), [guide](../flow-maps.md#bind-one-asset-to-four-solvers), [source](../../src/kit/ks-xpbd.js) |
-| `KIT.cloth.review` | namespace |  | [guide](../../README.md#physics-and-persistent-effects), [guide](../art-direction.md#motion-cadence-by-effect), [guide](../cloth-review.md), [guide](../cloth-review.md#author-regions), [guide](../flow-maps.md#bind-one-asset-to-four-solvers) |
-| `KIT.cloth.review.clip` | function | `(payload)` | [guide](../cloth-review.md#bake-and-replay), [guide](../../README.md#physics-and-persistent-effects), [guide](../art-direction.md#motion-cadence-by-effect), [guide](../cloth-review.md), [guide](../cloth-review.md#author-regions), [source](../../src/kit/phf-cloth-review.js) |
-| `KIT.cloth.review.create` | function | `(panel, { regions, fps = 60, maxSeconds = 8, minimum = 0.6, quietFor = 0.45, speed = 0.04 } = {})` | [guide](../cloth-review.md#author-regions), [guide](../../README.md#physics-and-persistent-effects), [guide](../art-direction.md#motion-cadence-by-effect), [guide](../cloth-review.md), [guide](../flow-maps.md#bind-one-asset-to-four-solvers), [source](../../src/kit/phf-cloth-review.js) |
-| `KIT.cloth.review.roles` | value | `array` | [guide](../../README.md#physics-and-persistent-effects), [guide](../art-direction.md#motion-cadence-by-effect), [guide](../cloth-review.md), [guide](../cloth-review.md#author-regions), [guide](../flow-maps.md#bind-one-asset-to-four-solvers) |
+| `KIT.cloth` | function | `(B, o)` | [guide](../art-direction.md#motion-cadence-by-effect), [guide](../cloth-review.md), [guide](../cloth-review.md#author-regions), [guide](../flow-maps.md#bind-one-asset-to-four-solvers), [source](../../src/kit/ks-xpbd.js) |
+| `KIT.cloth.review` | namespace |  | [guide](../art-direction.md#motion-cadence-by-effect), [guide](../cloth-review.md), [guide](../cloth-review.md#author-regions), [guide](../flow-maps.md#bind-one-asset-to-four-solvers) |
+| `KIT.cloth.review.clip` | function | `(payload)` | [guide](../cloth-review.md#bake-and-replay), [guide](../art-direction.md#motion-cadence-by-effect), [guide](../cloth-review.md), [guide](../cloth-review.md#author-regions), [guide](../flow-maps.md#bind-one-asset-to-four-solvers), [source](../../src/kit/phf-cloth-review.js) |
+| `KIT.cloth.review.create` | function | `(panel, { regions, fps = 60, maxSeconds = 8, minimum = 0.6, quietFor = 0.45, speed = 0.04 } = {})` | [guide](../cloth-review.md#author-regions), [guide](../art-direction.md#motion-cadence-by-effect), [guide](../cloth-review.md), [guide](../flow-maps.md#bind-one-asset-to-four-solvers), [source](../../src/kit/phf-cloth-review.js) |
+| `KIT.cloth.review.roles` | value | `array` | [guide](../art-direction.md#motion-cadence-by-effect), [guide](../cloth-review.md), [guide](../cloth-review.md#author-regions), [guide](../flow-maps.md#bind-one-asset-to-four-solvers) |
 
 ## KIT.clouds
 
@@ -1340,62 +1340,62 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.creature` | function | `(B, S)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/kf-creature.js) |
+| `KIT.creature` | function | `(B, S)` | [source](../../src/kit/kf-creature.js) |
 
 ## KIT.curve
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.curve` | namespace |  | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density) |
-| `KIT.curve.adaptive` | function | `(input, options = {})` | [guide](../curve-analysis.md#adaptive-sampling), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p03-curve-analysis.js) |
-| `KIT.curve.arc` | function | `(c, r, a0, a1, n, axis)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.archimedeanSpiral` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.at` | function | `(pts, t)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.bend` | namespace |  | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density) |
-| `KIT.curve.bend.create` | function | `(source, request)` | [guide](../headless-authoring.md#bend-retained-curves), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/pas-curve-bend.js) |
-| `KIT.curve.bend.format` | value | `string = "ink-studio/curve-bend"` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density) |
-| `KIT.curve.bezier` | function | `(p0, p1, p2, p3, n)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.circle` | function | `(c, r, n, axis)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.closest` | function | `(input, point)` | [guide](../curve-analysis.md#closest-point), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p03-curve-analysis.js) |
-| `KIT.curve.clothoid` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve` | namespace |  | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density) |
+| `KIT.curve.adaptive` | function | `(input, options = {})` | [guide](../curve-analysis.md#adaptive-sampling), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p03-curve-analysis.js) |
+| `KIT.curve.arc` | function | `(c, r, a0, a1, n, axis)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.archimedeanSpiral` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.at` | function | `(pts, t)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.bend` | namespace |  | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density) |
+| `KIT.curve.bend.create` | function | `(source, request)` | [guide](../headless-authoring.md#bend-retained-curves), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/pas-curve-bend.js) |
+| `KIT.curve.bend.format` | value | `string = "ink-studio/curve-bend"` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density) |
+| `KIT.curve.bezier` | function | `(p0, p1, p2, p3, n)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.circle` | function | `(c, r, n, axis)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.closest` | function | `(input, point)` | [guide](../curve-analysis.md#closest-point), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p03-curve-analysis.js) |
+| `KIT.curve.clothoid` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
 | `KIT.curve.create` | function | `(definition)` | [guide](../curve-analysis.md#closest-point), [guide](../curve-analysis.md#adaptive-sampling), [guide](../curve-families.md), [guide](../curve-families.md#definitions), [guide](../curve-families.md#edit-retained-splines), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.curvature` | function | `(input, distance, options = {})` | [guide](../curve-analysis.md#curvature), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p03-curve-analysis.js) |
-| `KIT.curve.cycloid` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.dragon` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.drawOnPath` | function | `(input, drawing, options = {})` | [guide](../curve-families.md#cameras-and-drawings), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.epitrochoid` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.fermatSpiral` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.flower` | function | `(options = {})` | [guide](../curve-families.md#definitions), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.frames` | function | `(pts, up, closedHint)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.helix` | function | `(c, r, h, turns, n)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.hilbert` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.hypotrochoid` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.interpolate` | function | `(input, options = {})` | [guide](../camera-rigs.md), [guide](../curve-analysis.md#interpolated-paths-and-closed-seams), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [source](../../src/kit/p03-curve-analysis.js) |
-| `KIT.curve.koch` | function | `(options = {})` | [guide](../recursive-curves.md), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.length` | function | `(pts)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.line` | function | `(a, b, n)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.lissajous` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.logSpiral` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.noise` | function | `(pts, amp, freq, seed)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.curvature` | function | `(input, distance, options = {})` | [guide](../curve-analysis.md#curvature), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p03-curve-analysis.js) |
+| `KIT.curve.cycloid` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.dragon` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.drawOnPath` | function | `(input, drawing, options = {})` | [guide](../curve-families.md#cameras-and-drawings), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.epitrochoid` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.fermatSpiral` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.flower` | function | `(options = {})` | [guide](../curve-families.md#definitions), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.frames` | function | `(pts, up, closedHint)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.helix` | function | `(c, r, h, turns, n)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.hilbert` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.hypotrochoid` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.interpolate` | function | `(input, options = {})` | [guide](../camera-rigs.md), [guide](../curve-analysis.md#interpolated-paths-and-closed-seams), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p03-curve-analysis.js) |
+| `KIT.curve.koch` | function | `(options = {})` | [guide](../recursive-curves.md), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.length` | function | `(pts)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.line` | function | `(a, b, n)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.lissajous` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.logSpiral` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.noise` | function | `(pts, amp, freq, seed)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
 | `KIT.curve.path` | function | `(input, options = {})` | [guide](../curvature-lines.md), [guide](../curve-families.md#shared-path-contract), [guide](../curve-families.md#cameras-and-drawings), [guide](../curve-splats.md#author-a-source), [guide](../curve-splats.md#choose-a-cross-section), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.peano` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.place` | function | `(pts, o)` | [guide](../curve-families.md#definitions), [guide](../curve-families.md#shared-path-contract), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.recursive` | function | `(definition)` | [guide](../procedural.md), [guide](../recursive-curves.md), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.resample` | function | `(pts, n)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.retained` | namespace |  | [guide](../curve-families.md#edit-retained-splines), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density) |
-| `KIT.curve.retained.compile` | function | `(source,splineId)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p06a-retained-splines.js) |
-| `KIT.curve.retained.create` | function | `(source)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p06a-retained-splines.js) |
-| `KIT.curve.retained.format` | value | `string = "ink-studio/retained-splines"` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density) |
-| `KIT.curve.retained.inspect` | function | `(source)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p06a-retained-splines.js) |
-| `KIT.curve.retained.plan` | function | `(source,request)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p06a-retained-splines.js) |
-| `KIT.curve.retained.revision` | function | `(source)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p06a-retained-splines.js) |
-| `KIT.curve.spiral` | function | `(c, r0, r1, turns, n)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.spline` | function | `(pts, per)` | [guide](../curve-analysis.md#interpolated-paths-and-closed-seams), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.star` | function | `(c, r0, r1, points)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
-| `KIT.curve.superellipse` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.text` | function | `(input, label, options = {})` | [guide](../curve-analysis.md#interpolated-paths-and-closed-seams), [guide](../curve-families.md), [guide](../curve-families.md#cameras-and-drawings), [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.torusKnot` | function | `(options = {})` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
-| `KIT.curve.trim` | function | `(pts, t0, t1)` | [guide](../../README.md#procedural-worlds), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.peano` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.place` | function | `(pts, o)` | [guide](../curve-families.md#definitions), [guide](../curve-families.md#shared-path-contract), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.recursive` | function | `(definition)` | [guide](../procedural.md), [guide](../recursive-curves.md), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.resample` | function | `(pts, n)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.retained` | namespace |  | [guide](../curve-families.md#edit-retained-splines), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density) |
+| `KIT.curve.retained.compile` | function | `(source,splineId)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p06a-retained-splines.js) |
+| `KIT.curve.retained.create` | function | `(source)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p06a-retained-splines.js) |
+| `KIT.curve.retained.format` | value | `string = "ink-studio/retained-splines"` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density) |
+| `KIT.curve.retained.inspect` | function | `(source)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p06a-retained-splines.js) |
+| `KIT.curve.retained.plan` | function | `(source,request)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p06a-retained-splines.js) |
+| `KIT.curve.retained.revision` | function | `(source)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p06a-retained-splines.js) |
+| `KIT.curve.spiral` | function | `(c, r0, r1, turns, n)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.spline` | function | `(pts, per)` | [guide](../curve-analysis.md#interpolated-paths-and-closed-seams), [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.star` | function | `(c, r0, r1, points)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
+| `KIT.curve.superellipse` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.text` | function | `(input, label, options = {})` | [guide](../curve-analysis.md#interpolated-paths-and-closed-seams), [guide](../curve-families.md), [guide](../curve-families.md#cameras-and-drawings), [guide](../../README.md#license), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.torusKnot` | function | `(options = {})` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/p01-curve-families.js) |
+| `KIT.curve.trim` | function | `(pts, t0, t1)` | [guide](../../README.md#license), [guide](../curve-families.md), [guide](../orbit-attractors.md#paths-speeds-and-density), [source](../../src/kit/kp-curve.js) |
 
 ## KIT.curveSplats
 
@@ -1529,7 +1529,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.debris` | function | `(st, o)` | [guide](../../README.md#physics-and-persistent-effects), [guide](../destruction.md), [guide](../flow-maps.md#bind-one-asset-to-four-solvers), [source](../../src/kit/k9-matter.js) |
+| `KIT.debris` | function | `(st, o)` | [guide](../destruction.md), [guide](../flow-maps.md#bind-one-asset-to-four-solvers), [source](../../src/kit/k9-matter.js) |
 
 ## KIT.deform
 
@@ -1538,7 +1538,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.deform` | namespace |  |  |
 | `KIT.deform.EMOTES` | value | `array` |  |
 | `KIT.deform.angles` | function | `(matrix, near)` | [source](../../src/kit/ki-deform.js) |
-| `KIT.deform.apply` | function | `(W, ids, rest, map, o)` | [guide](../../README.md#animation-and-puppets), [guide](../math-fields.md#deformation-flow-and-materials), [source](../../src/kit/ki-deform.js) |
+| `KIT.deform.apply` | function | `(W, ids, rest, map, o)` | [guide](../math-fields.md#deformation-flow-and-materials), [source](../../src/kit/ki-deform.js) |
 | `KIT.deform.body` | function | `(o)` | [source](../../src/kit/ki-deform.js) |
 | `KIT.deform.boil` | function | `(o)` | [source](../../src/kit/ki-deform.js) |
 | `KIT.deform.burst` | function | `(o)` | [guide](../projected-effects.md#emitters), [source](../../src/kit/ki-deform.js) |
@@ -1562,7 +1562,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.deform.smear` | function | `(o)` | [source](../../src/kit/ki-deform.js) |
 | `KIT.deform.spinePoint` | function | `(pts, t)` | [source](../../src/kit/ki-deform.js) |
 | `KIT.deform.squash` | function | `(pivot, axis, s, keep)` | [source](../../src/kit/ki-deform.js) |
-| `KIT.deform.tags` | function | `(S)` | [guide](../../README.md#animation-and-puppets), [source](../../src/kit/ki-deform.js) |
+| `KIT.deform.tags` | function | `(S)` | [source](../../src/kit/ki-deform.js) |
 
 ## KIT.deposition
 
@@ -1577,14 +1577,14 @@ Members and callable signatures come from the public entry point. Guide links po
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
 | `KIT.depth` | namespace |  | [guide](../depth-maps.md#javascript) |
-| `KIT.depth.fromMap` | function | `(options)` | [guide](../../README.md#importing-depth-maps), [guide](../depth-maps.md#javascript), [source](../../src/kit/p28-depth-map.js) |
+| `KIT.depth.fromMap` | function | `(options)` | [guide](../depth-maps.md#javascript), [source](../../src/kit/p28-depth-map.js) |
 | `KIT.depth.readField` | function | `(grid)` | [guide](../depth-maps.md#use-the-outputs), [guide](../depth-maps.md#converting-a-signed-field-back-to-geometry), [guide](../depth-maps.md#javascript), [source](../../src/kit/p28-depth-map.js) |
 
 ## KIT.destruction
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.destruction` | function | `(st, options = {})` | [guide](../../README.md#physics-and-persistent-effects), [guide](../destruction.md), [guide](../destruction.md#breakable-groups-from-authored-parts), [guide](../voxel-surface.md), [source](../../src/kit/ks-destruction.js) |
+| `KIT.destruction` | function | `(st, options = {})` | [guide](../destruction.md), [guide](../destruction.md#breakable-groups-from-authored-parts), [guide](../voxel-surface.md), [source](../../src/kit/ks-destruction.js) |
 
 ## KIT.detailBudgets
 
@@ -1606,9 +1606,9 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.diorama` | namespace |  | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
 | `KIT.diorama.assemblyLighting` | function | `(spec)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
 | `KIT.diorama.brushField` | function | `(spec, env)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
-| `KIT.diorama.build` | function | `(source, env, modelOptions)` | [guide](../../README.md#scenes-as-json), [guide](../asset-interchange.md#replace-one-part-in-a-scene), [guide](../destruction.md#breakable-groups-from-authored-parts), [guide](../parameter-bindings.md#dioramas), [guide](../scene-editor.md), [source](../../src/kit/kc-data.js) |
-| `KIT.diorama.check` | function | `(source, env)` | [guide](../../README.md#scenes-as-json), [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
-| `KIT.diorama.kinds` | namespace |  | [guide](../../README.md#scenes-as-json), [guide](../build-profiles.md#bake-and-render-in-the-browser) |
+| `KIT.diorama.build` | function | `(source, env, modelOptions)` | [guide](../asset-interchange.md#replace-one-part-in-a-scene), [guide](../destruction.md#breakable-groups-from-authored-parts), [guide](../parameter-bindings.md#dioramas), [guide](../scene-editor.md), [guide](../scene-editor.md#incremental-baking), [source](../../src/kit/kc-data.js) |
+| `KIT.diorama.check` | function | `(source, env)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
+| `KIT.diorama.kinds` | namespace |  | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
 | `KIT.diorama.kinds.arch` | namespace |  | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
 | `KIT.diorama.kinds.arch.may` | namespace |  | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
 | `KIT.diorama.kinds.arch.may.block` | value | `string = "pos"` | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
@@ -1816,9 +1816,9 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.diorama.kinds.warp.need.of` | value | `string = "solid"` | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
 | `KIT.diorama.operandFields` | function | `(solid)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
 | `KIT.diorama.paintingPlacements` | function | `(spec, env)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
-| `KIT.diorama.report` | function | `(list)` | [guide](../../README.md#scenes-as-json), [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
+| `KIT.diorama.report` | function | `(list)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
 | `KIT.diorama.roles` | value | `array` | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
-| `KIT.diorama.scene` | function | `(spec, env)` | [guide](../../README.md#scenes-as-json), [guide](../../README.md#editable-3d-drawing), [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
+| `KIT.diorama.scene` | function | `(spec, env)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
 | `KIT.diorama.sceneLook` | function | `(spec)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
 | `KIT.diorama.sceneMaterials` | function | `(spec)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
 | `KIT.diorama.sculptFieldReceivers` | function | `(spec, env)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
@@ -1834,7 +1834,7 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.diorama.solidFrames.transform` | function | `({ basis, scale, mesh })` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
 | `KIT.diorama.solidTransform` | function | `(value)` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
 | `KIT.diorama.solids` | function | `(spec, { activeOnly = false } = {})` | [guide](../build-profiles.md#bake-and-render-in-the-browser), [source](../../src/kit/kc-data.js) |
-| `KIT.diorama.styles` | namespace |  | [guide](../../README.md#scenes-as-json), [guide](../build-profiles.md#bake-and-render-in-the-browser) |
+| `KIT.diorama.styles` | namespace |  | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
 | `KIT.diorama.styles.ember` | namespace |  | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
 | `KIT.diorama.styles.ember.amb` | value | `number = 0.12` | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
 | `KIT.diorama.styles.ember.finish` | namespace |  | [guide](../build-profiles.md#bake-and-render-in-the-browser) |
@@ -1932,9 +1932,9 @@ Members and callable signatures come from the public entry point. Guide links po
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
 | `KIT.ease` | namespace |  |  |
-| `KIT.ease.back` | function | `(x)` | [guide](../../README.md#frame-local-splat-effects), [source](../../src/kit/k0-math.js) |
+| `KIT.ease.back` | function | `(x)` | [source](../../src/kit/k0-math.js) |
 | `KIT.ease.bounce` | function | `(x)` | [source](../../src/kit/k0-math.js) |
-| `KIT.ease.elastic` | function | `(x)` | [guide](../../README.md#frame-local-splat-effects), [source](../../src/kit/k0-math.js) |
+| `KIT.ease.elastic` | function | `(x)` | [source](../../src/kit/k0-math.js) |
 | `KIT.ease.in` | function | `(x)` | [source](../../src/kit/k0-math.js) |
 | `KIT.ease.in3` | function | `(x)` | [source](../../src/kit/k0-math.js) |
 | `KIT.ease.inout3` | function | `(x)` | [source](../../src/kit/k0-math.js) |
@@ -1948,17 +1948,17 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.ecology` | namespace |  | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md) |
-| `KIT.ecology.appearance` | function | `(sim,point,rgb,{alpha=1,style=[],lights:lamps=[]}={})` | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md), [source](../../src/kit/kv-ecology-bindings.js) |
-| `KIT.ecology.atlasPoints` | function | `(atlas,{point,maxTexels=262144,maxVisits=4000000}={})` | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md), [source](../../src/kit/kv-ecology-bindings.js) |
-| `KIT.ecology.atlasUpdates` | function | `(atlas, revision)` | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md), [source](../../src/sprite-surface.js) |
-| `KIT.ecology.bind` | function | `(stage,sim,options={})` | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md), [source](../../src/kit/kv-ecology-bindings.js) |
-| `KIT.ecology.contacts` | function | `(sim,{read,map=event=>event,max=1024}={})` | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md), [source](../../src/kit/kv-ecology-bindings.js) |
-| `KIT.ecology.create` | function | `(options={})` | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md), [source](../../src/kit/ku-ecology.js) |
-| `KIT.ecology.lights` | function | `(sim,options=true)` | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md), [source](../../src/kit/kv-ecology-bindings.js) |
-| `KIT.ecology.processes` | namespace |  | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md) |
-| `KIT.ecology.processes.diffusion` | function | `({id,field,rate=.5}={})` | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md), [source](../../src/kit/ku-ecology.js) |
-| `KIT.ecology.processes.fire` | function | `({id='fire',seed=71}={})` | [guide](../../README.md#physics-and-persistent-effects), [guide](../ecology.md), [source](../../src/kit/ku1-ecology-fire.js) |
+| `KIT.ecology` | namespace |  | [guide](../ecology.md) |
+| `KIT.ecology.appearance` | function | `(sim,point,rgb,{alpha=1,style=[],lights:lamps=[]}={})` | [guide](../ecology.md), [source](../../src/kit/kv-ecology-bindings.js) |
+| `KIT.ecology.atlasPoints` | function | `(atlas,{point,maxTexels=262144,maxVisits=4000000}={})` | [guide](../ecology.md), [source](../../src/kit/kv-ecology-bindings.js) |
+| `KIT.ecology.atlasUpdates` | function | `(atlas, revision)` | [guide](../ecology.md), [source](../../src/sprite-surface.js) |
+| `KIT.ecology.bind` | function | `(stage,sim,options={})` | [guide](../ecology.md), [source](../../src/kit/kv-ecology-bindings.js) |
+| `KIT.ecology.contacts` | function | `(sim,{read,map=event=>event,max=1024}={})` | [guide](../ecology.md), [source](../../src/kit/kv-ecology-bindings.js) |
+| `KIT.ecology.create` | function | `(options={})` | [guide](../ecology.md), [source](../../src/kit/ku-ecology.js) |
+| `KIT.ecology.lights` | function | `(sim,options=true)` | [guide](../ecology.md), [source](../../src/kit/kv-ecology-bindings.js) |
+| `KIT.ecology.processes` | namespace |  | [guide](../ecology.md) |
+| `KIT.ecology.processes.diffusion` | function | `({id,field,rate=.5}={})` | [guide](../ecology.md), [source](../../src/kit/ku-ecology.js) |
+| `KIT.ecology.processes.fire` | function | `({id='fire',seed=71}={})` | [guide](../ecology.md), [source](../../src/kit/ku1-ecology-fire.js) |
 
 ## KIT.emissionBands
 
@@ -2016,7 +2016,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.erode` | function | `(h0, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kw-erode.js) |
+| `KIT.erode` | function | `(h0, o)` | [source](../../src/kit/kw-erode.js) |
 
 ## KIT.eventActions
 
@@ -2078,20 +2078,20 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.flock` | function | `(B, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ku-motion.js) |
+| `KIT.flock` | function | `(B, o)` | [source](../../src/kit/ku-motion.js) |
 
 ## KIT.flow
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
 | `KIT.flow` | namespace |  | [guide](../materialisation.md) |
-| `KIT.flow.around` | function | `(flow, sdf, margin)` | [guide](../../README.md#particles-and-interaction), [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
+| `KIT.flow.around` | function | `(flow, sdf, margin)` | [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
 | `KIT.flow.contextFree` | function | `(field)` | [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
-| `KIT.flow.curl` | function | `(scale, speed)` | [guide](../../README.md#particles-and-interaction), [guide](../materialisation.md#bind-a-surface), [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
+| `KIT.flow.curl` | function | `(scale, speed)` | [guide](../materialisation.md#bind-a-surface), [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
 | `KIT.flow.sink` | function | `(c, strength)` | [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
-| `KIT.flow.sum` | function | `(...fs)` | [guide](../../README.md#particles-and-interaction), [guide](../materialisation.md#bind-a-surface), [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
+| `KIT.flow.sum` | function | `(...fs)` | [guide](../materialisation.md#bind-a-surface), [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
 | `KIT.flow.vortex` | function | `(c, axis, strength, radius)` | [guide](../materialisation.md#wind-forces-paths-and-appearance), [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
-| `KIT.flow.wind` | function | `(v)` | [guide](../../README.md#particles-and-interaction), [guide](../contour-ribbons.md#peel-into-particles), [guide](../materialisation.md#bind-a-surface), [guide](../typography.md#sdf-extrusion-and-materialisation), [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
+| `KIT.flow.wind` | function | `(v)` | [guide](../contour-ribbons.md#peel-into-particles), [guide](../materialisation.md#bind-a-surface), [guide](../typography.md#sdf-extrusion-and-materialisation), [guide](../materialisation.md), [source](../../src/kit/k7-particles.js) |
 
 ## KIT.flowMap
 
@@ -2107,39 +2107,39 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.form` | namespace |  | [guide](../../README.md#procedural-worlds) |
-| `KIT.form.antler` | function | `(S, at, dir, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.arch` | function | `(S, at, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kw-erode.js) |
-| `KIT.form.boulders` | function | `(S, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kw-erode.js) |
-| `KIT.form.cactus` | function | `(S, at, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.cluster` | function | `(S, at, up, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kv-form.js) |
-| `KIT.form.colonize` | function | `(o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.columns` | function | `(S, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kv-form.js) |
-| `KIT.form.coral` | function | `(S, at, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.crystal` | function | `(S, at, dir, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kv-form.js) |
-| `KIT.form.drifts` | function | `(S, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kz-weather.js) |
-| `KIT.form.drips` | function | `(S, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kv-form.js) |
-| `KIT.form.fence` | function | `(S, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ky-built.js) |
-| `KIT.form.flowstone` | function | `(S, on, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kv-form.js) |
-| `KIT.form.frost` | function | `(B, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kz-weather.js) |
-| `KIT.form.geode` | function | `(S, c, r, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kv-form.js) |
-| `KIT.form.hoodoo` | function | `(S, at, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kw-erode.js) |
-| `KIT.form.horn` | function | `(S, at, dir, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.icicles` | function | `(S, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kv-form.js) |
-| `KIT.form.mud` | function | `(o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kw-erode.js) |
-| `KIT.form.pebbles` | function | `(S, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kw-erode.js) |
-| `KIT.form.pipeRadii` | function | `(nodes, tip, exponent)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.plumage` | function | `(B, S, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.ribbed` | function | `(S, pts, rf, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.ribs` | function | `(S, spine, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.rosette` | function | `(S, at, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.shelf` | function | `(S, on, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.shell` | function | `(S, at, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.shingle` | function | `(S, on, kind, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.steps` | function | `(S, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ky-built.js) |
-| `KIT.form.strata` | function | `(S, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kw-erode.js) |
-| `KIT.form.tentacle` | function | `(S, pts, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kx-life.js) |
-| `KIT.form.wall` | function | `(S, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ky-built.js) |
+| `KIT.form` | namespace |  |  |
+| `KIT.form.antler` | function | `(S, at, dir, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.arch` | function | `(S, at, mat, o)` | [source](../../src/kit/kw-erode.js) |
+| `KIT.form.boulders` | function | `(S, mat, o)` | [source](../../src/kit/kw-erode.js) |
+| `KIT.form.cactus` | function | `(S, at, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.cluster` | function | `(S, at, up, mat, o)` | [source](../../src/kit/kv-form.js) |
+| `KIT.form.colonize` | function | `(o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.columns` | function | `(S, o)` | [source](../../src/kit/kv-form.js) |
+| `KIT.form.coral` | function | `(S, at, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.crystal` | function | `(S, at, dir, mat, o)` | [source](../../src/kit/kv-form.js) |
+| `KIT.form.drifts` | function | `(S, o)` | [source](../../src/kit/kz-weather.js) |
+| `KIT.form.drips` | function | `(S, o)` | [source](../../src/kit/kv-form.js) |
+| `KIT.form.fence` | function | `(S, mat, o)` | [source](../../src/kit/ky-built.js) |
+| `KIT.form.flowstone` | function | `(S, on, o)` | [source](../../src/kit/kv-form.js) |
+| `KIT.form.frost` | function | `(B, o)` | [source](../../src/kit/kz-weather.js) |
+| `KIT.form.geode` | function | `(S, c, r, o)` | [source](../../src/kit/kv-form.js) |
+| `KIT.form.hoodoo` | function | `(S, at, mat, o)` | [source](../../src/kit/kw-erode.js) |
+| `KIT.form.horn` | function | `(S, at, dir, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.icicles` | function | `(S, o)` | [source](../../src/kit/kv-form.js) |
+| `KIT.form.mud` | function | `(o)` | [source](../../src/kit/kw-erode.js) |
+| `KIT.form.pebbles` | function | `(S, mat, o)` | [source](../../src/kit/kw-erode.js) |
+| `KIT.form.pipeRadii` | function | `(nodes, tip, exponent)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.plumage` | function | `(B, S, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.ribbed` | function | `(S, pts, rf, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.ribs` | function | `(S, spine, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.rosette` | function | `(S, at, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.shelf` | function | `(S, on, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.shell` | function | `(S, at, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.shingle` | function | `(S, on, kind, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.steps` | function | `(S, mat, o)` | [source](../../src/kit/ky-built.js) |
+| `KIT.form.strata` | function | `(S, mat, o)` | [source](../../src/kit/kw-erode.js) |
+| `KIT.form.tentacle` | function | `(S, pts, mat, o)` | [source](../../src/kit/kx-life.js) |
+| `KIT.form.wall` | function | `(S, mat, o)` | [source](../../src/kit/ky-built.js) |
 
 ## KIT.frac
 
@@ -2151,9 +2151,9 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.fracture` | function | `(S, src, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kw-erode.js) |
-| `KIT.fracture.fall` | function | `(S, fr, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kw-erode.js) |
-| `KIT.fracture.put` | function | `(S, cell, pose, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/kw-erode.js) |
+| `KIT.fracture` | function | `(S, src, o)` | [source](../../src/kit/kw-erode.js) |
+| `KIT.fracture.fall` | function | `(S, fr, mat, o)` | [source](../../src/kit/kw-erode.js) |
+| `KIT.fracture.put` | function | `(S, cell, pose, mat, o)` | [source](../../src/kit/kw-erode.js) |
 
 ## KIT.frameComposite
 
@@ -2167,8 +2167,8 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.frameSplats` | function | `(B, capacity, render)` | [guide](../../README.md#frame-local-splat-effects), [guide](../glyph-grids.md#paint-or-emit-the-grid), [guide](../headless-authoring.md#hold-or-duplicate-instance-transforms), [guide](../persistent-spatial-fields.md#render-the-field), [guide](../pixel-scanner.md), [source](../../src/kit/kn-frame-splats.js) |
-| `KIT.frameSplats.capture` | function | `(world, origin = [0, 0, 0], { indices } = {})` | [guide](../../README.md#frame-local-splat-effects), [guide](../glyph-grids.md#paint-or-emit-the-grid), [guide](../headless-authoring.md#hold-or-duplicate-instance-transforms), [guide](../persistent-spatial-fields.md#render-the-field), [guide](../pixel-scanner.md), [source](../../src/kit/kn-frame-splats.js) |
+| `KIT.frameSplats` | function | `(B, capacity, render)` | [guide](../glyph-grids.md#paint-or-emit-the-grid), [guide](../headless-authoring.md#hold-or-duplicate-instance-transforms), [guide](../persistent-spatial-fields.md#render-the-field), [guide](../pixel-scanner.md), [source](../../src/kit/kn-frame-splats.js) |
+| `KIT.frameSplats.capture` | function | `(world, origin = [0, 0, 0], { indices } = {})` | [guide](../glyph-grids.md#paint-or-emit-the-grid), [guide](../headless-authoring.md#hold-or-duplicate-instance-transforms), [guide](../persistent-spatial-fields.md#render-the-field), [guide](../pixel-scanner.md), [source](../../src/kit/kn-frame-splats.js) |
 
 ## KIT.fx
 

@@ -50,10 +50,10 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.tex.curve` | function | `(f, pts)` | [source](../../src/kit/kr-tex.js) |
 | `KIT.tex.gradient` | function | `(a, b)` | [source](../../src/kit/kr-tex.js) |
 | `KIT.tex.noise` | function | `(scale, oct)` | [source](../../src/kit/kr-tex.js) |
-| `KIT.tex.range` | function | `(f, a, b, c, d)` | [guide](../../README.md#geometry-and-materials), [source](../../src/kit/kr-tex.js) |
+| `KIT.tex.range` | function | `(f, a, b, c, d)` | [source](../../src/kit/kr-tex.js) |
 | `KIT.tex.step` | function | `(f, edges)` | [source](../../src/kit/kr-tex.js) |
 | `KIT.tex.voronoi` | function | `(scale, o)` | [source](../../src/kit/kr-tex.js) |
-| `KIT.tex.wave` | function | `(scale, o)` | [guide](../../README.md#geometry-and-materials), [source](../../src/kit/kr-tex.js) |
+| `KIT.tex.wave` | function | `(scale, o)` | [source](../../src/kit/kr-tex.js) |
 | `KIT.tex.white` | function | `(seed)` | [source](../../src/kit/kr-tex.js) |
 
 ## KIT.textile
@@ -194,19 +194,19 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.voxels` | function | `(st, o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/k6-voxels.js) |
+| `KIT.voxels` | function | `(st, o)` | [source](../../src/kit/k6-voxels.js) |
 
 ## KIT.weather
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.weather` | namespace |  | [guide](../../README.md#procedural-worlds) |
-| `KIT.weather.bind` | function | `(environment, descriptor = true, { profiles } = {})` | [guide](../interruptible-sky.md#author-or-trigger-a-transition), [guide](../weather-binding.md#configure-the-binding), [guide](../weather-fronts.md#connect-it-to-the-scene), [guide](../../README.md#procedural-worlds), [source](../../src/kit/kz-weather.js) |
-| `KIT.weather.exposure` | function | `(value)` | [guide](../scene-exposure.md), [guide](../../README.md#procedural-worlds), [source](../../src/scene-exposure.js) |
-| `KIT.weather.fall` | function | `(B, o)` | [guide](../weather-binding.md), [guide](../world-precipitation.md), [guide](../../README.md#procedural-worlds), [source](../../src/kit/kz-weather.js) |
-| `KIT.weather.lightning` | function | `(source)` | [guide](../lightning.md), [guide](../../README.md#procedural-worlds), [source](../../src/lightning.js) |
-| `KIT.weather.tracks` | namespace |  | [guide](../../README.md#procedural-worlds) |
-| `KIT.weather.tracks.compile` | function | `(sky, authored)` | [guide](../conditional-weather.md#review-and-export), [guide](../../README.md#procedural-worlds), [source](../../src/kit/p95-weather-tracks.js) |
+| `KIT.weather` | namespace |  |  |
+| `KIT.weather.bind` | function | `(environment, descriptor = true, { profiles } = {})` | [guide](../interruptible-sky.md#author-or-trigger-a-transition), [guide](../weather-binding.md#configure-the-binding), [guide](../weather-fronts.md#connect-it-to-the-scene), [source](../../src/kit/kz-weather.js) |
+| `KIT.weather.exposure` | function | `(value)` | [guide](../scene-exposure.md), [source](../../src/scene-exposure.js) |
+| `KIT.weather.fall` | function | `(B, o)` | [guide](../weather-binding.md), [guide](../world-precipitation.md), [source](../../src/kit/kz-weather.js) |
+| `KIT.weather.lightning` | function | `(source)` | [guide](../lightning.md), [source](../../src/lightning.js) |
+| `KIT.weather.tracks` | namespace |  |  |
+| `KIT.weather.tracks.compile` | function | `(sky, authored)` | [guide](../conditional-weather.md#review-and-export), [source](../../src/kit/p95-weather-tracks.js) |
 
 ## KIT.windowLight
 
@@ -218,19 +218,19 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.wobble` | function | `(t, cycles = 2)` | [guide](../../README.md#frame-local-splat-effects), [source](../../src/kit/k0-math.js) |
+| `KIT.wobble` | function | `(t, cycles = 2)` | [source](../../src/kit/k0-math.js) |
 
 ## KIT.xpbd
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
 | `KIT.xpbd` | namespace |  |  |
-| `KIT.xpbd.blades` | function | `(B, o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/ku-motion.js) |
-| `KIT.xpbd.carry` | function | `(st, ids, sim, pts)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/ku-motion.js) |
+| `KIT.xpbd.blades` | function | `(B, o)` | [source](../../src/kit/ku-motion.js) |
+| `KIT.xpbd.carry` | function | `(st, ids, sim, pts)` | [source](../../src/kit/ku-motion.js) |
 | `KIT.xpbd.clothGrid` | function | `({nu,nv,at,u,v,stretch=1e-6,shear=1e-5,bend=2e-3,tear=0})` | [source](../../src/kit/ks-xpbd.js) |
 | `KIT.xpbd.contactField` | function | `(sdf, { friction, tolerance, fallback })` | [source](../../src/kit/ks-xpbd.js) |
 | `KIT.xpbd.fromFlow` | function | `(flow)` | [source](../../src/kit/ku-motion.js) |
-| `KIT.xpbd.gust` | function | `(base, o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/ks-xpbd.js) |
-| `KIT.xpbd.rope` | function | `(B, o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/ku-motion.js) |
+| `KIT.xpbd.gust` | function | `(base, o)` | [source](../../src/kit/ks-xpbd.js) |
+| `KIT.xpbd.rope` | function | `(B, o)` | [source](../../src/kit/ku-motion.js) |
 | `KIT.xpbd.ropeLinks` | function | `(count,compliance,tear,bend,guardBends=false)` | [source](../../src/kit/ku-motion.js) |
-| `KIT.xpbd.sim` | function | `(o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/ks-xpbd.js) |
+| `KIT.xpbd.sim` | function | `(o)` | [source](../../src/kit/ks-xpbd.js) |

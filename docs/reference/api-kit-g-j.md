@@ -41,30 +41,30 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.grow` | namespace |  | [guide](../../README.md#procedural-worlds) |
-| `KIT.grow.arrange` | function | `(kind, n, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.branch` | function | `(o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.creep` | function | `(S, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.dice` | function | `(seed)` | [guide](../randomness.md#existing-generators-and-tools), [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.leaves` | function | `(S, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.limbs` | function | `(S, grown, mat, o)` | [guide](../procedural.md#vegetation-and-colony-patterns), [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.over` | namespace |  | [guide](../../README.md#procedural-worlds) |
-| `KIT.grow.put` | function | `(fr, at, yaw, scale)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.ray` | function | `(S, from, dir, far)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.rock` | function | `(S, c, r, mat, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.scatter` | function | `(S, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.scatterIn` | function | `(S, sd, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.seen` | value | `array` | [guide](../../README.md#procedural-worlds) |
-| `KIT.grow.settle` | function | `(S, sd, at, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.species` | function | `(def)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.spread` | function | `(S, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
-| `KIT.grow.vine` | function | `(S, grown, stem, leaf, o)` | [guide](../../README.md#procedural-worlds), [source](../../src/kit/ko-grow.js) |
+| `KIT.grow` | namespace |  |  |
+| `KIT.grow.arrange` | function | `(kind, n, o)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.branch` | function | `(o)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.creep` | function | `(S, o)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.dice` | function | `(seed)` | [guide](../randomness.md#existing-generators-and-tools), [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.leaves` | function | `(S, mat, o)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.limbs` | function | `(S, grown, mat, o)` | [guide](../procedural.md#vegetation-and-colony-patterns), [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.over` | namespace |  |  |
+| `KIT.grow.put` | function | `(fr, at, yaw, scale)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.ray` | function | `(S, from, dir, far)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.rock` | function | `(S, c, r, mat, o)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.scatter` | function | `(S, o)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.scatterIn` | function | `(S, sd, o)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.seen` | value | `array` |  |
+| `KIT.grow.settle` | function | `(S, sd, at, o)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.species` | function | `(def)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.spread` | function | `(S, o)` | [source](../../src/kit/ko-grow.js) |
+| `KIT.grow.vine` | function | `(S, grown, stem, leaf, o)` | [source](../../src/kit/ko-grow.js) |
 
 ## KIT.hair
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.hair` | function | `(B, o)` | [guide](../../README.md#physics-and-persistent-effects), [guide](../curve-splats.md#drive-strands-from-rigs-and-simulation), [source](../../src/kit/ks-xpbd.js) |
+| `KIT.hair` | function | `(B, o)` | [guide](../curve-splats.md#drive-strands-from-rigs-and-simulation), [source](../../src/kit/ks-xpbd.js) |
 
 ## KIT.hash
 
@@ -118,7 +118,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.inside` | function | `(B, sd, o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/kd-mpm.js) |
+| `KIT.inside` | function | `(B, sd, o)` | [source](../../src/kit/kd-mpm.js) |
 
 ## KIT.inspection
 
@@ -138,7 +138,7 @@ Members and callable signatures come from the public entry point. Guide links po
 
 | Member | Kind | Signature or value | Guides and source |
 | --- | --- | --- | --- |
-| `KIT.jelly` | function | `(st, ids, o)` | [guide](../../README.md#physics-and-persistent-effects), [source](../../src/kit/k9-matter.js) |
+| `KIT.jelly` | function | `(st, ids, o)` | [source](../../src/kit/k9-matter.js) |
 
 ## KIT.jointPriority
 
