@@ -593,6 +593,9 @@ Members and callable signatures come from the public entry point. Guide links po
 | `KIT.music.production.scoreStrip` | function | `(music,name,sampleRate,{end=music.end,withEcho=false,layer=1}={})` | [source](../../src/kit/p06h-music-production.js) |
 | `KIT.music.production.searchComposition` | function | `(source,brief,assets={})` | [guide](../music-composition-search.md#listen-and-retain), [source](../../src/kit/p06pb-music-composition-search.js) |
 | `KIT.music.production.searchLockedArrangement` | function | `(source,brief,assets={})` | [guide](../music-locked-arrangement.md#keep-and-refine-the-edit), [source](../../src/kit/p06ph-music-arrangement-search.js) |
+| `KIT.music.production.strudel` | namespace |  | [guide](../adaptive-music.md#play-strudel-projects-in-a-scene) |
+| `KIT.music.production.strudel.mixer` | function | `({url,context,document:doc=globalThis.document}={})` | [guide](../adaptive-music.md#play-strudel-projects-in-a-scene), [source](../../src/kit/p06qej-music-strudel.js) |
+| `KIT.music.production.strudel.open` | function | `({runtime,context,destination=context?.destination,resources={},onMarker}={})` | [source](../../src/kit/p06qej-music-strudel.js) |
 | `KIT.music.production.suggest` | function | `(source,options={},assets={})` | [source](../../src/kit/p06i-music-arranging.js) |
 | `KIT.music.production.voiceLead` | function | `(source,input,assets={})` | [guide](../music-voice-leading.md#use-it-from-a-graph), [source](../../src/kit/p06o-music-voice-leading.js) |
 | `KIT.music.production.wholePieceForms` | namespace |  |  |

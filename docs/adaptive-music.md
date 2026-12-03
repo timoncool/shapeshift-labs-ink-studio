@@ -14,6 +14,42 @@ against captured requests, reversals, and world cues.
 [Procedural scores](procedural-score.md) use the same musical grid for
 chord events, native synthesis, and visual or simulation controls.
 
+## Play Strudel projects in a scene
+
+Set `BULKA_SOURCE_DIR` to a Bulka checkout with its workspace dependencies
+installed and run `node scripts/build-bulka-web.cjs`. The script builds Bulka's
+own `@strudel/web` browser package and prints the output directory. Serve that
+directory with its relative assets intact. The Voxel Racing local server builds
+and serves this runtime on demand.
+
+Use `KIT.music.production.strudel` alongside the existing procedural players.
+Give each independent track its own mixer session and route it into a host
+Web Audio bus:
+
+```js
+const mixer = KIT.music.production.strudel.mixer({ url: runtimeURL, context });
+const track = await mixer.openTrack('ambience', {
+  destination: musicBus,
+  resources: { pursuit: chaseStrudelSource, safe: quietStrudelSource },
+  onMarker: ({ name, time, cycle }) => sceneMarkers.emit(name, { time, cycle }),
+});
+await track.play(quietStrudelSource);
+```
+
+Start playback after a user gesture so the browser can unlock Web Audio.
+Use trusted Strudel source as you would trusted JavaScript. Each track has
+its own scheduler, with live updates through `play(source)`, volume through
+`setVolume(value)`, and explicit transport stop. Call `mixer.dispose()` when
+the scene closes. Hosts that already manage an isolated Bulka module can use
+`strudel.open({ runtime, context, destination })` directly.
+
+Pass the scene's new `adaptive-music` intents to `track.dispatch(intents)`.
+Cue and transition resources resolve to configured Strudel sources or trusted
+callbacks. A `music-layer` intent updates `inkControl('part')` or
+`inkControl('part.factor')` inside the running pattern. An authored
+`inkMarker('name')` emits a silent event at its scheduled audio time. Markers
+can drive scene events or stop a one-shot cue after its tail.
+
 ## Author a score
 
 See [the storm score](../examples/world-adaptive-music.json) for a complete
